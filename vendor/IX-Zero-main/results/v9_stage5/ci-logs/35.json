@@ -1,0 +1,1 @@
+{"command": "python -m ix_zero.representation_growth_experiment --mode transfer --seed 87 --trials 2 --check", "exit": 0, "seconds": 47.579}

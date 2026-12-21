@@ -1,0 +1,3 @@
+# Exploratory confirmation study
+
+After the primary results, use 48 fresh seeds 192000 to 192047. Keep the same generator and eight laws. Compare six probes for direct rival inference, region-random validation, targeted validation and a five-probe rival fit with a held-out sixth probe. Freeze only predictions supported by every surviving rival after five probes. Select a remaining inferred-region point with an agreed forecast if possible, otherwise withhold the entire batch. Reject on disagreement. Include a five-probe unconfirmed baseline, a uniform sixth check and a sixth check that refits on exactly the same input. Report the cost in right and wrong predictions for all laws. These variants are experimental.

@@ -1,0 +1,68 @@
+{
+  "desync": {
+    "chosen": {
+      "cases": 4352,
+      "correct": 0,
+      "held": 17640,
+      "readings": 14688,
+      "source_errors": 0,
+      "unknown": 680,
+      "world_errors": 3672,
+      "wrong": 17176
+    },
+    "first": {
+      "cases": 4352,
+      "correct": 0,
+      "held": 26416,
+      "readings": 14688,
+      "source_errors": 0,
+      "unknown": 680,
+      "world_errors": 3672,
+      "wrong": 8400
+    }
+  },
+  "invariant": {
+    "chosen": {
+      "cases": 4352,
+      "correct": 17176,
+      "held": 17640,
+      "readings": 14688,
+      "source_errors": 0,
+      "unknown": 680,
+      "world_errors": 0,
+      "wrong": 0
+    },
+    "first": {
+      "cases": 4352,
+      "correct": 8400,
+      "held": 26416,
+      "readings": 14688,
+      "source_errors": 0,
+      "unknown": 680,
+      "world_errors": 0,
+      "wrong": 0
+    }
+  },
+  "moves": {
+    "chosen": {
+      "cases": 4352,
+      "correct": 8588,
+      "held": 17640,
+      "readings": 14688,
+      "source_errors": 1836,
+      "unknown": 680,
+      "world_errors": 1836,
+      "wrong": 8588
+    },
+    "first": {
+      "cases": 4352,
+      "correct": 4200,
+      "held": 26416,
+      "readings": 14688,
+      "source_errors": 1836,
+      "unknown": 680,
+      "world_errors": 1836,
+      "wrong": 4200
+    }
+  }
+}

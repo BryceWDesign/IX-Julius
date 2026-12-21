@@ -1,0 +1,5 @@
+# Exploratory source grammar check
+
+The primary induction rule assumes XOR. On ten fresh seeds 162000–162009 compare it with a separate learner permitting XOR, AND or OR independently per task and unknown input. The latter tries 18 local operator and context assignments per task, prunes impossible assignments and tests up to 5,832 joint assignments. It requires one distinct feature and assignment, complete four-or-fewer-input cells and a perfect held-out source audit. It runs immediately without the legacy trigger. Compare full procedures, not equal computation. Always use the same target data.
+
+Each seed has three XOR sources, a mixed XOR/OR/AND set, AND/OR/AND sources, and a 12-example sparse version of the mixed set. The same six-bit feature and target functions recur across formats. Count recovery, correct, wrong and withheld. Separately invert only the withheld target labels while keeping all observations fixed. This counterfactual illustrates dependence on the assumed law without changing the learner. No replacement of the primary criterion.

@@ -1,0 +1,48 @@
+{
+  "layouts": 18,
+  "packet_digest": "121be4ba7d9321aac49b3f0fb2e2b9386660b453dfbdaec49fb7d0943f3df8b4",
+  "stats": {
+    "bits": {
+      "bytes": 1083370,
+      "cases": 24,
+      "combined": 184,
+      "julius": 118,
+      "positions": 192
+    },
+    "correct_task": {
+      "correct": 316,
+      "held": 140
+    },
+    "grids": {
+      "bytes": 152644,
+      "cases": 24,
+      "combined": 54,
+      "julius": 54,
+      "positions": 72
+    },
+    "layout_only": {
+      "correct": 75,
+      "held": 140,
+      "wrong": 241
+    },
+    "numbers": {
+      "bytes": 412086,
+      "cases": 24,
+      "combined": 144,
+      "julius": 144,
+      "positions": 192
+    },
+    "rejected": {
+      "audit": 72,
+      "different_task": 72,
+      "generation": 72,
+      "pool": 72,
+      "previous_receipt": 72,
+      "revision": 72,
+      "scope": 72,
+      "source": 72,
+      "target_order": 72,
+      "train": 72
+    }
+  }
+}

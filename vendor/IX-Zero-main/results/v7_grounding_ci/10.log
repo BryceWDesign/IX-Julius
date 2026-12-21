@@ -1,0 +1,276 @@
+{
+  "trials": 2,
+  "seed": 9400,
+  "totals": {
+    "discovery/and/3": {
+      "correct": 88,
+      "incorrect": 0,
+      "abstained": 0,
+      "training": 28,
+      "audits": 12,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "discovery/or/3": {
+      "correct": 88,
+      "incorrect": 0,
+      "abstained": 0,
+      "training": 28,
+      "audits": 12,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "discovery/xor/3": {
+      "correct": 88,
+      "incorrect": 0,
+      "abstained": 0,
+      "training": 28,
+      "audits": 12,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "discovery/xnor/3": {
+      "correct": 88,
+      "incorrect": 0,
+      "abstained": 0,
+      "training": 28,
+      "audits": 12,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "discovery/nor/3": {
+      "correct": 88,
+      "incorrect": 0,
+      "abstained": 0,
+      "training": 28,
+      "audits": 12,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "discovery/implication/3": {
+      "correct": 88,
+      "incorrect": 0,
+      "abstained": 0,
+      "training": 28,
+      "audits": 12,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "discovery/shifted_intersection/3": {
+      "correct": 88,
+      "incorrect": 0,
+      "abstained": 0,
+      "training": 28,
+      "audits": 12,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "discovery/addition/3": {
+      "correct": 0,
+      "incorrect": 0,
+      "abstained": 88,
+      "training": 28,
+      "audits": 0,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "discovery/minimum/3": {
+      "correct": 0,
+      "incorrect": 0,
+      "abstained": 88,
+      "training": 28,
+      "audits": 0,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "discovery/random_mapping/3": {
+      "correct": 0,
+      "incorrect": 0,
+      "abstained": 88,
+      "training": 28,
+      "audits": 0,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "discovery/and/4": {
+      "correct": 472,
+      "incorrect": 0,
+      "abstained": 0,
+      "training": 28,
+      "audits": 12,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "discovery/or/4": {
+      "correct": 472,
+      "incorrect": 0,
+      "abstained": 0,
+      "training": 28,
+      "audits": 12,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "discovery/xor/4": {
+      "correct": 472,
+      "incorrect": 0,
+      "abstained": 0,
+      "training": 28,
+      "audits": 12,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "discovery/xnor/4": {
+      "correct": 472,
+      "incorrect": 0,
+      "abstained": 0,
+      "training": 28,
+      "audits": 12,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "discovery/nor/4": {
+      "correct": 472,
+      "incorrect": 0,
+      "abstained": 0,
+      "training": 28,
+      "audits": 12,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "discovery/implication/4": {
+      "correct": 472,
+      "incorrect": 0,
+      "abstained": 0,
+      "training": 28,
+      "audits": 12,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "discovery/shifted_intersection/4": {
+      "correct": 472,
+      "incorrect": 0,
+      "abstained": 0,
+      "training": 28,
+      "audits": 12,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "discovery/addition/4": {
+      "correct": 0,
+      "incorrect": 0,
+      "abstained": 472,
+      "training": 28,
+      "audits": 0,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "discovery/minimum/4": {
+      "correct": 0,
+      "incorrect": 0,
+      "abstained": 472,
+      "training": 28,
+      "audits": 0,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "discovery/random_mapping/4": {
+      "correct": 0,
+      "incorrect": 0,
+      "abstained": 472,
+      "training": 28,
+      "audits": 0,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "source/xor/3": {
+      "correct": 88,
+      "incorrect": 0,
+      "abstained": 0,
+      "training": 28,
+      "audits": 12,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "cold/shifted_xor/3": {
+      "correct": 0,
+      "incorrect": 0,
+      "abstained": 88,
+      "training": 28,
+      "audits": 0,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "reuse/shifted_xor/3": {
+      "correct": 88,
+      "incorrect": 0,
+      "abstained": 0,
+      "training": 28,
+      "audits": 12,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "cold/nested_xor/3": {
+      "correct": 0,
+      "incorrect": 0,
+      "abstained": 88,
+      "training": 28,
+      "audits": 0,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "reuse/nested_xor/3": {
+      "correct": 88,
+      "incorrect": 0,
+      "abstained": 0,
+      "training": 28,
+      "audits": 12,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "cold/shifted_xor/4": {
+      "correct": 0,
+      "incorrect": 0,
+      "abstained": 472,
+      "training": 28,
+      "audits": 0,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "reuse/shifted_xor/4": {
+      "correct": 472,
+      "incorrect": 0,
+      "abstained": 0,
+      "training": 28,
+      "audits": 12,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "cold/nested_xor/4": {
+      "correct": 0,
+      "incorrect": 0,
+      "abstained": 472,
+      "training": 28,
+      "audits": 0,
+      "episodes": 2,
+      "truncated": 0
+    },
+    "reuse/nested_xor/4": {
+      "correct": 472,
+      "incorrect": 0,
+      "abstained": 0,
+      "training": 28,
+      "audits": 12,
+      "episodes": 2,
+      "truncated": 0
+    }
+  },
+  "active_totals": {
+    "episodes": 2,
+    "promoted": 2,
+    "correct": 88,
+    "incorrect": 0,
+    "abstained": 0,
+    "training": 12,
+    "audits": 6
+  }
+}

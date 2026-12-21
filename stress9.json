@@ -1,0 +1,87 @@
+{
+  "common": {
+    "history": {
+      "correct": 6,
+      "held": 0,
+      "wrong": 506
+    },
+    "majority": {
+      "correct": 6,
+      "held": 0,
+      "wrong": 506
+    },
+    "nearby": {
+      "correct": 5,
+      "held": 26,
+      "wrong": 481
+    }
+  },
+  "copies": {
+    "history": {
+      "correct": 69,
+      "held": 35,
+      "wrong": 408
+    },
+    "majority": {
+      "correct": 68,
+      "held": 0,
+      "wrong": 444
+    },
+    "nearby": {
+      "correct": 390,
+      "held": 33,
+      "wrong": 89
+    }
+  },
+  "distorted": {
+    "history": {
+      "correct": 68,
+      "held": 0,
+      "wrong": 444
+    },
+    "majority": {
+      "correct": 68,
+      "held": 0,
+      "wrong": 444
+    },
+    "nearby": {
+      "correct": 68,
+      "held": 30,
+      "wrong": 414
+    }
+  },
+  "ordinary": {
+    "history": {
+      "correct": 506,
+      "held": 0,
+      "wrong": 6
+    },
+    "majority": {
+      "correct": 506,
+      "held": 0,
+      "wrong": 6
+    },
+    "nearby": {
+      "correct": 481,
+      "held": 26,
+      "wrong": 5
+    }
+  },
+  "precise": {
+    "history": {
+      "correct": 439,
+      "held": 73,
+      "wrong": 0
+    },
+    "majority": {
+      "correct": 512,
+      "held": 0,
+      "wrong": 0
+    },
+    "nearby": {
+      "correct": 27,
+      "held": 485,
+      "wrong": 0
+    }
+  }
+}

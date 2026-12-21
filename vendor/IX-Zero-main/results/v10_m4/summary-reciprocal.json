@@ -1,0 +1,7292 @@
+{
+  "changed_aggregate": {
+    "direct_local": {
+      "correct": 0,
+      "probes": 0,
+      "withheld": 2080,
+      "wrong": 0
+    },
+    "fresh_direct_full": {
+      "correct": 2080,
+      "probes": 12116,
+      "withheld": 0,
+      "wrong": 0
+    },
+    "frozen": {
+      "correct": 1018,
+      "probes": 10560,
+      "withheld": 0,
+      "wrong": 1062
+    },
+    "guarded_old": {
+      "correct": 0,
+      "probes": 0,
+      "withheld": 2080,
+      "wrong": 0
+    },
+    "relation_full": {
+      "correct": 2080,
+      "probes": 12116,
+      "withheld": 0,
+      "wrong": 0
+    },
+    "relation_local": {
+      "correct": 1248,
+      "probes": 6336,
+      "withheld": 832,
+      "wrong": 0
+    },
+    "removed": {
+      "correct": 0,
+      "probes": 0,
+      "withheld": 2080,
+      "wrong": 0
+    },
+    "restored": {
+      "correct": 1248,
+      "probes": 6336,
+      "withheld": 832,
+      "wrong": 0
+    },
+    "sham": {
+      "correct": 0,
+      "probes": 0,
+      "withheld": 2080,
+      "wrong": 0
+    },
+    "supplied_relation_full": {
+      "correct": 2080,
+      "probes": 12116,
+      "withheld": 0,
+      "wrong": 0
+    }
+  },
+  "correctly_calibrated_changed_profiles": [
+    "swapped",
+    "selector_moved",
+    "inverted",
+    "nonlocal",
+    "nonlocal_majority"
+  ],
+  "prior_acquisition_cost": {
+    "anchor_label_reads": 416,
+    "anchor_nodes": 172,
+    "anchor_prefix_reads": 384,
+    "anchor_source_raw": 576,
+    "anchor_source_refs": 288,
+    "anchor_validation_raw": 64,
+    "anchor_validation_refs": 32,
+    "prior_candidates": 852,
+    "prior_diagnostic_cases": 3200,
+    "prior_diagnostic_raw": 16256,
+    "prior_feature_requests": 63584,
+    "prior_row_checks": 16098,
+    "prior_source_calls": 18944,
+    "prior_source_raw": 20064,
+    "prior_source_refs": 2336,
+    "prior_validation_raw": 13344,
+    "prior_validation_refs": 2336
+  },
+  "summary": {
+    "biased_all": {
+      "direct_local": {
+        "admitted": 0,
+        "contradictions": 2,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 24,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 48,
+          "unsearched": 0
+        }
+      },
+      "fresh_direct_full": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 96,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 0,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 0,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 256
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2040,
+          "unsearched": 0
+        }
+      },
+      "frozen": {
+        "admitted": 4,
+        "contradictions": 2,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 16,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 16
+          },
+          "B": {
+            "calls": 384,
+            "correct": 67,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 61
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 115,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 141
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 24,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 48,
+          "unsearched": 0
+        }
+      },
+      "guarded_old": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 109,
+          "unsearched": 0
+        }
+      },
+      "relation_full": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 0,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 0,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 256
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2040,
+          "unsearched": 0
+        }
+      },
+      "relation_local": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 0,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 0,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 256
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 109,
+          "unsearched": 0
+        }
+      },
+      "removed": {
+        "admitted": 0,
+        "contradictions": 2,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 24,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 48,
+          "unsearched": 0
+        }
+      },
+      "restored": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 0,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 0,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 256
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 109,
+          "unsearched": 0
+        }
+      },
+      "sham": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 96,
+          "unsearched": 0
+        }
+      },
+      "supplied_relation_full": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 0,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 0,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 256
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2040,
+          "unsearched": 0
+        }
+      }
+    },
+    "biased_relation": {
+      "direct_local": {
+        "admitted": 0,
+        "contradictions": 2,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 24,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 48,
+          "unsearched": 0
+        }
+      },
+      "fresh_direct_full": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 96,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2040,
+          "unsearched": 0
+        }
+      },
+      "frozen": {
+        "admitted": 4,
+        "contradictions": 2,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 16,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 16
+          },
+          "B": {
+            "calls": 384,
+            "correct": 67,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 61
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 115,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 141
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 24,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 48,
+          "unsearched": 0
+        }
+      },
+      "guarded_old": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 98,
+          "unsearched": 0
+        }
+      },
+      "relation_full": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2040,
+          "unsearched": 0
+        }
+      },
+      "relation_local": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 98,
+          "unsearched": 0
+        }
+      },
+      "removed": {
+        "admitted": 0,
+        "contradictions": 2,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 24,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 48,
+          "unsearched": 0
+        }
+      },
+      "restored": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 98,
+          "unsearched": 0
+        }
+      },
+      "sham": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 84,
+          "unsearched": 0
+        }
+      },
+      "supplied_relation_full": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2040,
+          "unsearched": 0
+        }
+      }
+    },
+    "blind": {
+      "direct_local": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 192,
+          "source_refs": 36
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 72,
+          "unsearched": 0
+        }
+      },
+      "fresh_direct_full": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 108,
+          "source_refs": 36
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2044,
+          "unsearched": 0
+        }
+      },
+      "frozen": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 192,
+          "source_refs": 36
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 16,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 16
+          },
+          "B": {
+            "calls": 384,
+            "correct": 63,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 65
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 131,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 125
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 72,
+          "unsearched": 0
+        }
+      },
+      "guarded_old": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 192,
+          "source_refs": 36
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 97,
+          "unsearched": 0
+        }
+      },
+      "relation_full": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 192,
+          "source_refs": 36
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2044,
+          "unsearched": 0
+        }
+      },
+      "relation_local": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 192,
+          "source_refs": 36
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 97,
+          "unsearched": 0
+        }
+      },
+      "removed": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 192,
+          "source_refs": 36
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 72,
+          "unsearched": 0
+        }
+      },
+      "restored": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 192,
+          "source_refs": 36
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 97,
+          "unsearched": 0
+        }
+      },
+      "sham": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 192,
+          "source_refs": 36
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 72,
+          "unsearched": 0
+        }
+      },
+      "supplied_relation_full": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 192,
+          "source_refs": 36
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2044,
+          "unsearched": 0
+        }
+      }
+    },
+    "denied": {
+      "direct_local": {
+        "admitted": 0,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 32,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 48,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 0,
+          "unsearched": 0
+        }
+      },
+      "fresh_direct_full": {
+        "admitted": 0,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 32,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 1024,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 0,
+          "unsearched": 0
+        }
+      },
+      "frozen": {
+        "admitted": 4,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 32,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 0,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 256,
+            "correct": 0,
+            "probes": 128,
+            "reference_reads": 128,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 576,
+            "correct": 0,
+            "probes": 256,
+            "reference_reads": 256,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 48,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 0,
+          "unsearched": 0
+        }
+      },
+      "guarded_old": {
+        "admitted": 0,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 32,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 48,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 0,
+          "unsearched": 0
+        }
+      },
+      "relation_full": {
+        "admitted": 0,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 32,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 1024,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 0,
+          "unsearched": 0
+        }
+      },
+      "relation_local": {
+        "admitted": 0,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 32,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 48,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 0,
+          "unsearched": 0
+        }
+      },
+      "removed": {
+        "admitted": 0,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 32,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 48,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 0,
+          "unsearched": 0
+        }
+      },
+      "restored": {
+        "admitted": 0,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 32,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 48,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 0,
+          "unsearched": 0
+        }
+      },
+      "sham": {
+        "admitted": 0,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 32,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 48,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 0,
+          "unsearched": 0
+        }
+      },
+      "supplied_relation_full": {
+        "admitted": 0,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 32,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 1024,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 0,
+          "unsearched": 0
+        }
+      }
+    },
+    "dynamic": {
+      "direct_local": {
+        "admitted": 0,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 0,
+          "source_refs": 0
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 48,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 0,
+          "unsearched": 0
+        }
+      },
+      "fresh_direct_full": {
+        "admitted": 0,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 0,
+          "source_refs": 0
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 1024,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 0,
+          "unsearched": 0
+        }
+      },
+      "frozen": {
+        "admitted": 4,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 0,
+          "source_refs": 0
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 32,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 128,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 256,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 48,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 0,
+          "unsearched": 0
+        }
+      },
+      "guarded_old": {
+        "admitted": 0,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 0,
+          "source_refs": 0
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 48,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 0,
+          "unsearched": 0
+        }
+      },
+      "relation_full": {
+        "admitted": 0,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 0,
+          "source_refs": 0
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 1024,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 0,
+          "unsearched": 0
+        }
+      },
+      "relation_local": {
+        "admitted": 0,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 0,
+          "source_refs": 0
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 48,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 0,
+          "unsearched": 0
+        }
+      },
+      "removed": {
+        "admitted": 0,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 0,
+          "source_refs": 0
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 48,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 0,
+          "unsearched": 0
+        }
+      },
+      "restored": {
+        "admitted": 0,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 0,
+          "source_refs": 0
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 48,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 0,
+          "unsearched": 0
+        }
+      },
+      "sham": {
+        "admitted": 0,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 0,
+          "source_refs": 0
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 48,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 0,
+          "unsearched": 0
+        }
+      },
+      "supplied_relation_full": {
+        "admitted": 0,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 0,
+          "source_refs": 0
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 1024,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 0,
+          "unsearched": 0
+        }
+      }
+    },
+    "inverted": {
+      "direct_local": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 24,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 48,
+          "unsearched": 0
+        }
+      },
+      "fresh_direct_full": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 96,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2040,
+          "unsearched": 0
+        }
+      },
+      "frozen": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 0,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 32
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 0,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 256
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 24,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 48,
+          "unsearched": 0
+        }
+      },
+      "guarded_old": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 116,
+          "unsearched": 0
+        }
+      },
+      "relation_full": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2040,
+          "unsearched": 0
+        }
+      },
+      "relation_local": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 116,
+          "unsearched": 0
+        }
+      },
+      "removed": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 24,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 48,
+          "unsearched": 0
+        }
+      },
+      "restored": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 116,
+          "unsearched": 0
+        }
+      },
+      "sham": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 90,
+          "unsearched": 0
+        }
+      },
+      "supplied_relation_full": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2040,
+          "unsearched": 0
+        }
+      }
+    },
+    "native": {
+      "direct_local": {
+        "admitted": 0,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 24,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 48,
+          "unsearched": 0
+        }
+      },
+      "fresh_direct_full": {
+        "admitted": 4,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 96,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2040,
+          "unsearched": 0
+        }
+      },
+      "frozen": {
+        "admitted": 4,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 24,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 48,
+          "unsearched": 0
+        }
+      },
+      "guarded_old": {
+        "admitted": 4,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 116,
+          "unsearched": 0
+        }
+      },
+      "relation_full": {
+        "admitted": 4,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2040,
+          "unsearched": 0
+        }
+      },
+      "relation_local": {
+        "admitted": 4,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 116,
+          "unsearched": 0
+        }
+      },
+      "removed": {
+        "admitted": 0,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 24,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 48,
+          "unsearched": 0
+        }
+      },
+      "restored": {
+        "admitted": 4,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 116,
+          "unsearched": 0
+        }
+      },
+      "sham": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 90,
+          "unsearched": 0
+        }
+      },
+      "supplied_relation_full": {
+        "admitted": 4,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2040,
+          "unsearched": 0
+        }
+      }
+    },
+    "no_anchor": {
+      "direct_local": {
+        "admitted": 0,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 48,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 0,
+          "unsearched": 0
+        }
+      },
+      "fresh_direct_full": {
+        "admitted": 0,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 96,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 1024,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 0,
+          "unsearched": 0
+        }
+      },
+      "frozen": {
+        "admitted": 4,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 16,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 16
+          },
+          "B": {
+            "calls": 384,
+            "correct": 67,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 61
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 115,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 141
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 48,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 0,
+          "unsearched": 0
+        }
+      },
+      "guarded_old": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 8,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 122,
+          "unsearched": 0
+        }
+      },
+      "relation_full": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 8,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2032,
+          "unsearched": 0
+        }
+      },
+      "relation_local": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 8,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 122,
+          "unsearched": 0
+        }
+      },
+      "removed": {
+        "admitted": 0,
+        "contradictions": 0,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 48,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 0,
+          "unsearched": 0
+        }
+      },
+      "restored": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 8,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 122,
+          "unsearched": 0
+        }
+      },
+      "sham": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 96,
+          "unsearched": 0
+        }
+      },
+      "supplied_relation_full": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 8,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2032,
+          "unsearched": 0
+        }
+      }
+    },
+    "nonlocal": {
+      "direct_local": {
+        "admitted": 0,
+        "contradictions": 2,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 24,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 48,
+          "unsearched": 0
+        }
+      },
+      "fresh_direct_full": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 96,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 96,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 768,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 2304,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 96,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 768,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 2304,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2040,
+          "unsearched": 0
+        }
+      },
+      "frozen": {
+        "admitted": 4,
+        "contradictions": 2,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 16,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 16
+          },
+          "B": {
+            "calls": 384,
+            "correct": 57,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 71
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 126,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 130
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 24,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 48,
+          "unsearched": 0
+        }
+      },
+      "guarded_old": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 81,
+          "unsearched": 0
+        }
+      },
+      "relation_full": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 96,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 768,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 2304,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 96,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 768,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 2304,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2040,
+          "unsearched": 0
+        }
+      },
+      "relation_local": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 81,
+          "unsearched": 0
+        }
+      },
+      "removed": {
+        "admitted": 0,
+        "contradictions": 2,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 24,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 48,
+          "unsearched": 0
+        }
+      },
+      "restored": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 81,
+          "unsearched": 0
+        }
+      },
+      "sham": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 90,
+          "unsearched": 0
+        }
+      },
+      "supplied_relation_full": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 96,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 768,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 2304,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 96,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 768,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 2304,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2040,
+          "unsearched": 0
+        }
+      }
+    },
+    "nonlocal_majority": {
+      "direct_local": {
+        "admitted": 0,
+        "contradictions": 1,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 24,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 48,
+          "unsearched": 0
+        }
+      },
+      "fresh_direct_full": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 96,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 80,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 634,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1898,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 80,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 634,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1898,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2040,
+          "unsearched": 0
+        }
+      },
+      "frozen": {
+        "admitted": 4,
+        "contradictions": 1,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 24,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 8
+          },
+          "B": {
+            "calls": 384,
+            "correct": 83,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 45
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 134,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 122
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 24,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 48,
+          "unsearched": 0
+        }
+      },
+      "guarded_old": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 100,
+          "unsearched": 0
+        }
+      },
+      "relation_full": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 80,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 634,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1898,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 80,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 634,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1898,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2040,
+          "unsearched": 0
+        }
+      },
+      "relation_local": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 100,
+          "unsearched": 0
+        }
+      },
+      "removed": {
+        "admitted": 0,
+        "contradictions": 1,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 24,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 48,
+          "unsearched": 0
+        }
+      },
+      "restored": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 100,
+          "unsearched": 0
+        }
+      },
+      "sham": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 102,
+          "unsearched": 0
+        }
+      },
+      "supplied_relation_full": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 80,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 634,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1898,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 80,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 634,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1898,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2040,
+          "unsearched": 0
+        }
+      }
+    },
+    "selector_moved": {
+      "direct_local": {
+        "admitted": 0,
+        "contradictions": 2,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 24,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 48,
+          "unsearched": 0
+        }
+      },
+      "fresh_direct_full": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 96,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2040,
+          "unsearched": 0
+        }
+      },
+      "frozen": {
+        "admitted": 4,
+        "contradictions": 2,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 24,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 8
+          },
+          "B": {
+            "calls": 384,
+            "correct": 82,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 46
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 146,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 110
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 24,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 48,
+          "unsearched": 0
+        }
+      },
+      "guarded_old": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 113,
+          "unsearched": 0
+        }
+      },
+      "relation_full": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2040,
+          "unsearched": 0
+        }
+      },
+      "relation_local": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 113,
+          "unsearched": 0
+        }
+      },
+      "removed": {
+        "admitted": 0,
+        "contradictions": 2,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 24,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 48,
+          "unsearched": 0
+        }
+      },
+      "restored": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 113,
+          "unsearched": 0
+        }
+      },
+      "sham": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 96,
+          "unsearched": 0
+        }
+      },
+      "supplied_relation_full": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2040,
+          "unsearched": 0
+        }
+      }
+    },
+    "swapped": {
+      "direct_local": {
+        "admitted": 0,
+        "contradictions": 2,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 24,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 48,
+          "unsearched": 0
+        }
+      },
+      "fresh_direct_full": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 96,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2040,
+          "unsearched": 0
+        }
+      },
+      "frozen": {
+        "admitted": 4,
+        "contradictions": 2,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 16,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 16
+          },
+          "B": {
+            "calls": 384,
+            "correct": 67,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 61
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 115,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 141
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 24,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 48,
+          "unsearched": 0
+        }
+      },
+      "guarded_old": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 109,
+          "unsearched": 0
+        }
+      },
+      "relation_full": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2040,
+          "unsearched": 0
+        }
+      },
+      "relation_local": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 109,
+          "unsearched": 0
+        }
+      },
+      "removed": {
+        "admitted": 0,
+        "contradictions": 2,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 24,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 48,
+          "unsearched": 0
+        }
+      },
+      "restored": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 109,
+          "unsearched": 0
+        }
+      },
+      "sham": {
+        "admitted": 0,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 0,
+          "direct_validation_refs": 0,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {},
+        "target": {
+          "A": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 32,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 0,
+            "correct": 0,
+            "probes": 0,
+            "reference_reads": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 0,
+        "work": {
+          "candidates": 48,
+          "constraint_checks": 96,
+          "unsearched": 0
+        }
+      },
+      "supplied_relation_full": {
+        "admitted": 4,
+        "contradictions": 4,
+        "cost": {
+          "direct_validation_raw": 96,
+          "direct_validation_refs": 32,
+          "source_raw": 180,
+          "source_refs": 32
+        },
+        "descendant_validation": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "target": {
+          "A": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 64,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "B": {
+            "calls": 384,
+            "correct": 128,
+            "probes": 512,
+            "reference_reads": 128,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "C": {
+            "calls": 1280,
+            "correct": 256,
+            "probes": 1536,
+            "reference_reads": 256,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "unrelated": {
+            "calls": 32,
+            "correct": 32,
+            "probes": 32,
+            "reference_reads": 32,
+            "withheld": 0,
+            "wrong": 0
+          }
+        },
+        "viable": 4,
+        "work": {
+          "candidates": 1024,
+          "constraint_checks": 2040,
+          "unsearched": 0
+        }
+      }
+    }
+  }
+}

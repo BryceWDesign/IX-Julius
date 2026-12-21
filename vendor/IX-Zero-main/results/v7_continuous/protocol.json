@@ -1,0 +1,25 @@
+{
+  "confirmation": {
+    "held": 48,
+    "queries": 24,
+    "seed": 888470,
+    "sha256": "81c28880d8b16708ac72efb42044f2ef248de2c52232951ce38efa55053f8673",
+    "trials": 1
+  },
+  "original_world_sha256": "add0480b3463ea5d2103f4a2850ed9332c767964a4465b3bd20a679e3f20f861",
+  "primary": {
+    "held": 48,
+    "queries": 24,
+    "seed": 764930,
+    "sha256": "5ba5f63c2b9183d4bd49161a15a702ff6f0d74bc18895b38f3e3720f0dd31979",
+    "trials": 2
+  },
+  "scope": "fresh authored fixtures, not independent external benchmarks; simulated distinct signed roots; no external software execution",
+  "source_sha256": {
+    "ix_zero/continuous_cli.py": "7a43311ae0d9de5997d03dff6f991dd4a5bf8abf4d40730fd0243a4a0fd3808f",
+    "ix_zero/continuous_semantics.py": "3dd3ea3d0c3cb993e85651c6e0e63142943fffe9c70cb4c46ce9c180d61c6413",
+    "tests/test_continuous_semantics.py": "e286d082432debf7b6c6f8616e2c2ceb7ff14b6a397353c969b8744f77d7d951",
+    "tools/continuous_campaign.py": "5c229ae9f375ca4749cb6c08c0307f032c3ad2ba9b079abf7ebbd64d27f1b3cc",
+    "tools/continuous_world_replay.py": "9f2d582d68e5143216d6b25d8fd8cdbff3b4bf088dcf34964bfa40ee2954641b"
+  }
+}

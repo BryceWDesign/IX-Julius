@@ -1,0 +1,237 @@
+{
+  "summary": {
+    "primitive": {
+      "tasks": 400,
+      "score": {
+        "correct": 1,
+        "wrong": 0,
+        "withheld": 418,
+        "exact_task": 1
+      },
+      "work": {
+        "candidates": 7200,
+        "examples": 7235,
+        "instructions": 6830,
+        "input_cells": 1628486,
+        "mapping_cells": 59001,
+        "ranking_rows": 0,
+        "relational_candidates": 0
+      }
+    },
+    "fixed_composition": {
+      "tasks": 400,
+      "score": {
+        "correct": 1,
+        "wrong": 0,
+        "withheld": 418,
+        "exact_task": 1
+      },
+      "work": {
+        "candidates": 51200,
+        "examples": 51370,
+        "instructions": 95067,
+        "input_cells": 22098981,
+        "mapping_cells": 294970,
+        "ranking_rows": 0,
+        "relational_candidates": 0
+      }
+    },
+    "macro_composition": {
+      "tasks": 400,
+      "score": {
+        "correct": 1,
+        "wrong": 0,
+        "withheld": 418,
+        "exact_task": 1
+      },
+      "work": {
+        "candidates": 51200,
+        "examples": 51367,
+        "instructions": 97478,
+        "input_cells": 22774572,
+        "mapping_cells": 306780,
+        "ranking_rows": 0,
+        "relational_candidates": 0
+      }
+    },
+    "sham_composition": {
+      "tasks": 400,
+      "score": {
+        "correct": 1,
+        "wrong": 0,
+        "withheld": 418,
+        "exact_task": 1
+      },
+      "work": {
+        "candidates": 51200,
+        "examples": 51366,
+        "instructions": 96506,
+        "input_cells": 22528570,
+        "mapping_cells": 282967,
+        "ranking_rows": 0,
+        "relational_candidates": 0
+      }
+    },
+    "random_composition": {
+      "tasks": 400,
+      "score": {
+        "correct": 1,
+        "wrong": 1,
+        "withheld": 417,
+        "exact_task": 1
+      },
+      "work": {
+        "candidates": 51200,
+        "examples": 51345,
+        "instructions": 96325,
+        "input_cells": 20216931,
+        "mapping_cells": 162886,
+        "ranking_rows": 122800,
+        "relational_candidates": 0
+      }
+    },
+    "geometry_composition": {
+      "tasks": 400,
+      "score": {
+        "correct": 1,
+        "wrong": 1,
+        "withheld": 417,
+        "exact_task": 1
+      },
+      "work": {
+        "candidates": 51200,
+        "examples": 51492,
+        "instructions": 98669,
+        "input_cells": 19821832,
+        "mapping_cells": 355677,
+        "ranking_rows": 122800,
+        "relational_candidates": 0
+      }
+    },
+    "untrained_neural": {
+      "tasks": 400,
+      "score": {
+        "correct": 0,
+        "wrong": 1,
+        "withheld": 418,
+        "exact_task": 0
+      },
+      "work": {
+        "candidates": 51200,
+        "examples": 51374,
+        "instructions": 98177,
+        "input_cells": 20568367,
+        "mapping_cells": 181437,
+        "ranking_rows": 122800,
+        "relational_candidates": 0
+      }
+    },
+    "neural_composition": {
+      "tasks": 400,
+      "score": {
+        "correct": 1,
+        "wrong": 1,
+        "withheld": 417,
+        "exact_task": 1
+      },
+      "work": {
+        "candidates": 51200,
+        "examples": 51374,
+        "instructions": 95523,
+        "input_cells": 20284292,
+        "mapping_cells": 214692,
+        "ranking_rows": 122800,
+        "relational_candidates": 0
+      }
+    },
+    "neural_macro_composition": {
+      "tasks": 400,
+      "score": {
+        "correct": 0,
+        "wrong": 1,
+        "withheld": 418,
+        "exact_task": 0
+      },
+      "work": {
+        "candidates": 51200,
+        "examples": 51372,
+        "instructions": 98931,
+        "input_cells": 20985756,
+        "mapping_cells": 226130,
+        "ranking_rows": 136800,
+        "relational_candidates": 0
+      }
+    }
+  },
+  "source_work": {
+    "candidates": 40970,
+    "examples": 41341,
+    "instructions": 82850,
+    "input_cells": 10932550,
+    "mapping_cells": 111952,
+    "ranking_rows": 0,
+    "relational_candidates": 0
+  },
+  "library_size": 1,
+  "bridge": {
+    "tasks": 20,
+    "v9": {
+      "correct": 2,
+      "wrong": 0,
+      "withheld": 21,
+      "exact_task": 2
+    },
+    "combined": {
+      "correct": 2,
+      "wrong": 0,
+      "withheld": 21,
+      "exact_task": 2
+    },
+    "extra_relational_attempts": 2304
+  },
+  "authored_control": {
+    "primitive": {
+      "correct": 0,
+      "wrong": 0,
+      "withheld": 5,
+      "exact_task": 0
+    },
+    "composed": {
+      "correct": 5,
+      "wrong": 0,
+      "withheld": 0,
+      "exact_task": 1
+    },
+    "recalled": {
+      "correct": 5,
+      "wrong": 0,
+      "withheld": 0,
+      "exact_task": 1
+    },
+    "removed": {
+      "correct": 0,
+      "wrong": 0,
+      "withheld": 5,
+      "exact_task": 0
+    }
+  },
+  "neural": {
+    "initial_seed": 20261214,
+    "width": 66,
+    "hidden": 16,
+    "source_feature_rows": 1994,
+    "positives": 30,
+    "feature_sha256": "3f532467c6fe0d4c89805d1ed5d412865cd1cce795baa0cc4589763af5d1e19f",
+    "label_sha256": "0ed10b9c60d3c30de43981791d4a46212f2cd23f6e06798df72ebf2884510c5f",
+    "custom_training_rows": 79760,
+    "torch_training_rows": 79760,
+    "parity_control_rows": 79760,
+    "matrix_parameter_count": 1089,
+    "max_parameter_delta": 1.1102230246251565e-16,
+    "max_logit_delta": 1.7763568394002505e-15,
+    "numpy_version": "2.3.5",
+    "torch_version": "2.10.0+cpu",
+    "pretrained": false,
+    "external_inference": false
+  }
+}

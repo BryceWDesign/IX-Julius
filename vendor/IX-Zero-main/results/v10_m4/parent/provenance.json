@@ -1,0 +1,14 @@
+{
+  "version": "10.0.0",
+  "archive": "IX-Zero-v10.0.0-Milestone3.zip",
+  "archive_sha256": "8b502e0ed959ec8279c23d988a5dcabc0dc7a703414afbef68cb8612ab2b2219",
+  "manifest_entries": 1192,
+  "manifest_sha256": "382a582d3723e437add955f76cf9b41a395ff385216dc606c317145024993afc",
+  "changed_paths": [
+    "README.md",
+    ".github/workflows/ci.yml",
+    "docs/V10_ROADMAP.md",
+    "docs/RELEASE_VALIDATION.md",
+    "results/README.md"
+  ]
+}

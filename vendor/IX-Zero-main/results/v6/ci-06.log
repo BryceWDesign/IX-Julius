@@ -1,0 +1,14 @@
+{
+  "adaptive": {
+    "correct": 289,
+    "incorrect": 0,
+    "abstained": 77,
+    "episodes": 18
+  },
+  "strict": {
+    "correct": 289,
+    "incorrect": 0,
+    "abstained": 77,
+    "episodes": 18
+  }
+}

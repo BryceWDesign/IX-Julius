@@ -1,0 +1,5 @@
+# Post-primary polarity check
+
+The reversed reply failure motivated a separate check on eight fresh seeds 102000 through 102007 across four layouts. Keep the same two-question budget. Use threshold and radius only. Give each parameter two equally weighted possible channels, always honest or always inverted. Both leave the actual targets unchanged. Ask only where the original native readers agreed. Compare with the original trusting active policy and the best fixed subset under the expanded family. Also run a channel that answers honestly once and reverses the second answer, outside the expanded family. Report all outcomes. This is a post-hoc sensitivity check without an external trust anchor. No promotion.
+
+The first follow-up implementation erroneously assigned unknown targets to every inverted hypothesis. Its complete abstention on inverted replies exposed the error. Corrected the expansion to preserve all target bits as specified, added a target preservation test and repeated both native runs from scratch on the same seeds. Discarded the faulty results. The primary experiment is unaffected.

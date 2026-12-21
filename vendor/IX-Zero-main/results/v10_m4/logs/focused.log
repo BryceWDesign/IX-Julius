@@ -1,0 +1,30 @@
+test_biased_relation_caught_by_direct_validation (test_reciprocal_v10.ReciprocalTests.test_biased_relation_caught_by_direct_validation) ... ok
+test_blind_conflict (test_reciprocal_v10.ReciprocalTests.test_blind_conflict) ... ok
+test_budget_exhausted_no_inference (test_reciprocal_v10.ReciprocalTests.test_budget_exhausted_no_inference) ... ok
+test_claimed_readings_cannot_replace_receipts (test_reciprocal_v10.ReciprocalTests.test_claimed_readings_cannot_replace_receipts) ... ok
+test_denied_probes_not_imputed (test_reciprocal_v10.ReciprocalTests.test_denied_probes_not_imputed) ... ok
+test_duplicate_episode (test_reciprocal_v10.ReciprocalTests.test_duplicate_episode) ... ok
+test_dynamic_scope_no_actions (test_reciprocal_v10.ReciprocalTests.test_dynamic_scope_no_actions) ... ok
+test_incomplete_search_not_unique (test_reciprocal_v10.ReciprocalTests.test_incomplete_search_not_unique) ... ok
+test_invalid_order (test_reciprocal_v10.ReciprocalTests.test_invalid_order) ... ok
+test_learned_relation_actual_dependency (test_reciprocal_v10.ReciprocalTests.test_learned_relation_actual_dependency) ... ok
+test_local_language_is_strict_subset (test_reciprocal_v10.ReciprocalTests.test_local_language_is_strict_subset) ... ok
+test_missing_reference_grant_no_actions (test_reciprocal_v10.ReciprocalTests.test_missing_reference_grant_no_actions) ... ok
+test_new_program_executable (test_reciprocal_v10.ReciprocalTests.test_new_program_executable) ... ok
+test_no_anchor_complement_ambiguity (test_reciprocal_v10.ReciprocalTests.test_no_anchor_complement_ambiguity) ... ok
+test_no_retroactive_mutation (test_reciprocal_v10.ReciprocalTests.test_no_retroactive_mutation) ... ok
+test_nonlocal_search_failure_then_full (test_reciprocal_v10.ReciprocalTests.test_nonlocal_search_failure_then_full) ... ok
+test_quarantine_keeps_unrelated (test_reciprocal_v10.ReciprocalTests.test_quarantine_keeps_unrelated) ... ok
+test_rebind_preserves_unrelated_and_old_bank (test_reciprocal_v10.ReciprocalTests.test_rebind_preserves_unrelated_and_old_bank) ... ok
+test_rebind_rejects_alias (test_reciprocal_v10.ReciprocalTests.test_rebind_rejects_alias) ... ok
+test_reference_false_but_consistent (test_reciprocal_v10.ReciprocalTests.test_reference_false_but_consistent) ... ok
+test_remove_descendant_loses_identifiability (test_reciprocal_v10.ReciprocalTests.test_remove_descendant_loses_identifiability) ... ok
+test_restored_json_same_effect (test_reciprocal_v10.ReciprocalTests.test_restored_json_same_effect) ... ok
+test_shift_repair_from_descendant (test_reciprocal_v10.ReciprocalTests.test_shift_repair_from_descendant) ... ok
+test_tampered_raw_receipt (test_reciprocal_v10.ReciprocalTests.test_tampered_raw_receipt) ... ok
+test_tampered_reference (test_reciprocal_v10.ReciprocalTests.test_tampered_reference) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 1.137s
+
+OK

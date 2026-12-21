@@ -1,0 +1,18 @@
+test_alternate_alignment (test_structural.StructuralTests.test_alternate_alignment) ... ok
+test_audit_scope_and_labels_do_not_select_program (test_structural.StructuralTests.test_audit_scope_and_labels_do_not_select_program) ... ok
+test_failed_search_is_visible_to_mirror (test_structural.StructuralTests.test_failed_search_is_visible_to_mirror) ... ok
+test_flat_translation_matches_original_model (test_structural.StructuralTests.test_flat_translation_matches_original_model) ... ok
+test_provenance_and_disjoint_scope (test_structural.StructuralTests.test_provenance_and_disjoint_scope) ... ok
+test_recursive_decomposition_is_not_fixed_flat_search (test_structural.StructuralTests.test_recursive_decomposition_is_not_fixed_flat_search) ... ok
+test_report_is_not_mutable_state (test_structural.StructuralTests.test_report_is_not_mutable_state) ... ok
+test_reuse_and_transitive_withdrawal (test_structural.StructuralTests.test_reuse_and_transitive_withdrawal) ... ok
+test_structured_type_and_resource_bounds (test_structural.StructuralTests.test_structured_type_and_resource_bounds) ... ok
+test_symbolic_grouping_and_new_symbols (test_structural.StructuralTests.test_symbolic_grouping_and_new_symbols) ... ok
+test_unqueried_pool_label_isolation (test_structural.StructuralTests.test_unqueried_pool_label_isolation) ... ok
+test_variable_length_map_and_empty (test_structural.StructuralTests.test_variable_length_map_and_empty) ... ok
+test_workspace_cross_memory_bridge_and_checkpoint (test_structural.StructuralTests.test_workspace_cross_memory_bridge_and_checkpoint) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 10.049s
+
+OK

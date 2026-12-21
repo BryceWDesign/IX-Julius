@@ -1,0 +1,16 @@
+[
+  {
+    "index": 2,
+    "command": "python -m ix_zero.experiment --trials 2 --out .ixzero-ci-campaign.json",
+    "exit": 0,
+    "seconds": 1.634,
+    "replay_equal_excluding_timing": true
+  },
+  {
+    "index": 3,
+    "command": "python -m ix_zero.validation --trials 2 --out .ixzero-ci-validation.json",
+    "exit": 0,
+    "seconds": 1.483,
+    "replay_equal_excluding_timing": true
+  }
+]

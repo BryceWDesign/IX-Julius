@@ -1,0 +1,8 @@
+{
+  "answers": 512,
+  "base_errors": 0,
+  "shared": 192,
+  "shared_shift_errors": 192,
+  "shift_errors": 512,
+  "targets": 512
+}

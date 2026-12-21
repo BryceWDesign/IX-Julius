@@ -1,0 +1,1 @@
+{"command": "python -m ix_zero.development_v9 --trials 1 --check --out .ixzero-v9-ci.json", "exit": 0, "seconds": 110.972}

@@ -1,0 +1,14 @@
+{
+  "2_answers": 512,
+  "2_shift_errors": 512,
+  "3_answers": 468,
+  "3_shift_errors": 468,
+  "combined_answers": 512,
+  "combined_base_errors": 0,
+  "combined_shift_errors": 512,
+  "screened_answers": 512,
+  "screened_base_errors": 0,
+  "screened_shift_errors": 512,
+  "shared_screened": 0,
+  "targets": 512
+}

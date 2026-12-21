@@ -1,0 +1,22 @@
+test_audit_disagreement_partial_retention (test_continuous_semantics.ContinuousTests.test_audit_disagreement_partial_retention) ... ok
+test_audit_renamed_development_collision (test_continuous_semantics.ContinuousTests.test_audit_renamed_development_collision) ... ok
+test_checkpoint_replays_signed_evidence_and_detects_tampering (test_continuous_semantics.ContinuousTests.test_checkpoint_replays_signed_evidence_and_detects_tampering) ... ok
+test_cross_concept_dependency_propagates (test_continuous_semantics.ContinuousTests.test_cross_concept_dependency_propagates) ... ok
+test_draft_not_executable_before_audit (test_continuous_semantics.ContinuousTests.test_draft_not_executable_before_audit) ... ok
+test_exact_polynomial_world (test_continuous_semantics.ContinuousTests.test_exact_polynomial_world) ... ok
+test_exact_unique_and_rank_deficiency (test_continuous_semantics.ContinuousTests.test_exact_unique_and_rank_deficiency) ... ok
+test_model_identity_and_planning (test_continuous_semantics.ContinuousTests.test_model_identity_and_planning) ... ok
+test_monitor_revisits_after_prior_unchanged_window (test_continuous_semantics.ContinuousTests.test_monitor_revisits_after_prior_unchanged_window) ... ok
+test_native_prior_full_model_and_same_name_revision (test_continuous_semantics.ContinuousTests.test_native_prior_full_model_and_same_name_revision) ... ok
+test_new_evidence_cancels_frozen_scope (test_continuous_semantics.ContinuousTests.test_new_evidence_cancels_frozen_scope) ... ok
+test_nonlocal_change_withdraws_all (test_continuous_semantics.ContinuousTests.test_nonlocal_change_withdraws_all) ... ok
+test_original_memory_still_rejects_same_name (test_continuous_semantics.ContinuousTests.test_original_memory_still_rejects_same_name) ... ok
+test_rare_gate_is_found_and_repaired (test_continuous_semantics.ContinuousTests.test_rare_gate_is_found_and_repaired) ... ok
+test_schema_change_fails_closed (test_continuous_semantics.ContinuousTests.test_schema_change_fails_closed) ... ok
+test_signed_scope_tampering_and_shared_roots (test_continuous_semantics.ContinuousTests.test_signed_scope_tampering_and_shared_roots) ... ok
+test_work_stop_can_resume (test_continuous_semantics.ContinuousTests.test_work_stop_can_resume) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 27.117s
+
+OK

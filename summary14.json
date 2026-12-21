@@ -1,0 +1,3273 @@
+{
+  "checks": {
+    "141000": {
+      "gaps": {
+        "direct": 468,
+        "mixed": 272,
+        "parent": 640,
+        "pooled": 640,
+        "pooled2": 0,
+        "raw": 640,
+        "removed": 464,
+        "reverse": 506,
+        "sham": 544,
+        "single": 454,
+        "tree": 740
+      },
+      "passed": true
+    },
+    "141001": {
+      "gaps": {
+        "direct": 484,
+        "mixed": 224,
+        "parent": 640,
+        "pooled": 640,
+        "pooled2": 0,
+        "raw": 640,
+        "removed": 480,
+        "reverse": 522,
+        "sham": 544,
+        "single": 470,
+        "tree": 754
+      },
+      "passed": true
+    },
+    "141002": {
+      "gaps": {
+        "direct": 484,
+        "mixed": 224,
+        "parent": 640,
+        "pooled": 640,
+        "pooled2": 0,
+        "raw": 640,
+        "removed": 464,
+        "reverse": 506,
+        "sham": 544,
+        "single": 454,
+        "tree": 754
+      },
+      "passed": true
+    },
+    "141003": {
+      "gaps": {
+        "direct": 484,
+        "mixed": 224,
+        "parent": 640,
+        "pooled": 640,
+        "pooled2": 0,
+        "raw": 640,
+        "removed": 480,
+        "reverse": 522,
+        "sham": 560,
+        "single": 470,
+        "tree": 734
+      },
+      "passed": true
+    },
+    "141004": {
+      "gaps": {
+        "direct": 516,
+        "mixed": 272,
+        "parent": 688,
+        "pooled": 688,
+        "pooled2": 0,
+        "raw": 688,
+        "removed": 528,
+        "reverse": 528,
+        "sham": 608,
+        "single": 518,
+        "tree": 780
+      },
+      "passed": true
+    },
+    "141005": {
+      "gaps": {
+        "direct": 500,
+        "mixed": 272,
+        "parent": 656,
+        "pooled": 656,
+        "pooled2": 0,
+        "raw": 656,
+        "removed": 496,
+        "reverse": 538,
+        "sham": 560,
+        "single": 486,
+        "tree": 780
+      },
+      "passed": true
+    },
+    "141006": {
+      "gaps": {
+        "direct": 494,
+        "mixed": 224,
+        "parent": 640,
+        "pooled": 640,
+        "pooled2": 0,
+        "raw": 640,
+        "removed": 480,
+        "reverse": 522,
+        "sham": 544,
+        "single": 470,
+        "tree": 728
+      },
+      "passed": true
+    },
+    "141007": {
+      "gaps": {
+        "direct": 468,
+        "mixed": 272,
+        "parent": 640,
+        "pooled": 640,
+        "pooled2": 0,
+        "raw": 640,
+        "removed": 464,
+        "reverse": 506,
+        "sham": 544,
+        "single": 454,
+        "tree": 754
+      },
+      "passed": true
+    },
+    "141008": {
+      "gaps": {
+        "direct": 484,
+        "mixed": 272,
+        "parent": 640,
+        "pooled": 640,
+        "pooled2": 0,
+        "raw": 640,
+        "removed": 480,
+        "reverse": 522,
+        "sham": 560,
+        "single": 470,
+        "tree": 754
+      },
+      "passed": true
+    },
+    "141009": {
+      "gaps": {
+        "direct": 484,
+        "mixed": 272,
+        "parent": 640,
+        "pooled": 640,
+        "pooled2": 0,
+        "raw": 640,
+        "removed": 480,
+        "reverse": 522,
+        "sham": 544,
+        "single": 470,
+        "tree": 754
+      },
+      "passed": true
+    },
+    "141010": {
+      "gaps": {
+        "direct": 482,
+        "mixed": 240,
+        "parent": 656,
+        "pooled": 656,
+        "pooled2": 0,
+        "raw": 656,
+        "removed": 480,
+        "reverse": 522,
+        "sham": 560,
+        "single": 470,
+        "tree": 768
+      },
+      "passed": true
+    },
+    "141011": {
+      "gaps": {
+        "direct": 484,
+        "mixed": 272,
+        "parent": 640,
+        "pooled": 640,
+        "pooled2": 0,
+        "raw": 640,
+        "removed": 480,
+        "reverse": 522,
+        "sham": 560,
+        "single": 470,
+        "tree": 754
+      },
+      "passed": true
+    },
+    "141012": {
+      "gaps": {
+        "direct": 472,
+        "mixed": 272,
+        "parent": 640,
+        "pooled": 640,
+        "pooled2": 0,
+        "raw": 640,
+        "removed": 480,
+        "reverse": 522,
+        "sham": 560,
+        "single": 470,
+        "tree": 752
+      },
+      "passed": true
+    },
+    "141013": {
+      "gaps": {
+        "direct": 468,
+        "mixed": 272,
+        "parent": 640,
+        "pooled": 640,
+        "pooled2": 0,
+        "raw": 640,
+        "removed": 480,
+        "reverse": 522,
+        "sham": 544,
+        "single": 470,
+        "tree": 754
+      },
+      "passed": true
+    },
+    "141014": {
+      "gaps": {
+        "direct": 484,
+        "mixed": 224,
+        "parent": 640,
+        "pooled": 640,
+        "pooled2": 0,
+        "raw": 640,
+        "removed": 464,
+        "reverse": 506,
+        "sham": 544,
+        "single": 464,
+        "tree": 716
+      },
+      "passed": true
+    },
+    "141015": {
+      "gaps": {
+        "direct": 484,
+        "mixed": 272,
+        "parent": 640,
+        "pooled": 640,
+        "pooled2": 0,
+        "raw": 640,
+        "removed": 480,
+        "reverse": 522,
+        "sham": 560,
+        "single": 470,
+        "tree": 754
+      },
+      "passed": true
+    },
+    "all": {
+      "gaps": {
+        "direct": 516,
+        "mixed": 272,
+        "parent": 688,
+        "pooled": 688,
+        "pooled2": 0,
+        "raw": 688,
+        "removed": 512,
+        "reverse": 554,
+        "sham": 592,
+        "single": 502,
+        "tree": 802
+      },
+      "passed": true
+    }
+  },
+  "counts": {
+    "compressed": 38,
+    "first": 16,
+    "outside": 38,
+    "reads_first": 16,
+    "same_sham": 0,
+    "second": 16,
+    "second_after_bypass": 0
+  },
+  "digest": "213cf6515f782612bd2714a8cc767ccbcda686bd1aa5709eefafa4d0d4ad40f2",
+  "passed": true,
+  "records": [
+    {
+      "program": [
+        [
+          0,
+          2,
+          4,
+          2
+        ],
+        [
+          1,
+          0,
+          3,
+          8
+        ]
+      ],
+      "seed": 141000,
+      "widths": {
+        "and": [
+          4,
+          2
+        ],
+        "or": [
+          4,
+          2
+        ],
+        "shift": [
+          1,
+          5
+        ],
+        "xor": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "program": [
+        [
+          0,
+          3,
+          4,
+          4
+        ],
+        [
+          5,
+          0,
+          2,
+          8
+        ]
+      ],
+      "seed": 141001,
+      "widths": {
+        "and": [
+          4,
+          2
+        ],
+        "or": [
+          2,
+          2
+        ],
+        "shift": [
+          1,
+          5
+        ],
+        "xor": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "program": [
+        [
+          5,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          5,
+          14
+        ]
+      ],
+      "seed": 141002,
+      "widths": {
+        "and": [
+          4,
+          2
+        ],
+        "or": [
+          4,
+          2
+        ],
+        "shift": [
+          1,
+          5
+        ],
+        "xor": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "program": [
+        [
+          4,
+          0,
+          3,
+          4
+        ],
+        [
+          5,
+          2,
+          4,
+          2
+        ]
+      ],
+      "seed": 141003,
+      "widths": {
+        "and": [
+          4,
+          2
+        ],
+        "or": [
+          2,
+          2
+        ],
+        "shift": [
+          1,
+          5
+        ],
+        "xor": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "program": [
+        [
+          4,
+          0,
+          2,
+          2
+        ],
+        [
+          3,
+          1,
+          4,
+          8
+        ]
+      ],
+      "seed": 141004,
+      "widths": {
+        "and": [
+          4,
+          2
+        ],
+        "or": [
+          4,
+          2
+        ],
+        "shift": [
+          1,
+          5
+        ],
+        "xor": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "program": [
+        [
+          0,
+          3,
+          5,
+          8
+        ],
+        [
+          4,
+          0,
+          1,
+          4
+        ]
+      ],
+      "seed": 141005,
+      "widths": {
+        "and": [
+          4,
+          2
+        ],
+        "or": [
+          2,
+          2
+        ],
+        "shift": [
+          1,
+          5
+        ],
+        "xor": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "program": [
+        [
+          4,
+          0,
+          5,
+          4
+        ],
+        [
+          2,
+          3,
+          4,
+          14
+        ]
+      ],
+      "seed": 141006,
+      "widths": {
+        "and": [
+          4,
+          2
+        ],
+        "or": [
+          2,
+          2
+        ],
+        "shift": [
+          1,
+          5
+        ],
+        "xor": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "program": [
+        [
+          3,
+          4,
+          5,
+          2
+        ],
+        [
+          2,
+          1,
+          3,
+          2
+        ]
+      ],
+      "seed": 141007,
+      "widths": {
+        "and": [
+          4,
+          2
+        ],
+        "or": [
+          4,
+          2
+        ],
+        "shift": [
+          1,
+          5
+        ],
+        "xor": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "program": [
+        [
+          3,
+          1,
+          5,
+          8
+        ],
+        [
+          4,
+          2,
+          3,
+          2
+        ]
+      ],
+      "seed": 141008,
+      "widths": {
+        "and": [
+          4,
+          2
+        ],
+        "or": [
+          2,
+          2
+        ],
+        "shift": [
+          1,
+          5
+        ],
+        "xor": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "program": [
+        [
+          0,
+          2,
+          5,
+          2
+        ],
+        [
+          1,
+          0,
+          3,
+          4
+        ]
+      ],
+      "seed": 141009,
+      "widths": {
+        "and": [
+          4,
+          2
+        ],
+        "or": [
+          2,
+          2
+        ],
+        "shift": [
+          1,
+          5
+        ],
+        "xor": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "program": [
+        [
+          3,
+          0,
+          2,
+          14
+        ],
+        [
+          4,
+          1,
+          3,
+          14
+        ]
+      ],
+      "seed": 141010,
+      "widths": {
+        "and": [
+          4,
+          2
+        ],
+        "or": [
+          4,
+          2
+        ],
+        "shift": [
+          1,
+          5
+        ],
+        "xor": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "program": [
+        [
+          4,
+          0,
+          2,
+          2
+        ],
+        [
+          5,
+          1,
+          4,
+          8
+        ]
+      ],
+      "seed": 141011,
+      "widths": {
+        "and": [
+          4,
+          2
+        ],
+        "or": [
+          2,
+          2
+        ],
+        "shift": [
+          1,
+          5
+        ],
+        "xor": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "program": [
+        [
+          3,
+          2,
+          4,
+          8
+        ],
+        [
+          1,
+          0,
+          3,
+          2
+        ]
+      ],
+      "seed": 141012,
+      "widths": {
+        "and": [
+          4,
+          2
+        ],
+        "or": [
+          2,
+          2
+        ],
+        "shift": [
+          1,
+          5
+        ],
+        "xor": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "program": [
+        [
+          5,
+          0,
+          1,
+          8
+        ],
+        [
+          4,
+          3,
+          5,
+          8
+        ]
+      ],
+      "seed": 141013,
+      "widths": {
+        "and": [
+          4,
+          2
+        ],
+        "or": [
+          2,
+          2
+        ],
+        "shift": [
+          1,
+          5
+        ],
+        "xor": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "program": [
+        [
+          5,
+          0,
+          1,
+          14
+        ],
+        [
+          4,
+          3,
+          5,
+          2
+        ]
+      ],
+      "seed": 141014,
+      "widths": {
+        "and": [
+          4,
+          2
+        ],
+        "or": [
+          4,
+          2
+        ],
+        "shift": [
+          1,
+          5
+        ],
+        "xor": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "program": [
+        [
+          2,
+          1,
+          4,
+          8
+        ],
+        [
+          3,
+          2,
+          5,
+          14
+        ]
+      ],
+      "seed": 141015,
+      "widths": {
+        "and": [
+          4,
+          2
+        ],
+        "or": [
+          2,
+          2
+        ],
+        "shift": [
+          1,
+          5
+        ],
+        "xor": [
+          3,
+          2
+        ]
+      }
+    }
+  ],
+  "results": {
+    "and": {
+      "agreement": {
+        "chain": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "compiled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "direct": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "mixed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "parent": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "pooled2": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "chain": {
+          "correct": 216,
+          "held": 32,
+          "loss": 80,
+          "wrong": 8
+        },
+        "compiled": {
+          "correct": 216,
+          "held": 32,
+          "loss": 80,
+          "wrong": 8
+        },
+        "direct": {
+          "correct": 15,
+          "held": 240,
+          "loss": 246,
+          "wrong": 1
+        },
+        "mixed": {
+          "correct": 136,
+          "held": 112,
+          "loss": 160,
+          "wrong": 8
+        },
+        "parent": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "pooled2": {
+          "correct": 216,
+          "held": 32,
+          "loss": 80,
+          "wrong": 8
+        },
+        "raw": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 16,
+          "held": 240,
+          "loss": 240,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 216,
+          "held": 32,
+          "loss": 80,
+          "wrong": 8
+        },
+        "reverse": {
+          "correct": 9,
+          "held": 240,
+          "loss": 282,
+          "wrong": 7
+        },
+        "sham": {
+          "correct": 16,
+          "held": 240,
+          "loss": 240,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 31,
+          "held": 224,
+          "loss": 230,
+          "wrong": 1
+        },
+        "tree": {
+          "correct": 50,
+          "held": 176,
+          "loss": 356,
+          "wrong": 30
+        }
+      },
+      "vincent": {
+        "chain": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "compiled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "direct": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "mixed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "parent": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "pooled2": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        }
+      },
+      "zero": {
+        "chain": {
+          "correct": 216,
+          "held": 32,
+          "loss": 80,
+          "wrong": 8
+        },
+        "compiled": {
+          "correct": 216,
+          "held": 32,
+          "loss": 80,
+          "wrong": 8
+        },
+        "direct": {
+          "correct": 15,
+          "held": 240,
+          "loss": 246,
+          "wrong": 1
+        },
+        "mixed": {
+          "correct": 136,
+          "held": 112,
+          "loss": 160,
+          "wrong": 8
+        },
+        "parent": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "pooled2": {
+          "correct": 216,
+          "held": 32,
+          "loss": 80,
+          "wrong": 8
+        },
+        "raw": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 16,
+          "held": 240,
+          "loss": 240,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 216,
+          "held": 32,
+          "loss": 80,
+          "wrong": 8
+        },
+        "reverse": {
+          "correct": 9,
+          "held": 240,
+          "loss": 282,
+          "wrong": 7
+        },
+        "sham": {
+          "correct": 16,
+          "held": 240,
+          "loss": 240,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 31,
+          "held": 224,
+          "loss": 230,
+          "wrong": 1
+        },
+        "tree": {
+          "correct": 50,
+          "held": 176,
+          "loss": 356,
+          "wrong": 30
+        }
+      }
+    },
+    "inside": {
+      "agreement": {
+        "chain": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "compiled": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "direct": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "mixed": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "parent": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "pooled2": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "chain": {
+          "correct": 160,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "compiled": {
+          "correct": 160,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "direct": {
+          "correct": 142,
+          "held": 16,
+          "loss": 28,
+          "wrong": 2
+        },
+        "mixed": {
+          "correct": 112,
+          "held": 48,
+          "loss": 48,
+          "wrong": 0
+        },
+        "parent": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "pooled2": {
+          "correct": 160,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 160,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 160,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 160,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 80,
+          "held": 80,
+          "loss": 80,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 160,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 28,
+          "held": 128,
+          "loss": 152,
+          "wrong": 4
+        }
+      },
+      "vincent": {
+        "chain": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "compiled": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "direct": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "mixed": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "parent": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "pooled2": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        }
+      },
+      "zero": {
+        "chain": {
+          "correct": 160,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "compiled": {
+          "correct": 160,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "direct": {
+          "correct": 142,
+          "held": 16,
+          "loss": 28,
+          "wrong": 2
+        },
+        "mixed": {
+          "correct": 112,
+          "held": 48,
+          "loss": 48,
+          "wrong": 0
+        },
+        "parent": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "pooled2": {
+          "correct": 160,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 160,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 160,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 160,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 80,
+          "held": 80,
+          "loss": 80,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 160,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 28,
+          "held": 128,
+          "loss": 152,
+          "wrong": 4
+        }
+      }
+    },
+    "main": {
+      "agreement": {
+        "chain": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "compiled": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "direct": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "mixed": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "parent": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "pooled2": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "chain": {
+          "correct": 728,
+          "held": 32,
+          "loss": 80,
+          "wrong": 8
+        },
+        "compiled": {
+          "correct": 728,
+          "held": 32,
+          "loss": 80,
+          "wrong": 8
+        },
+        "direct": {
+          "correct": 202,
+          "held": 560,
+          "loss": 596,
+          "wrong": 6
+        },
+        "mixed": {
+          "correct": 456,
+          "held": 304,
+          "loss": 352,
+          "wrong": 8
+        },
+        "parent": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "pooled2": {
+          "correct": 728,
+          "held": 32,
+          "loss": 80,
+          "wrong": 8
+        },
+        "raw": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 176,
+          "held": 592,
+          "loss": 592,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 728,
+          "held": 32,
+          "loss": 80,
+          "wrong": 8
+        },
+        "reverse": {
+          "correct": 169,
+          "held": 592,
+          "loss": 634,
+          "wrong": 7
+        },
+        "sham": {
+          "correct": 96,
+          "held": 672,
+          "loss": 672,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 191,
+          "held": 576,
+          "loss": 582,
+          "wrong": 1
+        },
+        "tree": {
+          "correct": 101,
+          "held": 624,
+          "loss": 882,
+          "wrong": 43
+        }
+      },
+      "vincent": {
+        "chain": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "compiled": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "direct": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "mixed": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "parent": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "pooled2": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        }
+      },
+      "zero": {
+        "chain": {
+          "correct": 728,
+          "held": 32,
+          "loss": 80,
+          "wrong": 8
+        },
+        "compiled": {
+          "correct": 728,
+          "held": 32,
+          "loss": 80,
+          "wrong": 8
+        },
+        "direct": {
+          "correct": 202,
+          "held": 560,
+          "loss": 596,
+          "wrong": 6
+        },
+        "mixed": {
+          "correct": 456,
+          "held": 304,
+          "loss": 352,
+          "wrong": 8
+        },
+        "parent": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "pooled2": {
+          "correct": 728,
+          "held": 32,
+          "loss": 80,
+          "wrong": 8
+        },
+        "raw": {
+          "correct": 0,
+          "held": 768,
+          "loss": 768,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 176,
+          "held": 592,
+          "loss": 592,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 728,
+          "held": 32,
+          "loss": 80,
+          "wrong": 8
+        },
+        "reverse": {
+          "correct": 169,
+          "held": 592,
+          "loss": 634,
+          "wrong": 7
+        },
+        "sham": {
+          "correct": 96,
+          "held": 672,
+          "loss": 672,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 191,
+          "held": 576,
+          "loss": 582,
+          "wrong": 1
+        },
+        "tree": {
+          "correct": 101,
+          "held": 624,
+          "loss": 882,
+          "wrong": 43
+        }
+      }
+    },
+    "or": {
+      "agreement": {
+        "chain": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "compiled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "direct": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "mixed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "parent": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "pooled2": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "chain": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "compiled": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "direct": {
+          "correct": 187,
+          "held": 64,
+          "loss": 94,
+          "wrong": 5
+        },
+        "mixed": {
+          "correct": 160,
+          "held": 96,
+          "loss": 96,
+          "wrong": 0
+        },
+        "parent": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "pooled2": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 160,
+          "held": 96,
+          "loss": 96,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 160,
+          "held": 96,
+          "loss": 96,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 80,
+          "held": 176,
+          "loss": 176,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 160,
+          "held": 96,
+          "loss": 96,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 42,
+          "held": 208,
+          "loss": 244,
+          "wrong": 6
+        }
+      },
+      "vincent": {
+        "chain": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "compiled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "direct": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "mixed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "parent": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "pooled2": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        }
+      },
+      "zero": {
+        "chain": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "compiled": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "direct": {
+          "correct": 187,
+          "held": 64,
+          "loss": 94,
+          "wrong": 5
+        },
+        "mixed": {
+          "correct": 160,
+          "held": 96,
+          "loss": 96,
+          "wrong": 0
+        },
+        "parent": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "pooled2": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 160,
+          "held": 96,
+          "loss": 96,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 160,
+          "held": 96,
+          "loss": 96,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 80,
+          "held": 176,
+          "loss": 176,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 160,
+          "held": 96,
+          "loss": 96,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 42,
+          "held": 208,
+          "loss": 244,
+          "wrong": 6
+        }
+      }
+    },
+    "outside": {
+      "agreement": {
+        "chain": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "compiled": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "direct": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "mixed": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "parent": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "pooled2": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "chain": {
+          "correct": 568,
+          "held": 32,
+          "loss": 80,
+          "wrong": 8
+        },
+        "compiled": {
+          "correct": 568,
+          "held": 32,
+          "loss": 80,
+          "wrong": 8
+        },
+        "direct": {
+          "correct": 60,
+          "held": 544,
+          "loss": 568,
+          "wrong": 4
+        },
+        "mixed": {
+          "correct": 344,
+          "held": 256,
+          "loss": 304,
+          "wrong": 8
+        },
+        "parent": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "pooled2": {
+          "correct": 568,
+          "held": 32,
+          "loss": 80,
+          "wrong": 8
+        },
+        "raw": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 16,
+          "held": 592,
+          "loss": 592,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 568,
+          "held": 32,
+          "loss": 80,
+          "wrong": 8
+        },
+        "reverse": {
+          "correct": 9,
+          "held": 592,
+          "loss": 634,
+          "wrong": 7
+        },
+        "sham": {
+          "correct": 16,
+          "held": 592,
+          "loss": 592,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 31,
+          "held": 576,
+          "loss": 582,
+          "wrong": 1
+        },
+        "tree": {
+          "correct": 73,
+          "held": 496,
+          "loss": 730,
+          "wrong": 39
+        }
+      },
+      "vincent": {
+        "chain": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "compiled": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "direct": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "mixed": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "parent": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "pooled2": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        }
+      },
+      "zero": {
+        "chain": {
+          "correct": 568,
+          "held": 32,
+          "loss": 80,
+          "wrong": 8
+        },
+        "compiled": {
+          "correct": 568,
+          "held": 32,
+          "loss": 80,
+          "wrong": 8
+        },
+        "direct": {
+          "correct": 60,
+          "held": 544,
+          "loss": 568,
+          "wrong": 4
+        },
+        "mixed": {
+          "correct": 344,
+          "held": 256,
+          "loss": 304,
+          "wrong": 8
+        },
+        "parent": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "pooled2": {
+          "correct": 568,
+          "held": 32,
+          "loss": 80,
+          "wrong": 8
+        },
+        "raw": {
+          "correct": 0,
+          "held": 608,
+          "loss": 608,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 16,
+          "held": 592,
+          "loss": 592,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 568,
+          "held": 32,
+          "loss": 80,
+          "wrong": 8
+        },
+        "reverse": {
+          "correct": 9,
+          "held": 592,
+          "loss": 634,
+          "wrong": 7
+        },
+        "sham": {
+          "correct": 16,
+          "held": 592,
+          "loss": 592,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 31,
+          "held": 576,
+          "loss": 582,
+          "wrong": 1
+        },
+        "tree": {
+          "correct": 73,
+          "held": 496,
+          "loss": 730,
+          "wrong": 39
+        }
+      }
+    },
+    "shift": {
+      "agreement": {
+        "chain": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "compiled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "direct": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "mixed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "parent": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "pooled2": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "chain": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "compiled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "direct": {
+          "correct": 11,
+          "held": 245,
+          "loss": 245,
+          "wrong": 0
+        },
+        "mixed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "parent": {
+          "correct": 17,
+          "held": 230,
+          "loss": 284,
+          "wrong": 9
+        },
+        "pooled": {
+          "correct": 17,
+          "held": 230,
+          "loss": 284,
+          "wrong": 9
+        },
+        "pooled2": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 224,
+          "held": 32,
+          "loss": 32,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 8,
+          "held": 248,
+          "loss": 248,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 224,
+          "held": 32,
+          "loss": 32,
+          "wrong": 0
+        }
+      },
+      "vincent": {
+        "chain": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "compiled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "direct": {
+          "correct": 11,
+          "held": 245,
+          "loss": 245,
+          "wrong": 0
+        },
+        "mixed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "parent": {
+          "correct": 10,
+          "held": 246,
+          "loss": 246,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 10,
+          "held": 246,
+          "loss": 246,
+          "wrong": 0
+        },
+        "pooled2": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 8,
+          "held": 248,
+          "loss": 248,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        }
+      },
+      "zero": {
+        "chain": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "compiled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "direct": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "mixed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "parent": {
+          "correct": 7,
+          "held": 240,
+          "loss": 294,
+          "wrong": 9
+        },
+        "pooled": {
+          "correct": 7,
+          "held": 240,
+          "loss": 294,
+          "wrong": 9
+        },
+        "pooled2": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 224,
+          "held": 32,
+          "loss": 32,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 224,
+          "held": 32,
+          "loss": 32,
+          "wrong": 0
+        }
+      }
+    },
+    "xor": {
+      "agreement": {
+        "chain": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "compiled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "direct": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "mixed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "parent": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "pooled2": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "chain": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "compiled": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "direct": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "mixed": {
+          "correct": 160,
+          "held": 96,
+          "loss": 96,
+          "wrong": 0
+        },
+        "parent": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "pooled2": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 9,
+          "held": 240,
+          "loss": 282,
+          "wrong": 7
+        }
+      },
+      "vincent": {
+        "chain": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "compiled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "direct": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "mixed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "parent": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "pooled2": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        }
+      },
+      "zero": {
+        "chain": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "compiled": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "direct": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "mixed": {
+          "correct": 160,
+          "held": 96,
+          "loss": 96,
+          "wrong": 0
+        },
+        "parent": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "pooled2": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "reverse": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "single": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 9,
+          "held": 240,
+          "loss": 282,
+          "wrong": 7
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+test_adaptive_actual_gain (test_organization_v9.OrganizationTests.test_adaptive_actual_gain) ... ok
+test_bridge (test_organization_v9.OrganizationTests.test_bridge) ... ok
+test_bridge_atomic_denial_of_grant (test_organization_v9.OrganizationTests.test_bridge_atomic_denial_of_grant) ... ok
+test_bridge_rejects_tampered_receipt (test_organization_v9.OrganizationTests.test_bridge_rejects_tampered_receipt) ... ok
+test_calibration_group_consistency (test_organization_v9.OrganizationTests.test_calibration_group_consistency) ... ok
+test_campaign_smoke (test_organization_v9.OrganizationTests.test_campaign_smoke) ... ok
+test_conflict_not_majority_vote (test_organization_v9.OrganizationTests.test_conflict_not_majority_vote) ... ok
+test_denial_consumes_attempt (test_organization_v9.OrganizationTests.test_denial_consumes_attempt) ... ok
+test_duplicate_not_extra_evidence (test_organization_v9.OrganizationTests.test_duplicate_not_extra_evidence) ... ok
+test_export_cannot_modify_cached_solution (test_organization_v9.OrganizationTests.test_export_cannot_modify_cached_solution) ... ok
+test_fixed_merges_crossing_constraint (test_organization_v9.OrganizationTests.test_fixed_merges_crossing_constraint) ... ok
+test_global_exact_equivalence (test_organization_v9.OrganizationTests.test_global_exact_equivalence) ... ok
+test_independent_components (test_organization_v9.OrganizationTests.test_independent_components) ... ok
+test_joint_inconsistent_cycle (test_organization_v9.OrganizationTests.test_joint_inconsistent_cycle) ... ok
+test_no_permission_inference (test_organization_v9.OrganizationTests.test_no_permission_inference) ... ok
+test_observation_merges_then_splits (test_organization_v9.OrganizationTests.test_observation_merges_then_splits) ... ok
+test_pending_requires_matching_receipt (test_organization_v9.OrganizationTests.test_pending_requires_matching_receipt) ... ok
+test_perspective_reconciliation (test_organization_v9.OrganizationTests.test_perspective_reconciliation) ... ok
+test_uncalibrated_not_truth (test_organization_v9.OrganizationTests.test_uncalibrated_not_truth) ... ok
+test_work_limit_abstains (test_organization_v9.OrganizationTests.test_work_limit_abstains) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 1.412s
+
+OK

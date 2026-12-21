@@ -1,0 +1,2 @@
+{"acquisitions": 3, "anchor_receipts": 240, "anchor_tools": 1, "calls": 9536, "candidate_maps": 10224, "constraint_checks": 16115, "denied_receipts": 72, "episodes": 1968, "forecasts": 9336, "measurement_episodes": 291, "raw_receipts": 57181, "reference_receipts": 267, "source_cases": 584, "target_cases": 800, "tool_calls": 33648, "validation_cases": 584, "withheld_without_execution": 7800}
+Independent M4 audit passed 55bb137cd054429302c95f367dba0cb2324b326b5ce6f10f886a817ed1a9ff37

@@ -1,0 +1,8 @@
+IX-Zero | grounded capability dispatch | synthetic scene
+Scene: [["A", "cube", "red"], ["B", "cube", "green"], ["C", "sphere", "red"], ["D", "cone", "blue"]]
+Values: {"A": 0, "B": 1, "C": 2, "D": 3}
+Comparison result: -1 first smaller, 0 equal, 1 first larger.
+compare red sphere green cube {"intent": ["compare", "C", "B"], "value": 1, "evidence": {"training": 2, "audits": 3, "blocked": false, "programs": [{"name": "ordering(value,value)", "origins": ["host primitive:ordering", "host primitive:value", "host primitive:value"]}]}}
+rule blue cone green cube {"intent": ["rule", "D", "B"], "value": 2, "evidence": {"training": 2, "audits": 3, "blocked": false, "programs": [{"name": "op_word7(value,value)", "origins": ["operator:word7", "host primitive:value", "host primitive:value"]}]}}
+inspect red cube {"intent": ["inspect", "A"], "value": 0, "evidence": {"training": 2, "audits": 3, "blocked": false, "programs": [{"name": "value(identity)", "origins": ["host primitive:value"]}]}}
+inspect orange sphere {"abstained": true, "reason": "unresolved linguistic meaning"}

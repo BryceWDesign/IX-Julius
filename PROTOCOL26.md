@@ -1,0 +1,5 @@
+# Study 26 design
+
+Use study24.world, seeds 261000 through 261031, four supported families, four-bit parity, hidden inversion, noisy current evidence and two source replacements. Replacements invert the original XOR law everywhere in the current episode, with or without a version change. Prior evidence comes from 12 different inputs and up to two actual simulated-environment replies. Prior questions exclude current known inputs and protected targets. Never transfer predictions. Use the same prior data across arms.
+
+Compare cold, blind pooling and version plus consistency checks with up to two new questions using Study 25. Charge 24 per wrong target, four per withheld and one per new question. Report acquisition costs separately. Reuse requires the same declared source and a joint exact model, otherwise start cold. Test exact replay under reversed input and seed order. Require lower supported loss than cold even dropping any one seed, identical behavior to cold after declared replacement and no additional errors in any stress family before considering default use. No guarantee against unobservable change.

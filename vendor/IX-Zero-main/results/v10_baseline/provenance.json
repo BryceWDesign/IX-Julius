@@ -1,0 +1,18 @@
+{
+  "version": "9.0.0",
+  "published_commit_short": "cbf93b5",
+  "archive_name": "IX-Zero-v9.0.0.zip",
+  "archive_sha256": "55214ccd5299fd8d030682d1622822638e52fa9d3435ec8e91d28c73df5953ae",
+  "manifest_sha256": "de2b8de310e32b90de5f1d9a0ee12f2fe35d69b419e9d103d28c4cf29e43094c",
+  "manifest_entries": 1086,
+  "changed_paths": [
+    "README.md",
+    "pyproject.toml",
+    "ix_zero/__init__.py",
+    "LICENSE-COMPONENTS.md",
+    ".github/workflows/ci.yml",
+    "docs/RELEASE_VALIDATION.md",
+    "results/README.md"
+  ],
+  "publication_commit_source": "user-provided successful git push output; no fresh remote inspection"
+}

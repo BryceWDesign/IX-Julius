@@ -1,0 +1,20 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing /mnt/data/zero7-runs/wheel/ix_zero-7.0.0-py3-none-any.whl
+Installing collected packages: ix-zero
+Successfully installed ix-zero-7.0.0
+7.0.0 /mnt/data/zero7-runs/wheel-install/ix_zero/__init__.py
+usage: adaptive_cli.py [-h] --authority AUTHORITY [--load LOAD]
+                       [--expected-head EXPECTED_HEAD]
+                       [--evaluation-limit EVALUATION_LIMIT]
+                       [--journal-limit JOURNAL_LIMIT]
+
+JSON-lines adaptive learner. Observer credentials belong to the host.
+
+options:
+  -h, --help            show this help message and exit
+  --authority AUTHORITY
+                        host-only JSON source registry
+  --load LOAD
+  --expected-head EXPECTED_HEAD
+  --evaluation-limit EVALUATION_LIMIT
+  --journal-limit JOURNAL_LIMIT

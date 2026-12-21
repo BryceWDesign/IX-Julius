@@ -1,0 +1,1446 @@
+{
+  "by_layout": {
+    "four": {
+      "before": {
+        "harmless": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 144,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 48
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "disagreement": {
+        "harmless": {
+          "correct": 8,
+          "withdrawals": 23,
+          "withheld": 184,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 144,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 48
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "distance": {
+        "harmless": {
+          "correct": 88,
+          "withdrawals": 13,
+          "withheld": 104,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 90,
+          "withdrawals": 9,
+          "withheld": 72,
+          "wrong": 30
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "julius": {
+        "harmless": {
+          "correct": 168,
+          "withdrawals": 3,
+          "withheld": 24,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 36,
+          "withdrawals": 18,
+          "withheld": 144,
+          "wrong": 12
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "projection": {
+        "harmless": {
+          "correct": 0,
+          "withdrawals": 24,
+          "withheld": 192,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 144,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 48
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "shuffled": {
+        "harmless": {
+          "correct": 96,
+          "withdrawals": 12,
+          "withheld": 96,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 90,
+          "withdrawals": 9,
+          "withheld": 72,
+          "wrong": 30
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "untargeted": {
+        "harmless": {
+          "correct": 8,
+          "withdrawals": 23,
+          "withheld": 184,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 138,
+          "withdrawals": 1,
+          "withheld": 8,
+          "wrong": 46
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "vincent": {
+        "harmless": {
+          "correct": 0,
+          "withdrawals": 24,
+          "withheld": 192,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 144,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 48
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      }
+    },
+    "radius": {
+      "before": {
+        "harmless": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 72,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 120
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "disagreement": {
+        "harmless": {
+          "correct": 144,
+          "withdrawals": 6,
+          "withheld": 48,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 48,
+          "withdrawals": 8,
+          "withheld": 64,
+          "wrong": 80
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "distance": {
+        "harmless": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 0,
+          "withdrawals": 24,
+          "withheld": 192,
+          "wrong": 0
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "julius": {
+        "harmless": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 0,
+          "withdrawals": 24,
+          "withheld": 192,
+          "wrong": 0
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "projection": {
+        "harmless": {
+          "correct": 120,
+          "withdrawals": 9,
+          "withheld": 72,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 45,
+          "withdrawals": 9,
+          "withheld": 72,
+          "wrong": 75
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "shuffled": {
+        "harmless": {
+          "correct": 120,
+          "withdrawals": 9,
+          "withheld": 72,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 45,
+          "withdrawals": 9,
+          "withheld": 72,
+          "wrong": 75
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "untargeted": {
+        "harmless": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 0,
+          "withdrawals": 24,
+          "withheld": 192,
+          "wrong": 0
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "vincent": {
+        "harmless": {
+          "correct": 144,
+          "withdrawals": 6,
+          "withheld": 48,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 48,
+          "withdrawals": 8,
+          "withheld": 64,
+          "wrong": 80
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      }
+    },
+    "scattered": {
+      "before": {
+        "harmless": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 96,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 96
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "disagreement": {
+        "harmless": {
+          "correct": 104,
+          "withdrawals": 11,
+          "withheld": 88,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 68,
+          "withdrawals": 7,
+          "withheld": 56,
+          "wrong": 68
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "distance": {
+        "harmless": {
+          "correct": 104,
+          "withdrawals": 11,
+          "withheld": 88,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 64,
+          "withdrawals": 8,
+          "withheld": 64,
+          "wrong": 64
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "julius": {
+        "harmless": {
+          "correct": 120,
+          "withdrawals": 9,
+          "withheld": 72,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 80,
+          "withdrawals": 4,
+          "withheld": 32,
+          "wrong": 80
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "projection": {
+        "harmless": {
+          "correct": 120,
+          "withdrawals": 9,
+          "withheld": 72,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 60,
+          "withdrawals": 9,
+          "withheld": 72,
+          "wrong": 60
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "shuffled": {
+        "harmless": {
+          "correct": 120,
+          "withdrawals": 9,
+          "withheld": 72,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 60,
+          "withdrawals": 9,
+          "withheld": 72,
+          "wrong": 60
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "untargeted": {
+        "harmless": {
+          "correct": 24,
+          "withdrawals": 21,
+          "withheld": 168,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 92,
+          "withdrawals": 1,
+          "withheld": 8,
+          "wrong": 92
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "vincent": {
+        "harmless": {
+          "correct": 104,
+          "withdrawals": 11,
+          "withheld": 88,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 68,
+          "withdrawals": 7,
+          "withheld": 56,
+          "wrong": 68
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      }
+    },
+    "triple": {
+      "before": {
+        "harmless": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 48,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 144
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "disagreement": {
+        "harmless": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 6,
+          "withdrawals": 21,
+          "withheld": 168,
+          "wrong": 18
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "distance": {
+        "harmless": {
+          "correct": 120,
+          "withdrawals": 9,
+          "withheld": 72,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 30,
+          "withdrawals": 9,
+          "withheld": 72,
+          "wrong": 90
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "julius": {
+        "harmless": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 0,
+          "withdrawals": 24,
+          "withheld": 192,
+          "wrong": 0
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "projection": {
+        "harmless": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 0,
+          "withdrawals": 24,
+          "withheld": 192,
+          "wrong": 0
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "shuffled": {
+        "harmless": {
+          "correct": 120,
+          "withdrawals": 9,
+          "withheld": 72,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 30,
+          "withdrawals": 9,
+          "withheld": 72,
+          "wrong": 90
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "untargeted": {
+        "harmless": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 0,
+          "withdrawals": 24,
+          "withheld": 192,
+          "wrong": 0
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      },
+      "vincent": {
+        "harmless": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "isolated": {
+          "correct": 168,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 24
+        },
+        "regional": {
+          "correct": 0,
+          "withdrawals": 24,
+          "withheld": 192,
+          "wrong": 0
+        },
+        "stable": {
+          "correct": 192,
+          "withdrawals": 0,
+          "withheld": 0,
+          "wrong": 0
+        }
+      }
+    }
+  },
+  "gate": {
+    "disagreement": true,
+    "distance": true,
+    "kernel": false,
+    "neighbors": false,
+    "projection": true,
+    "shuffled": true,
+    "untargeted": true,
+    "vincent": true
+  },
+  "leave_one_out": {
+    "62000": {
+      "disagreement": true,
+      "distance": true,
+      "kernel": false,
+      "neighbors": false,
+      "projection": true,
+      "shuffled": true,
+      "untargeted": true,
+      "vincent": true
+    },
+    "62001": {
+      "disagreement": true,
+      "distance": true,
+      "kernel": false,
+      "neighbors": false,
+      "projection": true,
+      "shuffled": true,
+      "untargeted": true,
+      "vincent": true
+    },
+    "62002": {
+      "disagreement": true,
+      "distance": true,
+      "kernel": false,
+      "neighbors": false,
+      "projection": true,
+      "shuffled": true,
+      "untargeted": true,
+      "vincent": true
+    },
+    "62003": {
+      "disagreement": true,
+      "distance": true,
+      "kernel": false,
+      "neighbors": false,
+      "projection": true,
+      "shuffled": true,
+      "untargeted": true,
+      "vincent": true
+    },
+    "62004": {
+      "disagreement": true,
+      "distance": true,
+      "kernel": false,
+      "neighbors": false,
+      "projection": true,
+      "shuffled": true,
+      "untargeted": true,
+      "vincent": true
+    },
+    "62005": {
+      "disagreement": true,
+      "distance": true,
+      "kernel": false,
+      "neighbors": false,
+      "projection": true,
+      "shuffled": true,
+      "untargeted": true,
+      "vincent": true
+    },
+    "62006": {
+      "disagreement": true,
+      "distance": true,
+      "kernel": false,
+      "neighbors": false,
+      "projection": true,
+      "shuffled": true,
+      "untargeted": true,
+      "vincent": true
+    },
+    "62007": {
+      "disagreement": true,
+      "distance": true,
+      "kernel": false,
+      "neighbors": false,
+      "projection": true,
+      "shuffled": true,
+      "untargeted": true,
+      "vincent": true
+    },
+    "62008": {
+      "disagreement": true,
+      "distance": true,
+      "kernel": false,
+      "neighbors": false,
+      "projection": true,
+      "shuffled": true,
+      "untargeted": true,
+      "vincent": true
+    },
+    "62009": {
+      "disagreement": true,
+      "distance": true,
+      "kernel": false,
+      "neighbors": false,
+      "projection": true,
+      "shuffled": true,
+      "untargeted": true,
+      "vincent": true
+    },
+    "62010": {
+      "disagreement": true,
+      "distance": true,
+      "kernel": false,
+      "neighbors": false,
+      "projection": true,
+      "shuffled": true,
+      "untargeted": true,
+      "vincent": true
+    },
+    "62011": {
+      "disagreement": true,
+      "distance": true,
+      "kernel": false,
+      "neighbors": false,
+      "projection": true,
+      "shuffled": true,
+      "untargeted": true,
+      "vincent": true
+    },
+    "62012": {
+      "disagreement": true,
+      "distance": true,
+      "kernel": false,
+      "neighbors": false,
+      "projection": true,
+      "shuffled": true,
+      "untargeted": true,
+      "vincent": true
+    },
+    "62013": {
+      "disagreement": true,
+      "distance": true,
+      "kernel": false,
+      "neighbors": false,
+      "projection": true,
+      "shuffled": true,
+      "untargeted": true,
+      "vincent": true
+    },
+    "62014": {
+      "disagreement": true,
+      "distance": true,
+      "kernel": false,
+      "neighbors": false,
+      "projection": true,
+      "shuffled": true,
+      "untargeted": true,
+      "vincent": true
+    },
+    "62015": {
+      "disagreement": true,
+      "distance": true,
+      "kernel": false,
+      "neighbors": false,
+      "projection": true,
+      "shuffled": true,
+      "untargeted": true,
+      "vincent": true
+    },
+    "62016": {
+      "disagreement": true,
+      "distance": true,
+      "kernel": false,
+      "neighbors": false,
+      "projection": true,
+      "shuffled": true,
+      "untargeted": true,
+      "vincent": true
+    },
+    "62017": {
+      "disagreement": true,
+      "distance": true,
+      "kernel": false,
+      "neighbors": false,
+      "projection": true,
+      "shuffled": true,
+      "untargeted": true,
+      "vincent": true
+    },
+    "62018": {
+      "disagreement": true,
+      "distance": true,
+      "kernel": false,
+      "neighbors": false,
+      "projection": true,
+      "shuffled": true,
+      "untargeted": true,
+      "vincent": true
+    },
+    "62019": {
+      "disagreement": true,
+      "distance": true,
+      "kernel": false,
+      "neighbors": false,
+      "projection": true,
+      "shuffled": true,
+      "untargeted": true,
+      "vincent": true
+    },
+    "62020": {
+      "disagreement": true,
+      "distance": true,
+      "kernel": false,
+      "neighbors": false,
+      "projection": true,
+      "shuffled": true,
+      "untargeted": true,
+      "vincent": true
+    },
+    "62021": {
+      "disagreement": true,
+      "distance": true,
+      "kernel": false,
+      "neighbors": false,
+      "projection": true,
+      "shuffled": true,
+      "untargeted": true,
+      "vincent": true
+    },
+    "62022": {
+      "disagreement": true,
+      "distance": true,
+      "kernel": false,
+      "neighbors": false,
+      "projection": true,
+      "shuffled": true,
+      "untargeted": true,
+      "vincent": true
+    },
+    "62023": {
+      "disagreement": true,
+      "distance": true,
+      "kernel": false,
+      "neighbors": false,
+      "projection": true,
+      "shuffled": true,
+      "untargeted": true,
+      "vincent": true
+    }
+  },
+  "scores": {
+    "before": {
+      "harmless": {
+        "correct": 768,
+        "withdrawals": 0,
+        "withheld": 0,
+        "wrong": 0
+      },
+      "isolated": {
+        "correct": 672,
+        "withdrawals": 0,
+        "withheld": 0,
+        "wrong": 96
+      },
+      "regional": {
+        "correct": 360,
+        "withdrawals": 0,
+        "withheld": 0,
+        "wrong": 408
+      },
+      "stable": {
+        "correct": 768,
+        "withdrawals": 0,
+        "withheld": 0,
+        "wrong": 0
+      }
+    },
+    "disagreement": {
+      "harmless": {
+        "correct": 448,
+        "withdrawals": 40,
+        "withheld": 320,
+        "wrong": 0
+      },
+      "isolated": {
+        "correct": 672,
+        "withdrawals": 0,
+        "withheld": 0,
+        "wrong": 96
+      },
+      "regional": {
+        "correct": 266,
+        "withdrawals": 36,
+        "withheld": 288,
+        "wrong": 214
+      },
+      "stable": {
+        "correct": 768,
+        "withdrawals": 0,
+        "withheld": 0,
+        "wrong": 0
+      }
+    },
+    "distance": {
+      "harmless": {
+        "correct": 504,
+        "withdrawals": 33,
+        "withheld": 264,
+        "wrong": 0
+      },
+      "isolated": {
+        "correct": 672,
+        "withdrawals": 0,
+        "withheld": 0,
+        "wrong": 96
+      },
+      "regional": {
+        "correct": 184,
+        "withdrawals": 50,
+        "withheld": 400,
+        "wrong": 184
+      },
+      "stable": {
+        "correct": 768,
+        "withdrawals": 0,
+        "withheld": 0,
+        "wrong": 0
+      }
+    },
+    "julius": {
+      "harmless": {
+        "correct": 672,
+        "withdrawals": 12,
+        "withheld": 96,
+        "wrong": 0
+      },
+      "isolated": {
+        "correct": 672,
+        "withdrawals": 0,
+        "withheld": 0,
+        "wrong": 96
+      },
+      "regional": {
+        "correct": 116,
+        "withdrawals": 70,
+        "withheld": 560,
+        "wrong": 92
+      },
+      "stable": {
+        "correct": 768,
+        "withdrawals": 0,
+        "withheld": 0,
+        "wrong": 0
+      }
+    },
+    "kernel": {
+      "harmless": {
+        "correct": 704,
+        "withdrawals": 8,
+        "withheld": 64
+      },
+      "isolated": {
+        "correct": 672,
+        "wrong": 96
+      },
+      "regional": {
+        "correct": 122,
+        "withdrawals": 69,
+        "withheld": 552,
+        "wrong": 94
+      },
+      "stable": {
+        "correct": 768
+      }
+    },
+    "neighbors": {
+      "harmless": {
+        "correct": 680,
+        "withdrawals": 11,
+        "withheld": 88
+      },
+      "isolated": {
+        "correct": 672,
+        "wrong": 96
+      },
+      "regional": {
+        "correct": 130,
+        "withdrawals": 69,
+        "withheld": 552,
+        "wrong": 86
+      },
+      "stable": {
+        "correct": 768
+      }
+    },
+    "projection": {
+      "harmless": {
+        "correct": 432,
+        "withdrawals": 42,
+        "withheld": 336,
+        "wrong": 0
+      },
+      "isolated": {
+        "correct": 672,
+        "withdrawals": 0,
+        "withheld": 0,
+        "wrong": 96
+      },
+      "regional": {
+        "correct": 249,
+        "withdrawals": 42,
+        "withheld": 336,
+        "wrong": 183
+      },
+      "stable": {
+        "correct": 768,
+        "withdrawals": 0,
+        "withheld": 0,
+        "wrong": 0
+      }
+    },
+    "shuffled": {
+      "harmless": {
+        "correct": 456,
+        "withdrawals": 39,
+        "withheld": 312,
+        "wrong": 0
+      },
+      "isolated": {
+        "correct": 672,
+        "withdrawals": 0,
+        "withheld": 0,
+        "wrong": 96
+      },
+      "regional": {
+        "correct": 225,
+        "withdrawals": 36,
+        "withheld": 288,
+        "wrong": 255
+      },
+      "stable": {
+        "correct": 768,
+        "withdrawals": 0,
+        "withheld": 0,
+        "wrong": 0
+      }
+    },
+    "untargeted": {
+      "harmless": {
+        "correct": 416,
+        "withdrawals": 44,
+        "withheld": 352,
+        "wrong": 0
+      },
+      "isolated": {
+        "correct": 672,
+        "withdrawals": 0,
+        "withheld": 0,
+        "wrong": 96
+      },
+      "regional": {
+        "correct": 230,
+        "withdrawals": 50,
+        "withheld": 400,
+        "wrong": 138
+      },
+      "stable": {
+        "correct": 768,
+        "withdrawals": 0,
+        "withheld": 0,
+        "wrong": 0
+      }
+    },
+    "vincent": {
+      "harmless": {
+        "correct": 440,
+        "withdrawals": 41,
+        "withheld": 328,
+        "wrong": 0
+      },
+      "isolated": {
+        "correct": 672,
+        "withdrawals": 0,
+        "withheld": 0,
+        "wrong": 96
+      },
+      "regional": {
+        "correct": 260,
+        "withdrawals": 39,
+        "withheld": 312,
+        "wrong": 196
+      },
+      "stable": {
+        "correct": 768,
+        "withdrawals": 0,
+        "withheld": 0,
+        "wrong": 0
+      }
+    }
+  },
+  "tie_mean": {
+    "julius": {
+      "harmless": {
+        "correct": 664.25,
+        "withdrawals": 12.96875,
+        "withheld": 103.75,
+        "wrong": 0.0
+      },
+      "isolated": {
+        "correct": 672.0,
+        "withdrawals": 0.0,
+        "withheld": 0.0,
+        "wrong": 96.0
+      },
+      "regional": {
+        "correct": 117.8125,
+        "withdrawals": 69.78125,
+        "withheld": 558.25,
+        "wrong": 91.9375
+      },
+      "stable": {
+        "correct": 768.0,
+        "withdrawals": 0.0,
+        "withheld": 0.0,
+        "wrong": 0.0
+      }
+    },
+    "kernel": {
+      "harmless": {
+        "correct": 703.75,
+        "withdrawals": 8.03125,
+        "withheld": 64.25,
+        "wrong": 0.0
+      },
+      "isolated": {
+        "correct": 672.0,
+        "withdrawals": 0.0,
+        "withheld": 0.0,
+        "wrong": 96.0
+      },
+      "regional": {
+        "correct": 121.0,
+        "withdrawals": 69.5,
+        "withheld": 556.0,
+        "wrong": 91.0
+      },
+      "stable": {
+        "correct": 768.0,
+        "withdrawals": 0.0,
+        "withheld": 0.0,
+        "wrong": 0.0
+      }
+    },
+    "neighbors": {
+      "harmless": {
+        "correct": 685.25,
+        "withdrawals": 10.34375,
+        "withheld": 82.75,
+        "wrong": 0.0
+      },
+      "isolated": {
+        "correct": 672.0,
+        "withdrawals": 0.0,
+        "withheld": 0.0,
+        "wrong": 96.0
+      },
+      "regional": {
+        "correct": 133.375,
+        "withdrawals": 66.90625,
+        "withheld": 535.25,
+        "wrong": 99.375
+      },
+      "stable": {
+        "correct": 768.0,
+        "withdrawals": 0.0,
+        "withheld": 0.0,
+        "wrong": 0.0
+      }
+    }
+  },
+  "uniform": {
+    "harmless": {
+      "correct": 448.0,
+      "withdrawals": 40.0,
+      "withheld": 320.0
+    },
+    "isolated": {
+      "correct": 672.0,
+      "wrong": 96.0
+    },
+    "regional": {
+      "correct": 300.0,
+      "withdrawals": 16.0,
+      "withheld": 128.0,
+      "wrong": 340.0
+    },
+    "stable": {
+      "correct": 768.0
+    }
+  }
+}

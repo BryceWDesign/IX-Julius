@@ -1,0 +1,269 @@
+{
+  "counts": {
+    "declared": {
+      "imported": 0,
+      "prior_questions": 42,
+      "version_changed": 32
+    },
+    "four": {
+      "imported": 0,
+      "incompatible": 32,
+      "prior_questions": 5
+    },
+    "hidden": {
+      "imported": 426,
+      "prior_questions": 42,
+      "reused": 32
+    },
+    "majority": {
+      "imported": 441,
+      "prior_questions": 57,
+      "reused": 32
+    },
+    "noise": {
+      "imported": 0,
+      "incompatible": 32,
+      "prior_questions": 42
+    },
+    "silent": {
+      "imported": 0,
+      "incompatible": 32,
+      "prior_questions": 42
+    },
+    "supported": {
+      "imported": 1750,
+      "prior_questions": 214,
+      "reused": 128
+    },
+    "switch": {
+      "imported": 440,
+      "prior_questions": 56,
+      "reused": 32
+    },
+    "table": {
+      "imported": 443,
+      "prior_questions": 59,
+      "reused": 32
+    },
+    "xor": {
+      "imported": 426,
+      "prior_questions": 42,
+      "reused": 32
+    }
+  },
+  "digest": "8943882c4ff5c247a60ed9d09a1e11ab359aa9c05a5f76961ee1dddd592cb47d",
+  "passed": false,
+  "totals": {
+    "declared/blind": {
+      "correct": 0,
+      "held": 512,
+      "loss4": 2048,
+      "questions": 0,
+      "wrong": 0
+    },
+    "declared/checked": {
+      "correct": 509,
+      "held": 3,
+      "loss4": 51,
+      "questions": 39,
+      "wrong": 0
+    },
+    "declared/cold": {
+      "correct": 509,
+      "held": 3,
+      "loss4": 51,
+      "questions": 39,
+      "wrong": 0
+    },
+    "four/blind": {
+      "correct": 0,
+      "held": 512,
+      "loss4": 2048,
+      "questions": 0,
+      "wrong": 0
+    },
+    "four/checked": {
+      "correct": 5,
+      "held": 497,
+      "loss4": 2230,
+      "questions": 2,
+      "wrong": 10
+    },
+    "four/cold": {
+      "correct": 5,
+      "held": 497,
+      "loss4": 2230,
+      "questions": 2,
+      "wrong": 10
+    },
+    "hidden/blind": {
+      "correct": 0,
+      "held": 0,
+      "loss4": 12288,
+      "questions": 0,
+      "wrong": 512
+    },
+    "hidden/checked": {
+      "correct": 0,
+      "held": 0,
+      "loss4": 12288,
+      "questions": 0,
+      "wrong": 512
+    },
+    "hidden/cold": {
+      "correct": 0,
+      "held": 3,
+      "loss4": 12267,
+      "questions": 39,
+      "wrong": 509
+    },
+    "majority/blind": {
+      "correct": 512,
+      "held": 0,
+      "loss4": 3,
+      "questions": 3,
+      "wrong": 0
+    },
+    "majority/checked": {
+      "correct": 512,
+      "held": 0,
+      "loss4": 3,
+      "questions": 3,
+      "wrong": 0
+    },
+    "majority/cold": {
+      "correct": 473,
+      "held": 39,
+      "loss4": 209,
+      "questions": 53,
+      "wrong": 0
+    },
+    "noise/blind": {
+      "correct": 0,
+      "held": 512,
+      "loss4": 2048,
+      "questions": 0,
+      "wrong": 0
+    },
+    "noise/checked": {
+      "correct": 135,
+      "held": 353,
+      "loss4": 2000,
+      "questions": 12,
+      "wrong": 24
+    },
+    "noise/cold": {
+      "correct": 135,
+      "held": 353,
+      "loss4": 2000,
+      "questions": 12,
+      "wrong": 24
+    },
+    "silent/blind": {
+      "correct": 0,
+      "held": 512,
+      "loss4": 2048,
+      "questions": 0,
+      "wrong": 0
+    },
+    "silent/checked": {
+      "correct": 509,
+      "held": 3,
+      "loss4": 51,
+      "questions": 39,
+      "wrong": 0
+    },
+    "silent/cold": {
+      "correct": 509,
+      "held": 3,
+      "loss4": 51,
+      "questions": 39,
+      "wrong": 0
+    },
+    "supported/blind": {
+      "correct": 2048,
+      "held": 0,
+      "loss4": 7,
+      "questions": 7,
+      "wrong": 0
+    },
+    "supported/checked": {
+      "correct": 2048,
+      "held": 0,
+      "loss4": 7,
+      "questions": 7,
+      "wrong": 0
+    },
+    "supported/cold": {
+      "correct": 1921,
+      "held": 127,
+      "loss4": 705,
+      "questions": 197,
+      "wrong": 0
+    },
+    "switch/blind": {
+      "correct": 512,
+      "held": 0,
+      "loss4": 1,
+      "questions": 1,
+      "wrong": 0
+    },
+    "switch/checked": {
+      "correct": 512,
+      "held": 0,
+      "loss4": 1,
+      "questions": 1,
+      "wrong": 0
+    },
+    "switch/cold": {
+      "correct": 472,
+      "held": 40,
+      "loss4": 212,
+      "questions": 52,
+      "wrong": 0
+    },
+    "table/blind": {
+      "correct": 512,
+      "held": 0,
+      "loss4": 3,
+      "questions": 3,
+      "wrong": 0
+    },
+    "table/checked": {
+      "correct": 512,
+      "held": 0,
+      "loss4": 3,
+      "questions": 3,
+      "wrong": 0
+    },
+    "table/cold": {
+      "correct": 467,
+      "held": 45,
+      "loss4": 233,
+      "questions": 53,
+      "wrong": 0
+    },
+    "xor/blind": {
+      "correct": 512,
+      "held": 0,
+      "loss4": 0,
+      "questions": 0,
+      "wrong": 0
+    },
+    "xor/checked": {
+      "correct": 512,
+      "held": 0,
+      "loss4": 0,
+      "questions": 0,
+      "wrong": 0
+    },
+    "xor/cold": {
+      "correct": 509,
+      "held": 3,
+      "loss4": 51,
+      "questions": 39,
+      "wrong": 0
+    }
+  },
+  "worst_margin": 586
+}

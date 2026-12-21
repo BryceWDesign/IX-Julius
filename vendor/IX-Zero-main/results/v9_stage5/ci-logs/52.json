@@ -1,0 +1,1 @@
+{"command": "python tools/verify_embodiment_v9.py .ixzero-stage2-ci.json", "exit": 0, "seconds": 2.078}

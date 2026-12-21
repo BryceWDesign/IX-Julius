@@ -1,0 +1,446 @@
+{
+  "actions": {
+    "12_main": {
+      "raw": 10,
+      "reuse": 20
+    },
+    "12_shifts": {
+      "raw": 10,
+      "refit": 10
+    },
+    "32_main": {
+      "raw": 8,
+      "reuse": 22
+    },
+    "32_shifts": {
+      "raw": 10,
+      "refit": 10
+    }
+  },
+  "scores": {
+    "12_main": {
+      "agreement": {
+        "cold": {
+          "correct": 0,
+          "held": 480,
+          "loss": 480,
+          "wrong": 0
+        },
+        "guard": {
+          "correct": 0,
+          "held": 480,
+          "loss": 480,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 480,
+          "loss": 480,
+          "wrong": 0
+        },
+        "reuse": {
+          "correct": 0,
+          "held": 480,
+          "loss": 480,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "cold": {
+          "correct": 286,
+          "held": 176,
+          "loss": 284,
+          "wrong": 18
+        },
+        "guard": {
+          "correct": 452,
+          "held": 16,
+          "loss": 88,
+          "wrong": 12
+        },
+        "raw": {
+          "correct": 132,
+          "held": 336,
+          "loss": 408,
+          "wrong": 12
+        },
+        "reuse": {
+          "correct": 468,
+          "held": 0,
+          "loss": 72,
+          "wrong": 12
+        }
+      },
+      "vincent": {
+        "cold": {
+          "correct": 0,
+          "held": 480,
+          "loss": 480,
+          "wrong": 0
+        },
+        "guard": {
+          "correct": 0,
+          "held": 480,
+          "loss": 480,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 480,
+          "loss": 480,
+          "wrong": 0
+        },
+        "reuse": {
+          "correct": 0,
+          "held": 480,
+          "loss": 480,
+          "wrong": 0
+        }
+      },
+      "zero": {
+        "cold": {
+          "correct": 286,
+          "held": 176,
+          "loss": 284,
+          "wrong": 18
+        },
+        "guard": {
+          "correct": 452,
+          "held": 16,
+          "loss": 88,
+          "wrong": 12
+        },
+        "raw": {
+          "correct": 132,
+          "held": 336,
+          "loss": 408,
+          "wrong": 12
+        },
+        "reuse": {
+          "correct": 468,
+          "held": 0,
+          "loss": 72,
+          "wrong": 12
+        }
+      }
+    },
+    "12_shifts": {
+      "agreement": {
+        "cold": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "guard": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "reuse": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "cold": {
+          "correct": 256,
+          "held": 64,
+          "loss": 64,
+          "wrong": 0
+        },
+        "guard": {
+          "correct": 256,
+          "held": 64,
+          "loss": 64,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 144,
+          "held": 176,
+          "loss": 176,
+          "wrong": 0
+        },
+        "reuse": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        }
+      },
+      "vincent": {
+        "cold": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "guard": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "reuse": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        }
+      },
+      "zero": {
+        "cold": {
+          "correct": 256,
+          "held": 64,
+          "loss": 64,
+          "wrong": 0
+        },
+        "guard": {
+          "correct": 256,
+          "held": 64,
+          "loss": 64,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 144,
+          "held": 176,
+          "loss": 176,
+          "wrong": 0
+        },
+        "reuse": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        }
+      }
+    },
+    "32_main": {
+      "agreement": {
+        "cold": {
+          "correct": 11,
+          "held": 469,
+          "loss": 469,
+          "wrong": 0
+        },
+        "guard": {
+          "correct": 54,
+          "held": 426,
+          "loss": 426,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 3,
+          "held": 477,
+          "loss": 477,
+          "wrong": 0
+        },
+        "reuse": {
+          "correct": 53,
+          "held": 427,
+          "loss": 427,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "cold": {
+          "correct": 480,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "guard": {
+          "correct": 480,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 262,
+          "held": 218,
+          "loss": 218,
+          "wrong": 0
+        },
+        "reuse": {
+          "correct": 480,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        }
+      },
+      "vincent": {
+        "cold": {
+          "correct": 11,
+          "held": 469,
+          "loss": 469,
+          "wrong": 0
+        },
+        "guard": {
+          "correct": 54,
+          "held": 426,
+          "loss": 426,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 137,
+          "held": 343,
+          "loss": 343,
+          "wrong": 0
+        },
+        "reuse": {
+          "correct": 53,
+          "held": 427,
+          "loss": 427,
+          "wrong": 0
+        }
+      },
+      "zero": {
+        "cold": {
+          "correct": 480,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "guard": {
+          "correct": 480,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 128,
+          "held": 352,
+          "loss": 352,
+          "wrong": 0
+        },
+        "reuse": {
+          "correct": 480,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        }
+      }
+    },
+    "32_shifts": {
+      "agreement": {
+        "cold": {
+          "correct": 10,
+          "held": 310,
+          "loss": 310,
+          "wrong": 0
+        },
+        "guard": {
+          "correct": 10,
+          "held": 310,
+          "loss": 310,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 10,
+          "held": 310,
+          "loss": 310,
+          "wrong": 0
+        },
+        "reuse": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "cold": {
+          "correct": 320,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "guard": {
+          "correct": 320,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 272,
+          "held": 48,
+          "loss": 48,
+          "wrong": 0
+        },
+        "reuse": {
+          "correct": 189,
+          "held": 131,
+          "loss": 131,
+          "wrong": 0
+        }
+      },
+      "vincent": {
+        "cold": {
+          "correct": 10,
+          "held": 310,
+          "loss": 310,
+          "wrong": 0
+        },
+        "guard": {
+          "correct": 10,
+          "held": 310,
+          "loss": 310,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 122,
+          "held": 198,
+          "loss": 198,
+          "wrong": 0
+        },
+        "reuse": {
+          "correct": 189,
+          "held": 131,
+          "loss": 131,
+          "wrong": 0
+        }
+      },
+      "zero": {
+        "cold": {
+          "correct": 320,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "guard": {
+          "correct": 320,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 160,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "reuse": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        }
+      }
+    }
+  }
+}

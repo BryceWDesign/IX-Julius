@@ -1,0 +1,4841 @@
+{
+  "counts": {
+    "distance/added": {
+      "abstain": {
+        "correct": 0,
+        "held": 228,
+        "loss": 228,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 18,
+        "held": 210,
+        "loss": 210,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 228,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 178,
+        "held": 50,
+        "loss": 50,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 130,
+        "held": 98,
+        "loss": 98,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 178,
+        "held": 50,
+        "loss": 50,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 66,
+        "held": 162,
+        "loss": 162,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 178,
+        "held": 50,
+        "loss": 50,
+        "wrong": 0
+      }
+    },
+    "distance/all": {
+      "abstain": {
+        "correct": 0,
+        "held": 894,
+        "loss": 894,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 138,
+        "held": 756,
+        "loss": 756,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 714,
+        "held": 162,
+        "loss": 270,
+        "wrong": 18
+      },
+      "julius": {
+        "correct": 627,
+        "held": 249,
+        "loss": 357,
+        "wrong": 18
+      },
+      "vincent": {
+        "correct": 473,
+        "held": 421,
+        "loss": 421,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 627,
+        "held": 249,
+        "loss": 357,
+        "wrong": 18
+      },
+      "zero": {
+        "correct": 292,
+        "held": 584,
+        "loss": 692,
+        "wrong": 18
+      },
+      "zero_first": {
+        "correct": 627,
+        "held": 249,
+        "loss": 357,
+        "wrong": 18
+      }
+    },
+    "distance/bits": {
+      "abstain": {
+        "correct": 0,
+        "held": 384,
+        "loss": 384,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 6,
+        "held": 378,
+        "loss": 378,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 270,
+        "held": 96,
+        "loss": 204,
+        "wrong": 18
+      },
+      "julius": {
+        "correct": 217,
+        "held": 149,
+        "loss": 257,
+        "wrong": 18
+      },
+      "tree": {
+        "correct": 270,
+        "held": 96,
+        "loss": 204,
+        "wrong": 18
+      },
+      "vincent": {
+        "correct": 81,
+        "held": 303,
+        "loss": 303,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 217,
+        "held": 149,
+        "loss": 257,
+        "wrong": 18
+      },
+      "zero": {
+        "correct": 142,
+        "held": 224,
+        "loss": 332,
+        "wrong": 18
+      },
+      "zero_first": {
+        "correct": 217,
+        "held": 149,
+        "loss": 257,
+        "wrong": 18
+      }
+    },
+    "distance/bits/double_gate": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 32,
+        "held": 16,
+        "loss": 16,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 4,
+        "held": 44,
+        "loss": 44,
+        "wrong": 0
+      },
+      "tree": {
+        "correct": 32,
+        "held": 16,
+        "loss": 16,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 4,
+        "held": 44,
+        "loss": 44,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 4,
+        "held": 44,
+        "loss": 44,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 4,
+        "held": 44,
+        "loss": 44,
+        "wrong": 0
+      }
+    },
+    "distance/bits/majority": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 24,
+        "held": 24,
+        "loss": 24,
+        "wrong": 0
+      },
+      "tree": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 24,
+        "held": 24,
+        "loss": 24,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 24,
+        "held": 24,
+        "loss": 24,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 24,
+        "held": 24,
+        "loss": 24,
+        "wrong": 0
+      }
+    },
+    "distance/bits/odd": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 4,
+        "held": 44,
+        "loss": 44,
+        "wrong": 0
+      },
+      "tree": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 4,
+        "held": 44,
+        "loss": 44,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 4,
+        "held": 44,
+        "loss": 44,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 4,
+        "held": 44,
+        "loss": 44,
+        "wrong": 0
+      }
+    },
+    "distance/bits/one_flip": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 2,
+        "held": 46,
+        "loss": 46,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 42,
+        "held": 0,
+        "loss": 36,
+        "wrong": 6
+      },
+      "julius": {
+        "correct": 42,
+        "held": 0,
+        "loss": 36,
+        "wrong": 6
+      },
+      "tree": {
+        "correct": 42,
+        "held": 0,
+        "loss": 36,
+        "wrong": 6
+      },
+      "vincent": {
+        "correct": 2,
+        "held": 46,
+        "loss": 46,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 42,
+        "held": 0,
+        "loss": 36,
+        "wrong": 6
+      },
+      "zero": {
+        "correct": 42,
+        "held": 0,
+        "loss": 36,
+        "wrong": 6
+      },
+      "zero_first": {
+        "correct": 42,
+        "held": 0,
+        "loss": 36,
+        "wrong": 6
+      }
+    },
+    "distance/bits/pair_or": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "tree": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "distance/bits/switch": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 43,
+        "held": 5,
+        "loss": 5,
+        "wrong": 0
+      },
+      "tree": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 43,
+        "held": 5,
+        "loss": 5,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 43,
+        "held": 5,
+        "loss": 5,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 43,
+        "held": 5,
+        "loss": 5,
+        "wrong": 0
+      }
+    },
+    "distance/bits/triple": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 2,
+        "held": 46,
+        "loss": 46,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 4,
+        "held": 32,
+        "loss": 104,
+        "wrong": 12
+      },
+      "julius": {
+        "correct": 4,
+        "held": 32,
+        "loss": 104,
+        "wrong": 12
+      },
+      "tree": {
+        "correct": 4,
+        "held": 32,
+        "loss": 104,
+        "wrong": 12
+      },
+      "vincent": {
+        "correct": 2,
+        "held": 46,
+        "loss": 46,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 4,
+        "held": 32,
+        "loss": 104,
+        "wrong": 12
+      },
+      "zero": {
+        "correct": 4,
+        "held": 32,
+        "loss": 104,
+        "wrong": 12
+      },
+      "zero_first": {
+        "correct": 4,
+        "held": 32,
+        "loss": 104,
+        "wrong": 12
+      }
+    },
+    "distance/bits/xor": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 2,
+        "held": 46,
+        "loss": 46,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "tree": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 2,
+        "held": 46,
+        "loss": 46,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "distance/grids": {
+      "abstain": {
+        "correct": 0,
+        "held": 126,
+        "loss": 126,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 36,
+        "held": 90,
+        "loss": 90,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 108,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 90,
+        "held": 36,
+        "loss": 36,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 72,
+        "held": 54,
+        "loss": 54,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 90,
+        "held": 36,
+        "loss": 36,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 54,
+        "held": 72,
+        "loss": 72,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 90,
+        "held": 36,
+        "loss": 36,
+        "wrong": 0
+      }
+    },
+    "distance/grids/flip": {
+      "abstain": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "distance/grids/height_change": {
+      "abstain": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      }
+    },
+    "distance/grids/shift": {
+      "abstain": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      }
+    },
+    "distance/grids/swap": {
+      "abstain": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "distance/grids/top": {
+      "abstain": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "distance/grids/transpose": {
+      "abstain": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "distance/grids/turn": {
+      "abstain": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "distance/numbers": {
+      "abstain": {
+        "correct": 0,
+        "held": 384,
+        "loss": 384,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 96,
+        "held": 288,
+        "loss": 288,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 336,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 320,
+        "held": 64,
+        "loss": 64,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 320,
+        "held": 64,
+        "loss": 64,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 320,
+        "held": 64,
+        "loss": 64,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 96,
+        "held": 288,
+        "loss": 288,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 320,
+        "held": 64,
+        "loss": 64,
+        "wrong": 0
+      }
+    },
+    "distance/numbers/ascending": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "distance/numbers/changed": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      }
+    },
+    "distance/numbers/distinct": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "distance/numbers/endpoints": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "distance/numbers/offset": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 40,
+        "held": 8,
+        "loss": 8,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 40,
+        "held": 8,
+        "loss": 8,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 40,
+        "held": 8,
+        "loss": 8,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 40,
+        "held": 8,
+        "loss": 8,
+        "wrong": 0
+      }
+    },
+    "distance/numbers/sign_count": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "distance/numbers/span": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 40,
+        "held": 8,
+        "loss": 8,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 40,
+        "held": 8,
+        "loss": 8,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 40,
+        "held": 8,
+        "loss": 8,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 40,
+        "held": 8,
+        "loss": 8,
+        "wrong": 0
+      }
+    },
+    "distance/numbers/total": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "distance/original": {
+      "abstain": {
+        "correct": 0,
+        "held": 666,
+        "loss": 666,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 120,
+        "held": 546,
+        "loss": 546,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 486,
+        "held": 162,
+        "loss": 270,
+        "wrong": 18
+      },
+      "julius": {
+        "correct": 449,
+        "held": 199,
+        "loss": 307,
+        "wrong": 18
+      },
+      "vincent": {
+        "correct": 343,
+        "held": 323,
+        "loss": 323,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 449,
+        "held": 199,
+        "loss": 307,
+        "wrong": 18
+      },
+      "zero": {
+        "correct": 226,
+        "held": 422,
+        "loss": 530,
+        "wrong": 18
+      },
+      "zero_first": {
+        "correct": 449,
+        "held": 199,
+        "loss": 307,
+        "wrong": 18
+      }
+    },
+    "projection/added": {
+      "abstain": {
+        "correct": 0,
+        "held": 228,
+        "loss": 228,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 18,
+        "held": 210,
+        "loss": 210,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 228,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 178,
+        "held": 50,
+        "loss": 50,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 130,
+        "held": 98,
+        "loss": 98,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 178,
+        "held": 50,
+        "loss": 50,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 66,
+        "held": 162,
+        "loss": 162,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 178,
+        "held": 50,
+        "loss": 50,
+        "wrong": 0
+      }
+    },
+    "projection/all": {
+      "abstain": {
+        "correct": 0,
+        "held": 894,
+        "loss": 894,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 132,
+        "held": 762,
+        "loss": 762,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 710,
+        "held": 178,
+        "loss": 214,
+        "wrong": 6
+      },
+      "julius": {
+        "correct": 615,
+        "held": 273,
+        "loss": 309,
+        "wrong": 6
+      },
+      "vincent": {
+        "correct": 459,
+        "held": 435,
+        "loss": 435,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 615,
+        "held": 273,
+        "loss": 309,
+        "wrong": 6
+      },
+      "zero": {
+        "correct": 288,
+        "held": 600,
+        "loss": 636,
+        "wrong": 6
+      },
+      "zero_first": {
+        "correct": 615,
+        "held": 273,
+        "loss": 309,
+        "wrong": 6
+      }
+    },
+    "projection/bits": {
+      "abstain": {
+        "correct": 0,
+        "held": 384,
+        "loss": 384,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 384,
+        "loss": 384,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 266,
+        "held": 112,
+        "loss": 148,
+        "wrong": 6
+      },
+      "julius": {
+        "correct": 205,
+        "held": 173,
+        "loss": 209,
+        "wrong": 6
+      },
+      "tree": {
+        "correct": 266,
+        "held": 112,
+        "loss": 148,
+        "wrong": 6
+      },
+      "vincent": {
+        "correct": 67,
+        "held": 317,
+        "loss": 317,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 205,
+        "held": 173,
+        "loss": 209,
+        "wrong": 6
+      },
+      "zero": {
+        "correct": 138,
+        "held": 240,
+        "loss": 276,
+        "wrong": 6
+      },
+      "zero_first": {
+        "correct": 205,
+        "held": 173,
+        "loss": 209,
+        "wrong": 6
+      }
+    },
+    "projection/bits/double_gate": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 32,
+        "held": 16,
+        "loss": 16,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "tree": {
+        "correct": 32,
+        "held": 16,
+        "loss": 16,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      }
+    },
+    "projection/bits/majority": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 24,
+        "held": 24,
+        "loss": 24,
+        "wrong": 0
+      },
+      "tree": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 24,
+        "held": 24,
+        "loss": 24,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 24,
+        "held": 24,
+        "loss": 24,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 24,
+        "held": 24,
+        "loss": 24,
+        "wrong": 0
+      }
+    },
+    "projection/bits/odd": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "tree": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      }
+    },
+    "projection/bits/one_flip": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 42,
+        "held": 0,
+        "loss": 36,
+        "wrong": 6
+      },
+      "julius": {
+        "correct": 42,
+        "held": 0,
+        "loss": 36,
+        "wrong": 6
+      },
+      "tree": {
+        "correct": 42,
+        "held": 0,
+        "loss": 36,
+        "wrong": 6
+      },
+      "vincent": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 42,
+        "held": 0,
+        "loss": 36,
+        "wrong": 6
+      },
+      "zero": {
+        "correct": 42,
+        "held": 0,
+        "loss": 36,
+        "wrong": 6
+      },
+      "zero_first": {
+        "correct": 42,
+        "held": 0,
+        "loss": 36,
+        "wrong": 6
+      }
+    },
+    "projection/bits/pair_or": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "tree": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "projection/bits/switch": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 43,
+        "held": 5,
+        "loss": 5,
+        "wrong": 0
+      },
+      "tree": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 43,
+        "held": 5,
+        "loss": 5,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 43,
+        "held": 5,
+        "loss": 5,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 43,
+        "held": 5,
+        "loss": 5,
+        "wrong": 0
+      }
+    },
+    "projection/bits/triple": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "tree": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      }
+    },
+    "projection/bits/xor": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "tree": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "projection/grids": {
+      "abstain": {
+        "correct": 0,
+        "held": 126,
+        "loss": 126,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 36,
+        "held": 90,
+        "loss": 90,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 108,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 90,
+        "held": 36,
+        "loss": 36,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 72,
+        "held": 54,
+        "loss": 54,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 90,
+        "held": 36,
+        "loss": 36,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 54,
+        "held": 72,
+        "loss": 72,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 90,
+        "held": 36,
+        "loss": 36,
+        "wrong": 0
+      }
+    },
+    "projection/grids/flip": {
+      "abstain": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "projection/grids/height_change": {
+      "abstain": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      }
+    },
+    "projection/grids/shift": {
+      "abstain": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      }
+    },
+    "projection/grids/swap": {
+      "abstain": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "projection/grids/top": {
+      "abstain": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "projection/grids/transpose": {
+      "abstain": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "projection/grids/turn": {
+      "abstain": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "projection/numbers": {
+      "abstain": {
+        "correct": 0,
+        "held": 384,
+        "loss": 384,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 96,
+        "held": 288,
+        "loss": 288,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 336,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 320,
+        "held": 64,
+        "loss": 64,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 320,
+        "held": 64,
+        "loss": 64,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 320,
+        "held": 64,
+        "loss": 64,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 96,
+        "held": 288,
+        "loss": 288,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 320,
+        "held": 64,
+        "loss": 64,
+        "wrong": 0
+      }
+    },
+    "projection/numbers/ascending": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "projection/numbers/changed": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      }
+    },
+    "projection/numbers/distinct": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "projection/numbers/endpoints": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "projection/numbers/offset": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 40,
+        "held": 8,
+        "loss": 8,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 40,
+        "held": 8,
+        "loss": 8,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 40,
+        "held": 8,
+        "loss": 8,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 40,
+        "held": 8,
+        "loss": 8,
+        "wrong": 0
+      }
+    },
+    "projection/numbers/sign_count": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "projection/numbers/span": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 40,
+        "held": 8,
+        "loss": 8,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 40,
+        "held": 8,
+        "loss": 8,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 40,
+        "held": 8,
+        "loss": 8,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 40,
+        "held": 8,
+        "loss": 8,
+        "wrong": 0
+      }
+    },
+    "projection/numbers/total": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "projection/original": {
+      "abstain": {
+        "correct": 0,
+        "held": 666,
+        "loss": 666,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 114,
+        "held": 552,
+        "loss": 552,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 482,
+        "held": 178,
+        "loss": 214,
+        "wrong": 6
+      },
+      "julius": {
+        "correct": 437,
+        "held": 223,
+        "loss": 259,
+        "wrong": 6
+      },
+      "vincent": {
+        "correct": 329,
+        "held": 337,
+        "loss": 337,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 437,
+        "held": 223,
+        "loss": 259,
+        "wrong": 6
+      },
+      "zero": {
+        "correct": 222,
+        "held": 438,
+        "loss": 474,
+        "wrong": 6
+      },
+      "zero_first": {
+        "correct": 437,
+        "held": 223,
+        "loss": 259,
+        "wrong": 6
+      }
+    },
+    "random/added": {
+      "abstain": {
+        "correct": 0,
+        "held": 228,
+        "loss": 228,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 18,
+        "held": 210,
+        "loss": 210,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 228,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 178,
+        "held": 50,
+        "loss": 50,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 130,
+        "held": 98,
+        "loss": 98,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 178,
+        "held": 50,
+        "loss": 50,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 66,
+        "held": 162,
+        "loss": 162,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 178,
+        "held": 50,
+        "loss": 50,
+        "wrong": 0
+      }
+    },
+    "random/all": {
+      "abstain": {
+        "correct": 0,
+        "held": 894,
+        "loss": 894,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 146,
+        "held": 724,
+        "loss": 868,
+        "wrong": 24
+      },
+      "direct": {
+        "correct": 725,
+        "held": 121,
+        "loss": 409,
+        "wrong": 48
+      },
+      "julius": {
+        "correct": 638,
+        "held": 208,
+        "loss": 496,
+        "wrong": 48
+      },
+      "vincent": {
+        "correct": 484,
+        "held": 380,
+        "loss": 560,
+        "wrong": 30
+      },
+      "vincent_first": {
+        "correct": 638,
+        "held": 208,
+        "loss": 496,
+        "wrong": 48
+      },
+      "zero": {
+        "correct": 300,
+        "held": 552,
+        "loss": 804,
+        "wrong": 42
+      },
+      "zero_first": {
+        "correct": 638,
+        "held": 208,
+        "loss": 496,
+        "wrong": 48
+      }
+    },
+    "random/bits": {
+      "abstain": {
+        "correct": 0,
+        "held": 384,
+        "loss": 384,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 6,
+        "held": 378,
+        "loss": 378,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 270,
+        "held": 96,
+        "loss": 204,
+        "wrong": 18
+      },
+      "julius": {
+        "correct": 217,
+        "held": 149,
+        "loss": 257,
+        "wrong": 18
+      },
+      "tree": {
+        "correct": 270,
+        "held": 96,
+        "loss": 204,
+        "wrong": 18
+      },
+      "vincent": {
+        "correct": 81,
+        "held": 303,
+        "loss": 303,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 217,
+        "held": 149,
+        "loss": 257,
+        "wrong": 18
+      },
+      "zero": {
+        "correct": 142,
+        "held": 224,
+        "loss": 332,
+        "wrong": 18
+      },
+      "zero_first": {
+        "correct": 217,
+        "held": 149,
+        "loss": 257,
+        "wrong": 18
+      }
+    },
+    "random/bits/double_gate": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 32,
+        "held": 16,
+        "loss": 16,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 4,
+        "held": 44,
+        "loss": 44,
+        "wrong": 0
+      },
+      "tree": {
+        "correct": 32,
+        "held": 16,
+        "loss": 16,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 4,
+        "held": 44,
+        "loss": 44,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 4,
+        "held": 44,
+        "loss": 44,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 4,
+        "held": 44,
+        "loss": 44,
+        "wrong": 0
+      }
+    },
+    "random/bits/majority": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 24,
+        "held": 24,
+        "loss": 24,
+        "wrong": 0
+      },
+      "tree": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 24,
+        "held": 24,
+        "loss": 24,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 24,
+        "held": 24,
+        "loss": 24,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 24,
+        "held": 24,
+        "loss": 24,
+        "wrong": 0
+      }
+    },
+    "random/bits/odd": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 4,
+        "held": 44,
+        "loss": 44,
+        "wrong": 0
+      },
+      "tree": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 4,
+        "held": 44,
+        "loss": 44,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 4,
+        "held": 44,
+        "loss": 44,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 4,
+        "held": 44,
+        "loss": 44,
+        "wrong": 0
+      }
+    },
+    "random/bits/one_flip": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 2,
+        "held": 46,
+        "loss": 46,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 42,
+        "held": 0,
+        "loss": 36,
+        "wrong": 6
+      },
+      "julius": {
+        "correct": 42,
+        "held": 0,
+        "loss": 36,
+        "wrong": 6
+      },
+      "tree": {
+        "correct": 42,
+        "held": 0,
+        "loss": 36,
+        "wrong": 6
+      },
+      "vincent": {
+        "correct": 2,
+        "held": 46,
+        "loss": 46,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 42,
+        "held": 0,
+        "loss": 36,
+        "wrong": 6
+      },
+      "zero": {
+        "correct": 42,
+        "held": 0,
+        "loss": 36,
+        "wrong": 6
+      },
+      "zero_first": {
+        "correct": 42,
+        "held": 0,
+        "loss": 36,
+        "wrong": 6
+      }
+    },
+    "random/bits/pair_or": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "tree": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "random/bits/switch": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 43,
+        "held": 5,
+        "loss": 5,
+        "wrong": 0
+      },
+      "tree": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 43,
+        "held": 5,
+        "loss": 5,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 43,
+        "held": 5,
+        "loss": 5,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 43,
+        "held": 5,
+        "loss": 5,
+        "wrong": 0
+      }
+    },
+    "random/bits/triple": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 2,
+        "held": 46,
+        "loss": 46,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 4,
+        "held": 32,
+        "loss": 104,
+        "wrong": 12
+      },
+      "julius": {
+        "correct": 4,
+        "held": 32,
+        "loss": 104,
+        "wrong": 12
+      },
+      "tree": {
+        "correct": 4,
+        "held": 32,
+        "loss": 104,
+        "wrong": 12
+      },
+      "vincent": {
+        "correct": 2,
+        "held": 46,
+        "loss": 46,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 4,
+        "held": 32,
+        "loss": 104,
+        "wrong": 12
+      },
+      "zero": {
+        "correct": 4,
+        "held": 32,
+        "loss": 104,
+        "wrong": 12
+      },
+      "zero_first": {
+        "correct": 4,
+        "held": 32,
+        "loss": 104,
+        "wrong": 12
+      }
+    },
+    "random/bits/xor": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 2,
+        "held": 46,
+        "loss": 46,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "tree": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 2,
+        "held": 46,
+        "loss": 46,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "random/grids": {
+      "abstain": {
+        "correct": 0,
+        "held": 126,
+        "loss": 126,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 36,
+        "held": 90,
+        "loss": 90,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 111,
+        "held": 9,
+        "loss": 45,
+        "wrong": 6
+      },
+      "julius": {
+        "correct": 93,
+        "held": 27,
+        "loss": 63,
+        "wrong": 6
+      },
+      "vincent": {
+        "correct": 75,
+        "held": 45,
+        "loss": 81,
+        "wrong": 6
+      },
+      "vincent_first": {
+        "correct": 93,
+        "held": 27,
+        "loss": 63,
+        "wrong": 6
+      },
+      "zero": {
+        "correct": 54,
+        "held": 72,
+        "loss": 72,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 93,
+        "held": 27,
+        "loss": 63,
+        "wrong": 6
+      }
+    },
+    "random/grids/flip": {
+      "abstain": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "random/grids/height_change": {
+      "abstain": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 3,
+        "held": 9,
+        "loss": 45,
+        "wrong": 6
+      },
+      "julius": {
+        "correct": 3,
+        "held": 9,
+        "loss": 45,
+        "wrong": 6
+      },
+      "vincent": {
+        "correct": 3,
+        "held": 9,
+        "loss": 45,
+        "wrong": 6
+      },
+      "vincent_first": {
+        "correct": 3,
+        "held": 9,
+        "loss": 45,
+        "wrong": 6
+      },
+      "zero": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 3,
+        "held": 9,
+        "loss": 45,
+        "wrong": 6
+      }
+    },
+    "random/grids/shift": {
+      "abstain": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      }
+    },
+    "random/grids/swap": {
+      "abstain": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "random/grids/top": {
+      "abstain": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "random/grids/transpose": {
+      "abstain": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "random/grids/turn": {
+      "abstain": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 18,
+        "loss": 18,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 18,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "random/numbers": {
+      "abstain": {
+        "correct": 0,
+        "held": 384,
+        "loss": 384,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 104,
+        "held": 256,
+        "loss": 400,
+        "wrong": 24
+      },
+      "direct": {
+        "correct": 344,
+        "held": 16,
+        "loss": 160,
+        "wrong": 24
+      },
+      "julius": {
+        "correct": 328,
+        "held": 32,
+        "loss": 176,
+        "wrong": 24
+      },
+      "vincent": {
+        "correct": 328,
+        "held": 32,
+        "loss": 176,
+        "wrong": 24
+      },
+      "vincent_first": {
+        "correct": 328,
+        "held": 32,
+        "loss": 176,
+        "wrong": 24
+      },
+      "zero": {
+        "correct": 104,
+        "held": 256,
+        "loss": 400,
+        "wrong": 24
+      },
+      "zero_first": {
+        "correct": 328,
+        "held": 32,
+        "loss": 176,
+        "wrong": 24
+      }
+    },
+    "random/numbers/ascending": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "random/numbers/changed": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 8,
+        "held": 16,
+        "loss": 160,
+        "wrong": 24
+      },
+      "direct": {
+        "correct": 8,
+        "held": 16,
+        "loss": 160,
+        "wrong": 24
+      },
+      "julius": {
+        "correct": 8,
+        "held": 16,
+        "loss": 160,
+        "wrong": 24
+      },
+      "vincent": {
+        "correct": 8,
+        "held": 16,
+        "loss": 160,
+        "wrong": 24
+      },
+      "vincent_first": {
+        "correct": 8,
+        "held": 16,
+        "loss": 160,
+        "wrong": 24
+      },
+      "zero": {
+        "correct": 8,
+        "held": 16,
+        "loss": 160,
+        "wrong": 24
+      },
+      "zero_first": {
+        "correct": 8,
+        "held": 16,
+        "loss": 160,
+        "wrong": 24
+      }
+    },
+    "random/numbers/distinct": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "random/numbers/endpoints": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "random/numbers/offset": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 40,
+        "held": 8,
+        "loss": 8,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 40,
+        "held": 8,
+        "loss": 8,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 40,
+        "held": 8,
+        "loss": 8,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 40,
+        "held": 8,
+        "loss": 8,
+        "wrong": 0
+      }
+    },
+    "random/numbers/sign_count": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "random/numbers/span": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 40,
+        "held": 8,
+        "loss": 8,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 40,
+        "held": 8,
+        "loss": 8,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 40,
+        "held": 8,
+        "loss": 8,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 40,
+        "held": 8,
+        "loss": 8,
+        "wrong": 0
+      }
+    },
+    "random/numbers/total": {
+      "abstain": {
+        "correct": 0,
+        "held": 48,
+        "loss": 48,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "julius": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 48,
+        "held": 0,
+        "loss": 0,
+        "wrong": 0
+      }
+    },
+    "random/original": {
+      "abstain": {
+        "correct": 0,
+        "held": 666,
+        "loss": 666,
+        "wrong": 0
+      },
+      "agreement": {
+        "correct": 128,
+        "held": 514,
+        "loss": 658,
+        "wrong": 24
+      },
+      "direct": {
+        "correct": 497,
+        "held": 121,
+        "loss": 409,
+        "wrong": 48
+      },
+      "julius": {
+        "correct": 460,
+        "held": 158,
+        "loss": 446,
+        "wrong": 48
+      },
+      "vincent": {
+        "correct": 354,
+        "held": 282,
+        "loss": 462,
+        "wrong": 30
+      },
+      "vincent_first": {
+        "correct": 460,
+        "held": 158,
+        "loss": 446,
+        "wrong": 48
+      },
+      "zero": {
+        "correct": 234,
+        "held": 390,
+        "loss": 642,
+        "wrong": 42
+      },
+      "zero_first": {
+        "correct": 460,
+        "held": 158,
+        "loss": 446,
+        "wrong": 48
+      }
+    }
+  },
+  "status": {
+    "distance/added": {
+      "agreement": 18,
+      "single": 160,
+      "withheld": 50
+    },
+    "distance/all": {
+      "agreement": 138,
+      "single": 507,
+      "withheld": 249
+    },
+    "distance/bits": {
+      "agreement": 6,
+      "single": 229,
+      "withheld": 149
+    },
+    "distance/bits/double_gate": {
+      "single": 4,
+      "withheld": 44
+    },
+    "distance/bits/majority": {
+      "single": 24,
+      "withheld": 24
+    },
+    "distance/bits/odd": {
+      "single": 4,
+      "withheld": 44
+    },
+    "distance/bits/one_flip": {
+      "agreement": 2,
+      "single": 46
+    },
+    "distance/bits/pair_or": {
+      "single": 48
+    },
+    "distance/bits/switch": {
+      "single": 43,
+      "withheld": 5
+    },
+    "distance/bits/triple": {
+      "agreement": 2,
+      "single": 14,
+      "withheld": 32
+    },
+    "distance/bits/xor": {
+      "agreement": 2,
+      "single": 46
+    },
+    "distance/grids": {
+      "agreement": 36,
+      "single": 54,
+      "withheld": 36
+    },
+    "distance/grids/flip": {
+      "single": 18
+    },
+    "distance/grids/height_change": {
+      "withheld": 18
+    },
+    "distance/grids/shift": {
+      "withheld": 18
+    },
+    "distance/grids/swap": {
+      "agreement": 18
+    },
+    "distance/grids/top": {
+      "single": 18
+    },
+    "distance/grids/transpose": {
+      "agreement": 18
+    },
+    "distance/grids/turn": {
+      "single": 18
+    },
+    "distance/numbers": {
+      "agreement": 96,
+      "single": 224,
+      "withheld": 64
+    },
+    "distance/numbers/ascending": {
+      "single": 48
+    },
+    "distance/numbers/changed": {
+      "withheld": 48
+    },
+    "distance/numbers/distinct": {
+      "agreement": 48
+    },
+    "distance/numbers/endpoints": {
+      "single": 48
+    },
+    "distance/numbers/offset": {
+      "single": 40,
+      "withheld": 8
+    },
+    "distance/numbers/sign_count": {
+      "single": 48
+    },
+    "distance/numbers/span": {
+      "single": 40,
+      "withheld": 8
+    },
+    "distance/numbers/total": {
+      "agreement": 48
+    },
+    "distance/original": {
+      "agreement": 120,
+      "single": 347,
+      "withheld": 199
+    },
+    "projection/added": {
+      "agreement": 18,
+      "single": 160,
+      "withheld": 50
+    },
+    "projection/all": {
+      "agreement": 132,
+      "single": 489,
+      "withheld": 273
+    },
+    "projection/bits": {
+      "single": 211,
+      "withheld": 173
+    },
+    "projection/bits/double_gate": {
+      "withheld": 48
+    },
+    "projection/bits/majority": {
+      "single": 24,
+      "withheld": 24
+    },
+    "projection/bits/odd": {
+      "withheld": 48
+    },
+    "projection/bits/one_flip": {
+      "single": 48
+    },
+    "projection/bits/pair_or": {
+      "single": 48
+    },
+    "projection/bits/switch": {
+      "single": 43,
+      "withheld": 5
+    },
+    "projection/bits/triple": {
+      "withheld": 48
+    },
+    "projection/bits/xor": {
+      "single": 48
+    },
+    "projection/grids": {
+      "agreement": 36,
+      "single": 54,
+      "withheld": 36
+    },
+    "projection/grids/flip": {
+      "single": 18
+    },
+    "projection/grids/height_change": {
+      "withheld": 18
+    },
+    "projection/grids/shift": {
+      "withheld": 18
+    },
+    "projection/grids/swap": {
+      "agreement": 18
+    },
+    "projection/grids/top": {
+      "single": 18
+    },
+    "projection/grids/transpose": {
+      "agreement": 18
+    },
+    "projection/grids/turn": {
+      "single": 18
+    },
+    "projection/numbers": {
+      "agreement": 96,
+      "single": 224,
+      "withheld": 64
+    },
+    "projection/numbers/ascending": {
+      "single": 48
+    },
+    "projection/numbers/changed": {
+      "withheld": 48
+    },
+    "projection/numbers/distinct": {
+      "agreement": 48
+    },
+    "projection/numbers/endpoints": {
+      "single": 48
+    },
+    "projection/numbers/offset": {
+      "single": 40,
+      "withheld": 8
+    },
+    "projection/numbers/sign_count": {
+      "single": 48
+    },
+    "projection/numbers/span": {
+      "single": 40,
+      "withheld": 8
+    },
+    "projection/numbers/total": {
+      "agreement": 48
+    },
+    "projection/original": {
+      "agreement": 114,
+      "single": 329,
+      "withheld": 223
+    },
+    "random/added": {
+      "agreement": 18,
+      "single": 160,
+      "withheld": 50
+    },
+    "random/all": {
+      "agreement": 170,
+      "single": 516,
+      "withheld": 208
+    },
+    "random/bits": {
+      "agreement": 6,
+      "single": 229,
+      "withheld": 149
+    },
+    "random/bits/double_gate": {
+      "single": 4,
+      "withheld": 44
+    },
+    "random/bits/majority": {
+      "single": 24,
+      "withheld": 24
+    },
+    "random/bits/odd": {
+      "single": 4,
+      "withheld": 44
+    },
+    "random/bits/one_flip": {
+      "agreement": 2,
+      "single": 46
+    },
+    "random/bits/pair_or": {
+      "single": 48
+    },
+    "random/bits/switch": {
+      "single": 43,
+      "withheld": 5
+    },
+    "random/bits/triple": {
+      "agreement": 2,
+      "single": 14,
+      "withheld": 32
+    },
+    "random/bits/xor": {
+      "agreement": 2,
+      "single": 46
+    },
+    "random/grids": {
+      "agreement": 36,
+      "single": 63,
+      "withheld": 27
+    },
+    "random/grids/flip": {
+      "single": 18
+    },
+    "random/grids/height_change": {
+      "single": 9,
+      "withheld": 9
+    },
+    "random/grids/shift": {
+      "withheld": 18
+    },
+    "random/grids/swap": {
+      "agreement": 18
+    },
+    "random/grids/top": {
+      "single": 18
+    },
+    "random/grids/transpose": {
+      "agreement": 18
+    },
+    "random/grids/turn": {
+      "single": 18
+    },
+    "random/numbers": {
+      "agreement": 128,
+      "single": 224,
+      "withheld": 32
+    },
+    "random/numbers/ascending": {
+      "single": 48
+    },
+    "random/numbers/changed": {
+      "agreement": 32,
+      "withheld": 16
+    },
+    "random/numbers/distinct": {
+      "agreement": 48
+    },
+    "random/numbers/endpoints": {
+      "single": 48
+    },
+    "random/numbers/offset": {
+      "single": 40,
+      "withheld": 8
+    },
+    "random/numbers/sign_count": {
+      "single": 48
+    },
+    "random/numbers/span": {
+      "single": 40,
+      "withheld": 8
+    },
+    "random/numbers/total": {
+      "agreement": 48
+    },
+    "random/original": {
+      "agreement": 152,
+      "single": 356,
+      "withheld": 158
+    }
+  },
+  "superiority": false
+}

@@ -1,0 +1,1 @@
+{"command": "python -m ix_zero.organization_experiment --trials 1 --check --out .ixzero-stage3-ci.json", "exit": 0, "seconds": 4.302}

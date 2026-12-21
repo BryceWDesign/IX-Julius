@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/mnt/data/v6work/IX-Zero-main/tools/frozen_arc.py", line 71, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/mnt/data/v6work/IX-Zero-main/tools/frozen_arc.py", line 68, in main
+    record=selection(a.folder,a.count,a.seed,a.budget);path.write_text(json.dumps(record,indent=2)+'\n',encoding='utf-8')
+  File "/mnt/data/v6work/IX-Zero-main/tools/frozen_arc.py", line 33, in selection
+    if len(names)<count:raise ValueError('insufficient non-excluded task files; no result')
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: insufficient non-excluded task files; no result
+
+Container HTTPS: curl to raw.githubusercontent.com failed DNS. Web access to official repo README succeeded; upstream ZIP and GitHub API downloads were unavailable. No fresh 50-task scores.

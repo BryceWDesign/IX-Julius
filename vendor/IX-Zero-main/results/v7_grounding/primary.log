@@ -1,0 +1,47 @@
+{
+  "equivalent": 14,
+  "grounded": {
+    "abstain": 200,
+    "correct": 1400,
+    "wrong": 0
+  },
+  "history_0": {
+    "abstain": 0,
+    "correct": 400,
+    "wrong": 1200
+  },
+  "history_1": {
+    "abstain": 0,
+    "correct": 429,
+    "wrong": 1171
+  },
+  "history_2": {
+    "abstain": 0,
+    "correct": 580,
+    "wrong": 1020
+  },
+  "history_4": {
+    "abstain": 0,
+    "correct": 674,
+    "wrong": 926
+  },
+  "history_8": {
+    "abstain": 0,
+    "correct": 676,
+    "wrong": 924
+  },
+  "lexical": {
+    "abstain": 0,
+    "correct": 896,
+    "wrong": 0
+  },
+  "minimal_size": 14,
+  "plans": {
+    "achieved": 14,
+    "attempted": 14,
+    "opportunities": 14
+  },
+  "promoted": 14
+}
+Negative: measurement_conflict resource_exhausted candidate
+Change: withdrawn

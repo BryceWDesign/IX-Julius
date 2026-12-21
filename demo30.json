@@ -1,0 +1,31 @@
+{
+  "version": "1.0.0",
+  "environment": "synthetic majority",
+  "targets": 16,
+  "observations": [
+    {
+      "stage": "first",
+      "input": "111101",
+      "observed": 1
+    },
+    {
+      "stage": "first",
+      "input": "000100",
+      "observed": 0
+    },
+    {
+      "stage": "second",
+      "input": "010000",
+      "observed": 0
+    },
+    {
+      "stage": "second",
+      "input": "010010",
+      "observed": 1
+    }
+  ],
+  "first_correct": 12,
+  "imported": 14,
+  "final_correct": 16,
+  "mode": "resting"
+}

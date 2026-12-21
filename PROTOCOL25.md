@@ -1,0 +1,5 @@
+# Study 25 prospective comparison
+
+Reuse study24.world with 32 paired seeds 251000 through 251031. Use the same twelve observations, sixteen protected targets and two-question cap per arm. Compare no inquiry, balanced split, directed, greedy one-step cost, precommitted pair (may choose zero or one), and contingent two-step cost. Only the fixed pair must execute its whole selected sequence. Model mass is uniform across distinct compatible functions. Minimize projected loss with ties favoring fewer expected observations, then lexical order. Score actual wrong, withheld and real questions at 24, 4 and 1 respectively. No time charge. Count search work separately.
+
+Promote adaptive only if it strictly reduces aggregate supported loss against every control even after dropping any single seed, with no increase in wrong answers relative to balanced split on each of four-bit parity, hidden inversion and noise. Compare visible decisions on hidden twins. Reverse seed and evidence order for replay. This study tests the supplied bounded families only.

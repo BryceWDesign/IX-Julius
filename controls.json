@@ -1,0 +1,245 @@
+{
+  "negative_controls": {
+    "bits": {
+      "case": 0,
+      "targets_invariant": true,
+      "audit_before_freeze_invariant": true,
+      "audit_after_freeze_changed": true,
+      "requests": [
+        "6eba83a6711367cdd72591011895a8164704ac79b0560973e092ee697f486901",
+        "fe3c2315f99468d26c3cef8ecc2eb3c333506913a37170d8eec525b1a56e8183",
+        "c6a63202165b98328c45f859e9b27f9c0fd12684482cfb04add72945db16fc54"
+      ]
+    },
+    "numbers": {
+      "case": 96,
+      "targets_invariant": true,
+      "audit_before_freeze_invariant": true,
+      "audit_after_freeze_changed": true,
+      "requests": [
+        "c718fbc9582b236c7787c452c889535c9d53f89d164976c6a61738c558f1050b",
+        "feca089731751ea40cc28d016ca20b7189ecbd92ae6f50c64f7e439ccbf750bd"
+      ]
+    },
+    "grids": {
+      "case": 168,
+      "targets_invariant": true,
+      "audit_before_freeze_invariant": true,
+      "audit_after_freeze_changed": true,
+      "requests": [
+        "dd4e9d71b9ba35e9607e51b7869fd66972d797a45eebbc2803883776e43b554c",
+        "5295b048885fe58b04a65f8e45c578e3e128447cf754c9e9e2ec049f469265cc"
+      ]
+    }
+  },
+  "post_hoc_projection": [
+    {
+      "seed": 51001,
+      "pick": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "detects": true,
+      "same": true
+    },
+    {
+      "seed": 51002,
+      "pick": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "detects": true,
+      "same": true
+    },
+    {
+      "seed": 51003,
+      "pick": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "detects": true,
+      "same": true
+    },
+    {
+      "seed": 51004,
+      "pick": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "detects": true,
+      "same": true
+    },
+    {
+      "seed": 51005,
+      "pick": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "detects": true,
+      "same": false
+    },
+    {
+      "seed": 51006,
+      "pick": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      "detects": true,
+      "same": true
+    },
+    {
+      "seed": 51007,
+      "pick": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "detects": true,
+      "same": false
+    },
+    {
+      "seed": 51008,
+      "pick": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "detects": true,
+      "same": true
+    },
+    {
+      "seed": 51009,
+      "pick": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "detects": true,
+      "same": false
+    },
+    {
+      "seed": 51010,
+      "pick": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "detects": true,
+      "same": true
+    },
+    {
+      "seed": 51011,
+      "pick": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "detects": true,
+      "same": true
+    },
+    {
+      "seed": 51012,
+      "pick": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "detects": true,
+      "same": false
+    },
+    {
+      "seed": 51013,
+      "pick": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "detects": true,
+      "same": false
+    },
+    {
+      "seed": 51014,
+      "pick": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "detects": true,
+      "same": false
+    },
+    {
+      "seed": 51015,
+      "pick": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        1
+      ],
+      "detects": true,
+      "same": true
+    },
+    {
+      "seed": 51016,
+      "pick": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "detects": true,
+      "same": true
+    }
+  ]
+}

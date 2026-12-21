@@ -1,0 +1,8 @@
+{
+  "original_result_files": 144,
+  "restored_after_workflow": [
+    "results/campaign.json",
+    "results/validation.json"
+  ],
+  "byte_identical": 144
+}

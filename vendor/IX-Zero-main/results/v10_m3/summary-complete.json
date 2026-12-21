@@ -1,0 +1,870 @@
+{
+  "anchor_cost": {
+    "label_reads": 416,
+    "prefix_reads": 384,
+    "search_nodes": 172,
+    "source_raw": 576,
+    "source_reference": 288,
+    "validation_raw": 64,
+    "validation_reference": 32
+  },
+  "forks": {
+    "pair": {
+      "evidence_replay": {
+        "admitted": 0,
+        "candidates": 144,
+        "row_checks": 865,
+        "source_feature_requests": 2048,
+        "source_raw_attempts": 1536,
+        "source_reference_reads": 256,
+        "source_tool_calls": 512,
+        "target": {
+          "blind": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 0,
+            "raw_attempts": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "denied": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 0,
+            "raw_attempts": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "native": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 0,
+            "raw_attempts": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "shifted": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 0,
+            "raw_attempts": 0,
+            "withheld": 128,
+            "wrong": 0
+          }
+        },
+        "validation": {
+          "calls": 0,
+          "correct": 0,
+          "feature_requests": 512,
+          "raw_attempts": 0,
+          "withheld": 256,
+          "wrong": 0
+        },
+        "validation_reference_reads": 256
+      },
+      "intact": {
+        "admitted": 4,
+        "candidates": 144,
+        "row_checks": 865,
+        "source_feature_requests": 2048,
+        "source_raw_attempts": 1536,
+        "source_reference_reads": 256,
+        "source_tool_calls": 512,
+        "target": {
+          "blind": {
+            "calls": 256,
+            "correct": 67,
+            "feature_requests": 256,
+            "raw_attempts": 512,
+            "withheld": 0,
+            "wrong": 61
+          },
+          "denied": {
+            "calls": 128,
+            "correct": 0,
+            "feature_requests": 256,
+            "raw_attempts": 128,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "native": {
+            "calls": 512,
+            "correct": 256,
+            "feature_requests": 512,
+            "raw_attempts": 1024,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "shifted": {
+            "calls": 256,
+            "correct": 67,
+            "feature_requests": 256,
+            "raw_attempts": 512,
+            "withheld": 0,
+            "wrong": 61
+          }
+        },
+        "validation": {
+          "calls": 512,
+          "correct": 256,
+          "feature_requests": 512,
+          "raw_attempts": 1024,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "validation_reference_reads": 256
+      },
+      "raw_evidence_replay": {
+        "admitted": 4,
+        "candidates": 5160,
+        "dp_states": 2916,
+        "row_checks": 63616,
+        "source_feature_requests": 2048,
+        "source_raw_attempts": 1536,
+        "source_reference_reads": 256,
+        "source_tool_calls": 512,
+        "target": {
+          "blind": {
+            "calls": 0,
+            "correct": 67,
+            "feature_requests": 512,
+            "raw_attempts": 512,
+            "withheld": 0,
+            "wrong": 61
+          },
+          "denied": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 128,
+            "raw_attempts": 128,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "native": {
+            "calls": 0,
+            "correct": 256,
+            "feature_requests": 1024,
+            "raw_attempts": 1024,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "shifted": {
+            "calls": 0,
+            "correct": 67,
+            "feature_requests": 512,
+            "raw_attempts": 512,
+            "withheld": 0,
+            "wrong": 61
+          }
+        },
+        "validation": {
+          "calls": 0,
+          "correct": 256,
+          "feature_requests": 1024,
+          "raw_attempts": 1024,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "validation_reference_reads": 256
+      },
+      "raw_flat": {
+        "admitted": 4,
+        "candidates": 4,
+        "row_checks": 256,
+        "source_feature_requests": 1536,
+        "source_raw_attempts": 1536,
+        "source_reference_reads": 256,
+        "source_tool_calls": 0,
+        "target": {
+          "blind": {
+            "calls": 0,
+            "correct": 67,
+            "feature_requests": 768,
+            "raw_attempts": 768,
+            "withheld": 0,
+            "wrong": 61
+          },
+          "denied": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 768,
+            "raw_attempts": 128,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "native": {
+            "calls": 0,
+            "correct": 256,
+            "feature_requests": 1536,
+            "raw_attempts": 1536,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "shifted": {
+            "calls": 0,
+            "correct": 67,
+            "feature_requests": 768,
+            "raw_attempts": 768,
+            "withheld": 0,
+            "wrong": 61
+          }
+        },
+        "validation": {
+          "calls": 0,
+          "correct": 256,
+          "feature_requests": 1536,
+          "raw_attempts": 1536,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "validation_reference_reads": 256
+      },
+      "raw_tree": {
+        "admitted": 4,
+        "candidates": 5160,
+        "dp_states": 2916,
+        "row_checks": 63616,
+        "source_feature_requests": 1536,
+        "source_raw_attempts": 1536,
+        "source_reference_reads": 256,
+        "source_tool_calls": 0,
+        "target": {
+          "blind": {
+            "calls": 0,
+            "correct": 67,
+            "feature_requests": 512,
+            "raw_attempts": 512,
+            "withheld": 0,
+            "wrong": 61
+          },
+          "denied": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 128,
+            "raw_attempts": 128,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "native": {
+            "calls": 0,
+            "correct": 256,
+            "feature_requests": 1024,
+            "raw_attempts": 1024,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "shifted": {
+            "calls": 0,
+            "correct": 67,
+            "feature_requests": 512,
+            "raw_attempts": 512,
+            "withheld": 0,
+            "wrong": 61
+          }
+        },
+        "validation": {
+          "calls": 0,
+          "correct": 256,
+          "feature_requests": 1024,
+          "raw_attempts": 1024,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "validation_reference_reads": 256
+      },
+      "removed": {
+        "admitted": 0,
+        "candidates": 84,
+        "row_checks": 341,
+        "source_feature_requests": 1536,
+        "source_raw_attempts": 1536,
+        "source_reference_reads": 256,
+        "source_tool_calls": 0,
+        "target": {
+          "blind": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 0,
+            "raw_attempts": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "denied": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 0,
+            "raw_attempts": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "native": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 0,
+            "raw_attempts": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "shifted": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 0,
+            "raw_attempts": 0,
+            "withheld": 128,
+            "wrong": 0
+          }
+        },
+        "validation": {
+          "calls": 0,
+          "correct": 0,
+          "feature_requests": 0,
+          "raw_attempts": 0,
+          "withheld": 256,
+          "wrong": 0
+        },
+        "validation_reference_reads": 256
+      },
+      "restored": {
+        "admitted": 4,
+        "candidates": 144,
+        "row_checks": 865,
+        "source_feature_requests": 2048,
+        "source_raw_attempts": 1536,
+        "source_reference_reads": 256,
+        "source_tool_calls": 512,
+        "target": {
+          "blind": {
+            "calls": 256,
+            "correct": 67,
+            "feature_requests": 256,
+            "raw_attempts": 512,
+            "withheld": 0,
+            "wrong": 61
+          },
+          "denied": {
+            "calls": 128,
+            "correct": 0,
+            "feature_requests": 256,
+            "raw_attempts": 128,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "native": {
+            "calls": 512,
+            "correct": 256,
+            "feature_requests": 512,
+            "raw_attempts": 1024,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "shifted": {
+            "calls": 256,
+            "correct": 67,
+            "feature_requests": 256,
+            "raw_attempts": 512,
+            "withheld": 0,
+            "wrong": 61
+          }
+        },
+        "validation": {
+          "calls": 512,
+          "correct": 256,
+          "feature_requests": 512,
+          "raw_attempts": 1024,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "validation_reference_reads": 256
+      },
+      "sham": {
+        "admitted": 0,
+        "candidates": 144,
+        "row_checks": 547,
+        "source_feature_requests": 2048,
+        "source_raw_attempts": 1536,
+        "source_reference_reads": 256,
+        "source_tool_calls": 512,
+        "target": {
+          "blind": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 0,
+            "raw_attempts": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "denied": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 0,
+            "raw_attempts": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "native": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 0,
+            "raw_attempts": 0,
+            "withheld": 256,
+            "wrong": 0
+          },
+          "shifted": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 0,
+            "raw_attempts": 0,
+            "withheld": 128,
+            "wrong": 0
+          }
+        },
+        "validation": {
+          "calls": 0,
+          "correct": 0,
+          "feature_requests": 0,
+          "raw_attempts": 0,
+          "withheld": 256,
+          "wrong": 0
+        },
+        "validation_reference_reads": 256
+      }
+    },
+    "triple": {
+      "evidence_replay": {
+        "admitted": 0,
+        "candidates": 684,
+        "row_checks": 15223,
+        "source_feature_requests": 61440,
+        "source_raw_attempts": 18432,
+        "source_reference_reads": 2048,
+        "source_tool_calls": 18432,
+        "target": {
+          "blind": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 0,
+            "raw_attempts": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "denied": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 0,
+            "raw_attempts": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "native": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 0,
+            "raw_attempts": 0,
+            "withheld": 2048,
+            "wrong": 0
+          },
+          "shifted": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 0,
+            "raw_attempts": 0,
+            "withheld": 128,
+            "wrong": 0
+          }
+        },
+        "validation": {
+          "calls": 2048,
+          "correct": 0,
+          "feature_requests": 4096,
+          "raw_attempts": 4096,
+          "withheld": 2048,
+          "wrong": 0
+        },
+        "validation_reference_reads": 2048
+      },
+      "intact": {
+        "admitted": 4,
+        "candidates": 684,
+        "row_checks": 15223,
+        "source_feature_requests": 61440,
+        "source_raw_attempts": 18432,
+        "source_reference_reads": 2048,
+        "source_tool_calls": 18432,
+        "target": {
+          "blind": {
+            "calls": 512,
+            "correct": 61,
+            "feature_requests": 512,
+            "raw_attempts": 768,
+            "withheld": 0,
+            "wrong": 67
+          },
+          "denied": {
+            "calls": 224,
+            "correct": 0,
+            "feature_requests": 448,
+            "raw_attempts": 128,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "native": {
+            "calls": 8192,
+            "correct": 2048,
+            "feature_requests": 8192,
+            "raw_attempts": 12288,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "shifted": {
+            "calls": 512,
+            "correct": 60,
+            "feature_requests": 512,
+            "raw_attempts": 768,
+            "withheld": 0,
+            "wrong": 68
+          }
+        },
+        "validation": {
+          "calls": 8192,
+          "correct": 2048,
+          "feature_requests": 8192,
+          "raw_attempts": 12288,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "validation_reference_reads": 2048
+      },
+      "raw_evidence_replay": {
+        "admitted": 4,
+        "candidates": 222084,
+        "dp_states": 78732,
+        "row_checks": 5709568,
+        "source_feature_requests": 61440,
+        "source_raw_attempts": 18432,
+        "source_reference_reads": 2048,
+        "source_tool_calls": 18432,
+        "target": {
+          "blind": {
+            "calls": 0,
+            "correct": 61,
+            "feature_requests": 768,
+            "raw_attempts": 768,
+            "withheld": 0,
+            "wrong": 67
+          },
+          "denied": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 128,
+            "raw_attempts": 128,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "native": {
+            "calls": 0,
+            "correct": 2048,
+            "feature_requests": 12288,
+            "raw_attempts": 12288,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "shifted": {
+            "calls": 0,
+            "correct": 60,
+            "feature_requests": 768,
+            "raw_attempts": 768,
+            "withheld": 0,
+            "wrong": 68
+          }
+        },
+        "validation": {
+          "calls": 0,
+          "correct": 2048,
+          "feature_requests": 12288,
+          "raw_attempts": 12288,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "validation_reference_reads": 2048
+      },
+      "raw_flat": {
+        "admitted": 4,
+        "candidates": 4,
+        "row_checks": 2048,
+        "source_feature_requests": 18432,
+        "source_raw_attempts": 18432,
+        "source_reference_reads": 2048,
+        "source_tool_calls": 0,
+        "target": {
+          "blind": {
+            "calls": 0,
+            "correct": 61,
+            "feature_requests": 1152,
+            "raw_attempts": 1152,
+            "withheld": 0,
+            "wrong": 67
+          },
+          "denied": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 1152,
+            "raw_attempts": 128,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "native": {
+            "calls": 0,
+            "correct": 2048,
+            "feature_requests": 18432,
+            "raw_attempts": 18432,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "shifted": {
+            "calls": 0,
+            "correct": 60,
+            "feature_requests": 1152,
+            "raw_attempts": 1152,
+            "withheld": 0,
+            "wrong": 68
+          }
+        },
+        "validation": {
+          "calls": 0,
+          "correct": 2048,
+          "feature_requests": 18432,
+          "raw_attempts": 18432,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "validation_reference_reads": 2048
+      },
+      "raw_tree": {
+        "admitted": 4,
+        "candidates": 222084,
+        "dp_states": 78732,
+        "row_checks": 5709568,
+        "source_feature_requests": 18432,
+        "source_raw_attempts": 18432,
+        "source_reference_reads": 2048,
+        "source_tool_calls": 0,
+        "target": {
+          "blind": {
+            "calls": 0,
+            "correct": 61,
+            "feature_requests": 768,
+            "raw_attempts": 768,
+            "withheld": 0,
+            "wrong": 67
+          },
+          "denied": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 128,
+            "raw_attempts": 128,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "native": {
+            "calls": 0,
+            "correct": 2048,
+            "feature_requests": 12288,
+            "raw_attempts": 12288,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "shifted": {
+            "calls": 0,
+            "correct": 60,
+            "feature_requests": 768,
+            "raw_attempts": 768,
+            "withheld": 0,
+            "wrong": 68
+          }
+        },
+        "validation": {
+          "calls": 0,
+          "correct": 2048,
+          "feature_requests": 12288,
+          "raw_attempts": 12288,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "validation_reference_reads": 2048
+      },
+      "removed": {
+        "admitted": 0,
+        "candidates": 312,
+        "row_checks": 1283,
+        "source_feature_requests": 24576,
+        "source_raw_attempts": 18432,
+        "source_reference_reads": 2048,
+        "source_tool_calls": 6144,
+        "target": {
+          "blind": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 0,
+            "raw_attempts": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "denied": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 0,
+            "raw_attempts": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "native": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 0,
+            "raw_attempts": 0,
+            "withheld": 2048,
+            "wrong": 0
+          },
+          "shifted": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 0,
+            "raw_attempts": 0,
+            "withheld": 128,
+            "wrong": 0
+          }
+        },
+        "validation": {
+          "calls": 0,
+          "correct": 0,
+          "feature_requests": 0,
+          "raw_attempts": 0,
+          "withheld": 2048,
+          "wrong": 0
+        },
+        "validation_reference_reads": 2048
+      },
+      "restored": {
+        "admitted": 4,
+        "candidates": 684,
+        "row_checks": 15223,
+        "source_feature_requests": 61440,
+        "source_raw_attempts": 18432,
+        "source_reference_reads": 2048,
+        "source_tool_calls": 18432,
+        "target": {
+          "blind": {
+            "calls": 512,
+            "correct": 61,
+            "feature_requests": 512,
+            "raw_attempts": 768,
+            "withheld": 0,
+            "wrong": 67
+          },
+          "denied": {
+            "calls": 224,
+            "correct": 0,
+            "feature_requests": 448,
+            "raw_attempts": 128,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "native": {
+            "calls": 8192,
+            "correct": 2048,
+            "feature_requests": 8192,
+            "raw_attempts": 12288,
+            "withheld": 0,
+            "wrong": 0
+          },
+          "shifted": {
+            "calls": 512,
+            "correct": 60,
+            "feature_requests": 512,
+            "raw_attempts": 768,
+            "withheld": 0,
+            "wrong": 68
+          }
+        },
+        "validation": {
+          "calls": 8192,
+          "correct": 2048,
+          "feature_requests": 8192,
+          "raw_attempts": 12288,
+          "withheld": 0,
+          "wrong": 0
+        },
+        "validation_reference_reads": 2048
+      },
+      "sham": {
+        "admitted": 0,
+        "candidates": 684,
+        "row_checks": 2576,
+        "source_feature_requests": 61440,
+        "source_raw_attempts": 18432,
+        "source_reference_reads": 2048,
+        "source_tool_calls": 18432,
+        "target": {
+          "blind": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 0,
+            "raw_attempts": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "denied": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 0,
+            "raw_attempts": 0,
+            "withheld": 128,
+            "wrong": 0
+          },
+          "native": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 0,
+            "raw_attempts": 0,
+            "withheld": 2048,
+            "wrong": 0
+          },
+          "shifted": {
+            "calls": 0,
+            "correct": 0,
+            "feature_requests": 0,
+            "raw_attempts": 0,
+            "withheld": 128,
+            "wrong": 0
+          }
+        },
+        "validation": {
+          "calls": 0,
+          "correct": 0,
+          "feature_requests": 0,
+          "raw_attempts": 0,
+          "withheld": 2048,
+          "wrong": 0
+        },
+        "validation_reference_reads": 2048
+      }
+    }
+  },
+  "open_admissions": {
+    "direct": 4,
+    "pair": 4,
+    "triple": 4
+  },
+  "open_cost": {
+    "attempts": 40,
+    "candidates": 4328,
+    "row_checks": 33209,
+    "source_feature_requests": 309888,
+    "source_raw": 94080,
+    "source_reference": 10624,
+    "source_tool_calls": 99008,
+    "target_raw": 16256,
+    "validation_raw": 13344,
+    "validation_reference": 10624
+  }
+}

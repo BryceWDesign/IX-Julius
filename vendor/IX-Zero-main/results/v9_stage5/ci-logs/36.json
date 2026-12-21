@@ -1,0 +1,1 @@
+{"command": "python -m ix_zero.structural_experiment --mode smoke --seed 681000 --trials 1 --check", "exit": 0, "seconds": 7.579}

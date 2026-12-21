@@ -1,0 +1,5 @@
+# Study 23 | Operational states
+
+Start in rest. Require passage through rest before switching active modes. Persist a control receipt, per-mode allowances and cumulative usage across restarts. Never reset charged work on mode changes. Allow explicit grants while resting. Reserve a full attempt for each new inference before dispatch. Bind dispatch to the active epoch. Serialize transitions against running inference so a committed rest admits no new workers. Fence delayed reservations even after reactivation.
+
+Test all 36 ordered mode pairs, every domain, restart and stale-control behavior, duplicate submissions, withdrawals and interrupted attempts. Match interactive and paired accelerated results to prior outputs. Independently compare a fixed set of archived examples in the experiment namespace. Explore unknown inputs without passing answers to selection. Consolidate validated records without promoting speculative output. Measure paired native dispatch on identical work using one parent extraction per condition, alternating order. Timing is descriptive. No automatic optimization or general intelligence claim.

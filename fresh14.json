@@ -1,0 +1,528 @@
+{
+  "groups": {
+    "ordered_by_chance": 0,
+    "ordered_by_heuristic": 1
+  },
+  "totals": {
+    "16_main": {
+      "agreement": {
+        "guard": {
+          "correct": 0,
+          "held": 480,
+          "loss": 480,
+          "wrong": 0
+        },
+        "inferred": {
+          "correct": 0,
+          "held": 480,
+          "loss": 480,
+          "wrong": 0
+        },
+        "ordered": {
+          "correct": 0,
+          "held": 480,
+          "loss": 480,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 480,
+          "loss": 480,
+          "wrong": 0
+        },
+        "shuffled": {
+          "correct": 0,
+          "held": 480,
+          "loss": 480,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "guard": {
+          "correct": 191,
+          "held": 288,
+          "loss": 294,
+          "wrong": 1
+        },
+        "inferred": {
+          "correct": 191,
+          "held": 288,
+          "loss": 294,
+          "wrong": 1
+        },
+        "ordered": {
+          "correct": 448,
+          "held": 32,
+          "loss": 32,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 15,
+          "held": 464,
+          "loss": 470,
+          "wrong": 1
+        },
+        "shuffled": {
+          "correct": 272,
+          "held": 208,
+          "loss": 208,
+          "wrong": 0
+        }
+      },
+      "vincent": {
+        "guard": {
+          "correct": 0,
+          "held": 480,
+          "loss": 480,
+          "wrong": 0
+        },
+        "inferred": {
+          "correct": 0,
+          "held": 480,
+          "loss": 480,
+          "wrong": 0
+        },
+        "ordered": {
+          "correct": 0,
+          "held": 480,
+          "loss": 480,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 480,
+          "loss": 480,
+          "wrong": 0
+        },
+        "shuffled": {
+          "correct": 0,
+          "held": 480,
+          "loss": 480,
+          "wrong": 0
+        }
+      },
+      "zero": {
+        "guard": {
+          "correct": 191,
+          "held": 288,
+          "loss": 294,
+          "wrong": 1
+        },
+        "inferred": {
+          "correct": 191,
+          "held": 288,
+          "loss": 294,
+          "wrong": 1
+        },
+        "ordered": {
+          "correct": 448,
+          "held": 32,
+          "loss": 32,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 15,
+          "held": 464,
+          "loss": 470,
+          "wrong": 1
+        },
+        "shuffled": {
+          "correct": 272,
+          "held": 208,
+          "loss": 208,
+          "wrong": 0
+        }
+      }
+    },
+    "16_shift": {
+      "agreement": {
+        "guard": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "inferred": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "ordered": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "shuffled": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "guard": {
+          "correct": 155,
+          "held": 5,
+          "loss": 5,
+          "wrong": 0
+        },
+        "inferred": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "ordered": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 155,
+          "held": 5,
+          "loss": 5,
+          "wrong": 0
+        },
+        "shuffled": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        }
+      },
+      "vincent": {
+        "guard": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "inferred": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "ordered": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "shuffled": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        }
+      },
+      "zero": {
+        "guard": {
+          "correct": 155,
+          "held": 5,
+          "loss": 5,
+          "wrong": 0
+        },
+        "inferred": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "ordered": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 155,
+          "held": 5,
+          "loss": 5,
+          "wrong": 0
+        },
+        "shuffled": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        }
+      }
+    },
+    "32_main": {
+      "agreement": {
+        "guard": {
+          "correct": 12,
+          "held": 468,
+          "loss": 468,
+          "wrong": 0
+        },
+        "inferred": {
+          "correct": 12,
+          "held": 468,
+          "loss": 468,
+          "wrong": 0
+        },
+        "ordered": {
+          "correct": 35,
+          "held": 445,
+          "loss": 445,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 480,
+          "loss": 480,
+          "wrong": 0
+        },
+        "shuffled": {
+          "correct": 23,
+          "held": 457,
+          "loss": 457,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "guard": {
+          "correct": 235,
+          "held": 242,
+          "loss": 260,
+          "wrong": 3
+        },
+        "inferred": {
+          "correct": 235,
+          "held": 242,
+          "loss": 260,
+          "wrong": 3
+        },
+        "ordered": {
+          "correct": 480,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 77,
+          "held": 400,
+          "loss": 418,
+          "wrong": 3
+        },
+        "shuffled": {
+          "correct": 344,
+          "held": 133,
+          "loss": 151,
+          "wrong": 3
+        }
+      },
+      "vincent": {
+        "guard": {
+          "correct": 55,
+          "held": 422,
+          "loss": 440,
+          "wrong": 3
+        },
+        "inferred": {
+          "correct": 55,
+          "held": 422,
+          "loss": 440,
+          "wrong": 3
+        },
+        "ordered": {
+          "correct": 35,
+          "held": 445,
+          "loss": 445,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 77,
+          "held": 400,
+          "loss": 418,
+          "wrong": 3
+        },
+        "shuffled": {
+          "correct": 79,
+          "held": 398,
+          "loss": 416,
+          "wrong": 3
+        }
+      },
+      "zero": {
+        "guard": {
+          "correct": 192,
+          "held": 288,
+          "loss": 288,
+          "wrong": 0
+        },
+        "inferred": {
+          "correct": 192,
+          "held": 288,
+          "loss": 288,
+          "wrong": 0
+        },
+        "ordered": {
+          "correct": 480,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 480,
+          "loss": 480,
+          "wrong": 0
+        },
+        "shuffled": {
+          "correct": 288,
+          "held": 192,
+          "loss": 192,
+          "wrong": 0
+        }
+      }
+    },
+    "32_shift": {
+      "agreement": {
+        "guard": {
+          "correct": 27,
+          "held": 133,
+          "loss": 133,
+          "wrong": 0
+        },
+        "inferred": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "ordered": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 27,
+          "held": 133,
+          "loss": 133,
+          "wrong": 0
+        },
+        "shuffled": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "guard": {
+          "correct": 160,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "inferred": {
+          "correct": 128,
+          "held": 32,
+          "loss": 32,
+          "wrong": 0
+        },
+        "ordered": {
+          "correct": 160,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 160,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "shuffled": {
+          "correct": 160,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        }
+      },
+      "vincent": {
+        "guard": {
+          "correct": 27,
+          "held": 133,
+          "loss": 133,
+          "wrong": 0
+        },
+        "inferred": {
+          "correct": 128,
+          "held": 32,
+          "loss": 32,
+          "wrong": 0
+        },
+        "ordered": {
+          "correct": 160,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 27,
+          "held": 133,
+          "loss": 133,
+          "wrong": 0
+        },
+        "shuffled": {
+          "correct": 160,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        }
+      },
+      "zero": {
+        "guard": {
+          "correct": 160,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "inferred": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "ordered": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 160,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "shuffled": {
+          "correct": 0,
+          "held": 160,
+          "loss": 160,
+          "wrong": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "parent_manifest_entries": 471,
+  "parent_bad": [],
+  "missing": [],
+  "changed_before_documentation": [
+    ".github/workflows/ci.yml",
+    "ix_zero/mirror.py",
+    "ix_zero/research_workspace.py"
+  ],
+  "prior_result_files_unchanged": 259,
+  "prior_result_files_changed": [],
+  "license_unchanged": true,
+  "ci_output_overwrite_detected_and_fixed": true,
+  "final_changed_parent_files": [
+    ".github/workflows/ci.yml",
+    "README.md",
+    "docs/RELEASE_VALIDATION.md",
+    "docs/RESEARCH_V6.md",
+    "ix_zero/mirror.py",
+    "ix_zero/research_workspace.py"
+  ],
+  "final_missing": [],
+  "final_parent_bad": []
+}

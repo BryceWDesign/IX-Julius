@@ -1,0 +1,42 @@
+{
+  "batches": {
+    "bits": 24,
+    "duplicates": 72,
+    "grids": 24,
+    "numbers": 24,
+    "targets": 456,
+    "withdrawals": 72
+  },
+  "exits": {
+    "publish-after": [
+      "complete",
+      "complete",
+      1
+    ],
+    "publish-before": [
+      "pending",
+      "complete",
+      2
+    ],
+    "reserve-after": [
+      "pending",
+      "complete",
+      2
+    ],
+    "reserve-before": [
+      "absent",
+      "complete",
+      1
+    ],
+    "withdraw-after": [
+      "withdrawn",
+      "withdrawn",
+      1
+    ],
+    "withdraw-before": [
+      "complete",
+      "complete",
+      1
+    ]
+  }
+}

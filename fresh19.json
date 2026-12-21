@@ -1,0 +1,450 @@
+{
+  "all/challenge": {
+    "correct": 1389,
+    "held": 1560,
+    "loss": 2298,
+    "shared_errors": 4,
+    "wrong": 123
+  },
+  "all/confirm": {
+    "correct": 2015,
+    "held": 932,
+    "loss": 1682,
+    "shared_errors": 16,
+    "wrong": 125
+  },
+  "all/five": {
+    "correct": 2236,
+    "held": 553,
+    "loss": 2251,
+    "shared_errors": 18,
+    "wrong": 283
+  },
+  "all/native_confirm": {
+    "correct": 2015,
+    "held": 932,
+    "loss": 1682,
+    "shared_errors": 16,
+    "wrong": 125
+  },
+  "all/refit": {
+    "correct": 2083,
+    "held": 860,
+    "loss": 1634,
+    "shared_errors": 16,
+    "wrong": 129
+  },
+  "all/region": {
+    "correct": 1302,
+    "held": 1656,
+    "loss": 2340,
+    "shared_errors": 9,
+    "wrong": 114
+  },
+  "all/rival": {
+    "correct": 2711,
+    "held": 32,
+    "loss": 2006,
+    "shared_errors": 18,
+    "wrong": 329
+  },
+  "all/uniform": {
+    "correct": 2199,
+    "held": 600,
+    "loss": 2238,
+    "shared_errors": 18,
+    "wrong": 273
+  },
+  "axis/challenge": {
+    "correct": 0,
+    "held": 384,
+    "loss": 384,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "axis/confirm": {
+    "correct": 322,
+    "held": 62,
+    "loss": 62,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "axis/five": {
+    "correct": 322,
+    "held": 62,
+    "loss": 62,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "axis/refit": {
+    "correct": 322,
+    "held": 62,
+    "loss": 62,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "axis/region": {
+    "correct": 0,
+    "held": 384,
+    "loss": 384,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "axis/rival": {
+    "correct": 384,
+    "held": 0,
+    "loss": 0,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "axis/uniform": {
+    "correct": 320,
+    "held": 64,
+    "loss": 64,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "half/challenge": {
+    "correct": 384,
+    "held": 0,
+    "loss": 0,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "half/confirm": {
+    "correct": 372,
+    "held": 12,
+    "loss": 12,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "half/five": {
+    "correct": 372,
+    "held": 12,
+    "loss": 12,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "half/refit": {
+    "correct": 372,
+    "held": 12,
+    "loss": 12,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "half/region": {
+    "correct": 384,
+    "held": 0,
+    "loss": 0,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "half/rival": {
+    "correct": 384,
+    "held": 0,
+    "loss": 0,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "half/uniform": {
+    "correct": 372,
+    "held": 12,
+    "loss": 12,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "irregular/challenge": {
+    "correct": 49,
+    "held": 280,
+    "loss": 610,
+    "shared_errors": 0,
+    "wrong": 55
+  },
+  "irregular/confirm": {
+    "correct": 72,
+    "held": 253,
+    "loss": 607,
+    "shared_errors": 9,
+    "wrong": 59
+  },
+  "irregular/five": {
+    "correct": 160,
+    "held": 69,
+    "loss": 999,
+    "shared_errors": 9,
+    "wrong": 155
+  },
+  "irregular/refit": {
+    "correct": 74,
+    "held": 249,
+    "loss": 615,
+    "shared_errors": 9,
+    "wrong": 61
+  },
+  "irregular/region": {
+    "correct": 17,
+    "held": 352,
+    "loss": 442,
+    "shared_errors": 2,
+    "wrong": 15
+  },
+  "irregular/rival": {
+    "correct": 180,
+    "held": 24,
+    "loss": 1104,
+    "shared_errors": 9,
+    "wrong": 180
+  },
+  "irregular/uniform": {
+    "correct": 154,
+    "held": 79,
+    "loss": 985,
+    "shared_errors": 9,
+    "wrong": 151
+  },
+  "joint/challenge": {
+    "correct": 0,
+    "held": 384,
+    "loss": 384,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "joint/confirm": {
+    "correct": 310,
+    "held": 74,
+    "loss": 74,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "joint/five": {
+    "correct": 322,
+    "held": 62,
+    "loss": 62,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "joint/refit": {
+    "correct": 322,
+    "held": 62,
+    "loss": 62,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "joint/region": {
+    "correct": 6,
+    "held": 360,
+    "loss": 468,
+    "shared_errors": 0,
+    "wrong": 18
+  },
+  "joint/rival": {
+    "correct": 384,
+    "held": 0,
+    "loss": 0,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "joint/uniform": {
+    "correct": 322,
+    "held": 62,
+    "loss": 62,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "parity/challenge": {
+    "correct": 0,
+    "held": 384,
+    "loss": 384,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "parity/confirm": {
+    "correct": 205,
+    "held": 179,
+    "loss": 179,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "parity/five": {
+    "correct": 221,
+    "held": 163,
+    "loss": 163,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "parity/refit": {
+    "correct": 225,
+    "held": 159,
+    "loss": 159,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "parity/region": {
+    "correct": 13,
+    "held": 336,
+    "loss": 546,
+    "shared_errors": 4,
+    "wrong": 35
+  },
+  "parity/rival": {
+    "correct": 384,
+    "held": 0,
+    "loss": 0,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "parity/uniform": {
+    "correct": 212,
+    "held": 172,
+    "loss": 172,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "rare/challenge": {
+    "correct": 192,
+    "held": 124,
+    "loss": 532,
+    "shared_errors": 4,
+    "wrong": 68
+  },
+  "rare/confirm": {
+    "correct": 108,
+    "held": 210,
+    "loss": 606,
+    "shared_errors": 7,
+    "wrong": 66
+  },
+  "rare/five": {
+    "correct": 197,
+    "held": 59,
+    "loss": 827,
+    "shared_errors": 9,
+    "wrong": 128
+  },
+  "rare/refit": {
+    "correct": 118,
+    "held": 198,
+    "loss": 606,
+    "shared_errors": 7,
+    "wrong": 68
+  },
+  "rare/region": {
+    "correct": 118,
+    "held": 220,
+    "loss": 496,
+    "shared_errors": 3,
+    "wrong": 46
+  },
+  "rare/rival": {
+    "correct": 227,
+    "held": 8,
+    "loss": 902,
+    "shared_errors": 9,
+    "wrong": 149
+  },
+  "rare/uniform": {
+    "correct": 191,
+    "held": 71,
+    "loss": 803,
+    "shared_errors": 9,
+    "wrong": 122
+  },
+  "stable/challenge": {
+    "correct": 380,
+    "held": 4,
+    "loss": 4,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "stable/confirm": {
+    "correct": 313,
+    "held": 71,
+    "loss": 71,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "stable/five": {
+    "correct": 321,
+    "held": 63,
+    "loss": 63,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "stable/refit": {
+    "correct": 325,
+    "held": 59,
+    "loss": 59,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "stable/region": {
+    "correct": 380,
+    "held": 4,
+    "loss": 4,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "stable/rival": {
+    "correct": 384,
+    "held": 0,
+    "loss": 0,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "stable/uniform": {
+    "correct": 314,
+    "held": 70,
+    "loss": 70,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "whole/challenge": {
+    "correct": 384,
+    "held": 0,
+    "loss": 0,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "whole/confirm": {
+    "correct": 313,
+    "held": 71,
+    "loss": 71,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "whole/five": {
+    "correct": 321,
+    "held": 63,
+    "loss": 63,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "whole/refit": {
+    "correct": 325,
+    "held": 59,
+    "loss": 59,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "whole/region": {
+    "correct": 384,
+    "held": 0,
+    "loss": 0,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "whole/rival": {
+    "correct": 384,
+    "held": 0,
+    "loss": 0,
+    "shared_errors": 0,
+    "wrong": 0
+  },
+  "whole/uniform": {
+    "correct": 314,
+    "held": 70,
+    "loss": 70,
+    "shared_errors": 0,
+    "wrong": 0
+  }
+}

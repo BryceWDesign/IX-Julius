@@ -1,0 +1,4027 @@
+{
+  "seed": 683000,
+  "trials_per_family": 1,
+  "claim": "authored ambiguity diagnostics; host measurements, not autonomous physical experimentation; guided search has extra computation compared with random baseline which uses the same generated pool",
+  "summary": {
+    "absolute_value": {
+      "guided": {
+        "correct": 24,
+        "wrong": 0,
+        "abstained": 0
+      },
+      "random": {
+        "correct": 0,
+        "wrong": 0,
+        "abstained": 24
+      },
+      "no_new_label": {
+        "correct": 0,
+        "wrong": 0,
+        "abstained": 24
+      }
+    },
+    "filter_zero": {
+      "guided": {
+        "correct": 0,
+        "wrong": 0,
+        "abstained": 24
+      },
+      "random": {
+        "correct": 0,
+        "wrong": 0,
+        "abstained": 24
+      },
+      "no_new_label": {
+        "correct": 0,
+        "wrong": 0,
+        "abstained": 24
+      }
+    }
+  },
+  "episodes": [
+    {
+      "seed": 683000,
+      "family": "absolute_value",
+      "training": [
+        [
+          [
+            7,
+            5,
+            6
+          ],
+          [
+            7,
+            5,
+            6
+          ]
+        ],
+        [
+          [
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        [
+          [
+            0,
+            4,
+            3,
+            2
+          ],
+          [
+            0,
+            4,
+            3,
+            2
+          ]
+        ],
+        [
+          [
+            5,
+            0,
+            8,
+            2,
+            7
+          ],
+          [
+            5,
+            0,
+            8,
+            2,
+            7
+          ]
+        ],
+        [
+          [
+            8,
+            6
+          ],
+          [
+            8,
+            6
+          ]
+        ]
+      ],
+      "proposal": {
+        "kind": "request_measurements",
+        "requests": [
+          {
+            "input": [
+              -7,
+              5,
+              6
+            ],
+            "disagreement_gain": 38,
+            "novelty": 0,
+            "hypothetical_predictions": [
+              {
+                "value": [
+                  5,
+                  6
+                ],
+                "hypotheses": 4
+              },
+              {
+                "value": [
+                  -7,
+                  5,
+                  6
+                ],
+                "hypotheses": 3
+              },
+              {
+                "value": [
+                  7,
+                  5,
+                  6
+                ],
+                "hypotheses": 1
+              }
+            ],
+            "distinct_predictions": 3,
+            "observed": false
+          }
+        ],
+        "generated_inputs": [
+          [
+            -7,
+            5,
+            6
+          ],
+          [
+            -1
+          ],
+          [
+            1,
+            4,
+            3,
+            2
+          ],
+          [
+            -5,
+            0,
+            8,
+            2,
+            7
+          ],
+          [
+            -8,
+            6
+          ],
+          [
+            7,
+            5,
+            6,
+            1
+          ],
+          [
+            8,
+            5,
+            6
+          ],
+          [
+            2
+          ],
+          [
+            -1,
+            4,
+            3,
+            2
+          ],
+          [
+            6,
+            0,
+            8,
+            2,
+            7
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            1,
+            7,
+            5,
+            6
+          ],
+          [
+            6,
+            5,
+            6
+          ],
+          [
+            0
+          ],
+          [
+            0,
+            -4,
+            3,
+            2
+          ],
+          [
+            4,
+            0,
+            8,
+            2,
+            7
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            1,
+            0,
+            4,
+            3,
+            2
+          ],
+          [
+            0,
+            5,
+            6
+          ],
+          [
+            0,
+            5,
+            3,
+            2
+          ],
+          [
+            0,
+            0,
+            8,
+            2,
+            7
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            4,
+            3,
+            2,
+            1
+          ],
+          [
+            14,
+            5,
+            6
+          ],
+          [
+            0,
+            3,
+            3,
+            2
+          ],
+          [
+            10,
+            0,
+            8,
+            2,
+            7
+          ],
+          [
+            16,
+            6
+          ],
+          [
+            0,
+            4,
+            3,
+            2,
+            5,
+            0,
+            8,
+            2,
+            7
+          ],
+          [
+            7,
+            -5,
+            6
+          ],
+          [],
+          [
+            0,
+            0,
+            3,
+            2
+          ],
+          [
+            5,
+            1,
+            8,
+            2,
+            7
+          ]
+        ],
+        "generation_attempts": 34,
+        "exact_fitting_hypotheses": 8,
+        "candidate_digest": "c267357b900145d1db12b0764ec1d279de0d21c6d1441bdc1f69e383f88c8289",
+        "search": {
+          "attempts": 5931,
+          "invalid": 2176,
+          "retained": 227,
+          "stages": [
+            {
+              "stage": 1,
+              "attempts": 5925,
+              "retained": 221,
+              "exact": 8
+            }
+          ],
+          "candidate_input_evaluations": 219447,
+          "fuel_per_evaluation": 8192
+        },
+        "promoted": false,
+        "claim": "hypothetical inputs and candidate predictions only; no actual observations or independent evidence acquired"
+      },
+      "arms": {
+        "guided": {
+          "measured": [
+            [
+              [
+                -7,
+                5,
+                6
+              ],
+              [
+                7,
+                5,
+                6
+              ]
+            ]
+          ],
+          "report": {
+            "key": "target",
+            "candidate": {
+              "term": [
+                "map",
+                [
+                  "arg"
+                ],
+                [
+                  "abs",
+                  [
+                    "item"
+                  ]
+                ]
+              ],
+              "cost": 4,
+              "dependencies": [],
+              "generation": 1
+            },
+            "promoted": true,
+            "reason": "validated",
+            "request": null,
+            "queries": [],
+            "audits": [
+              {
+                "input": [
+                  -9,
+                  -8,
+                  -4,
+                  -9
+                ],
+                "prediction": [
+                  9,
+                  8,
+                  4,
+                  9
+                ],
+                "votes": {
+                  "a": [
+                    9,
+                    8,
+                    4,
+                    9
+                  ],
+                  "b": [
+                    9,
+                    8,
+                    4,
+                    9
+                  ]
+                },
+                "accepted": true
+              },
+              {
+                "input": [
+                  -3,
+                  -7,
+                  -8
+                ],
+                "prediction": [
+                  3,
+                  7,
+                  8
+                ],
+                "votes": {
+                  "a": [
+                    3,
+                    7,
+                    8
+                  ],
+                  "b": [
+                    3,
+                    7,
+                    8
+                  ]
+                },
+                "accepted": true
+              },
+              {
+                "input": [
+                  -6
+                ],
+                "prediction": [
+                  6
+                ],
+                "votes": {
+                  "a": [
+                    6
+                  ],
+                  "b": [
+                    6
+                  ]
+                },
+                "accepted": true
+              },
+              {
+                "input": [
+                  -6,
+                  -5,
+                  -5,
+                  -7,
+                  -2
+                ],
+                "prediction": [
+                  6,
+                  5,
+                  5,
+                  7,
+                  2
+                ],
+                "votes": {
+                  "a": [
+                    6,
+                    5,
+                    5,
+                    7,
+                    2
+                  ],
+                  "b": [
+                    6,
+                    5,
+                    5,
+                    7,
+                    2
+                  ]
+                },
+                "accepted": true
+              },
+              {
+                "input": [
+                  -6,
+                  -6,
+                  -1,
+                  -9
+                ],
+                "prediction": [
+                  6,
+                  6,
+                  1,
+                  9
+                ],
+                "votes": {
+                  "a": [
+                    6,
+                    6,
+                    1,
+                    9
+                  ],
+                  "b": [
+                    6,
+                    6,
+                    1,
+                    9
+                  ]
+                },
+                "accepted": true
+              }
+            ],
+            "actual_independence_verified": false,
+            "search_rounds": [
+              {
+                "attempts": 5931,
+                "invalid": 2173,
+                "retained": 198,
+                "stages": [
+                  {
+                    "stage": 1,
+                    "attempts": 5925,
+                    "retained": 192,
+                    "exact": 1
+                  }
+                ],
+                "candidate_input_evaluations": 35586,
+                "fuel_per_evaluation": 8192
+              }
+            ],
+            "total_attempts": 5931,
+            "search_policy": {
+              "active": true,
+              "random_seed": 0,
+              "decomposition_depth": 0,
+              "budget_per_round": 6000,
+              "stages": 1,
+              "width": 16,
+              "reuse": true
+            },
+            "alternatives": 1,
+            "representation_id": "a1f42b55880265d49876d46953b70bd1f7a5f3e0c9cb6a6a7f4c8b8e5a6fde01"
+          },
+          "correct": 24,
+          "wrong": 0,
+          "abstained": 0,
+          "predictions": [
+            {
+              "input": [
+                -23,
+                -24,
+                -19,
+                -22,
+                -13,
+                -19,
+                -18
+              ],
+              "expected": [
+                23,
+                24,
+                19,
+                22,
+                13,
+                19,
+                18
+              ],
+              "prediction": [
+                23,
+                24,
+                19,
+                22,
+                13,
+                19,
+                18
+              ],
+              "status": "correct"
+            },
+            {
+              "input": [
+                -12,
+                -13,
+                -21,
+                -19,
+                -10
+              ],
+              "expected": [
+                12,
+                13,
+                21,
+                19,
+                10
+              ],
+              "prediction": [
+                12,
+                13,
+                21,
+                19,
+                10
+              ],
+              "status": "correct"
+            },
+            {
+              "input": [
+                -18,
+                -25
+              ],
+              "expected": [
+                18,
+                25
+              ],
+              "prediction": [
+                18,
+                25
+              ],
+              "status": "correct"
+            },
+            {
+              "input": [
+                -23,
+                -11,
+                -16,
+                -24,
+                -21,
+                -16,
+                -25
+              ],
+              "expected": [
+                23,
+                11,
+                16,
+                24,
+                21,
+                16,
+                25
+              ],
+              "prediction": [
+                23,
+                11,
+                16,
+                24,
+                21,
+                16,
+                25
+              ],
+              "status": "correct"
+            },
+            {
+              "input": [
+                -25
+              ],
+              "expected": [
+                25
+              ],
+              "prediction": [
+                25
+              ],
+              "status": "correct"
+            },
+            {
+              "input": [
+                -10,
+                -20,
+                -10,
+                -19,
+                -25
+              ],
+              "expected": [
+                10,
+                20,
+                10,
+                19,
+                25
+              ],
+              "prediction": [
+                10,
+                20,
+                10,
+                19,
+                25
+              ],
+              "status": "correct"
+            },
+            {
+              "input": [
+                -20,
+                -21
+              ],
+              "expected": [
+                20,
+                21
+              ],
+              "prediction": [
+                20,
+                21
+              ],
+              "status": "correct"
+            },
+            {
+              "input": [
+                -12,
+                -11,
+                -20,
+                -15,
+                -23
+              ],
+              "expected": [
+                12,
+                11,
+                20,
+                15,
+                23
+              ],
+              "prediction": [
+                12,
+                11,
+                20,
+                15,
+                23
+              ],
+              "status": "correct"
+            },
+            {
+              "input": [
+                -17,
+                -11,
+                -14,
+                -24,
+                -10,
+                -25
+              ],
+              "expected": [
+                17,
+                11,
+                14,
+                24,
+                10,
+                25
+              ],
+              "prediction": [
+                17,
+                11,
+                14,
+                24,
+                10,
+                25
+              ],
+              "status": "correct"
+            },
+            {
+              "input": [
+                -17
+              ],
+              "expected": [
+                17
+              ],
+              "prediction": [
+                17
+              ],
+              "status": "correct"
+            },
+            {
+              "input": [
+                -11,
+                -14
+              ],
+              "expected": [
+                11,
+                14
+              ],
+              "prediction": [
+                11,
+                14
+              ],
+              "status": "correct"
+            },
+            {
+              "input": [
+                -25,
+                -14,
+                -25,
+                -13,
+                -24,
+                -17
+              ],
+              "expected": [
+                25,
+                14,
+                25,
+                13,
+                24,
+                17
+              ],
+              "prediction": [
+                25,
+                14,
+                25,
+                13,
+                24,
+                17
+              ],
+              "status": "correct"
+            },
+            {
+              "input": [
+                -18,
+                -22,
+                -16
+              ],
+              "expected": [
+                18,
+                22,
+                16
+              ],
+              "prediction": [
+                18,
+                22,
+                16
+              ],
+              "status": "correct"
+            },
+            {
+              "input": [
+                -25,
+                -24,
+                -22,
+                -10,
+                -22,
+                -19
+              ],
+              "expected": [
+                25,
+                24,
+                22,
+                10,
+                22,
+                19
+              ],
+              "prediction": [
+                25,
+                24,
+                22,
+                10,
+                22,
+                19
+              ],
+              "status": "correct"
+            },
+            {
+              "input": [
+                -18
+              ],
+              "expected": [
+                18
+              ],
+              "prediction": [
+                18
+              ],
+              "status": "correct"
+            },
+            {
+              "input": [
+                -18,
+                -22,
+                -24,
+                -11
+              ],
+              "expected": [
+                18,
+                22,
+                24,
+                11
+              ],
+              "prediction": [
+                18,
+                22,
+                24,
+                11
+              ],
+              "status": "correct"
+            },
+            {
+              "input": [
+                -19
+              ],
+              "expected": [
+                19
+              ],
+              "prediction": [
+                19
+              ],
+              "status": "correct"
+            },
+            {
+              "input": [
+                -24
+              ],
+              "expected": [
+                24
+              ],
+              "prediction": [
+                24
+              ],
+              "status": "correct"
+            },
+            {
+              "input": [
+                -14,
+                -24,
+                -20,
+                -21,
+                -12,
+                -10
+              ],
+              "expected": [
+                14,
+                24,
+                20,
+                21,
+                12,
+                10
+              ],
+              "prediction": [
+                14,
+                24,
+                20,
+                21,
+                12,
+                10
+              ],
+              "status": "correct"
+            },
+            {
+              "input": [
+                -12
+              ],
+              "expected": [
+                12
+              ],
+              "prediction": [
+                12
+              ],
+              "status": "correct"
+            },
+            {
+              "input": [
+                -21,
+                -18,
+                -18,
+                -16,
+                -17,
+                -12
+              ],
+              "expected": [
+                21,
+                18,
+                18,
+                16,
+                17,
+                12
+              ],
+              "prediction": [
+                21,
+                18,
+                18,
+                16,
+                17,
+                12
+              ],
+              "status": "correct"
+            },
+            {
+              "input": [
+                -25,
+                -17,
+                -19,
+                -21,
+                -13,
+                -25
+              ],
+              "expected": [
+                25,
+                17,
+                19,
+                21,
+                13,
+                25
+              ],
+              "prediction": [
+                25,
+                17,
+                19,
+                21,
+                13,
+                25
+              ],
+              "status": "correct"
+            },
+            {
+              "input": [
+                -19,
+                -14
+              ],
+              "expected": [
+                19,
+                14
+              ],
+              "prediction": [
+                19,
+                14
+              ],
+              "status": "correct"
+            },
+            {
+              "input": [
+                -23,
+                -11,
+                -12,
+                -18
+              ],
+              "expected": [
+                23,
+                11,
+                12,
+                18
+              ],
+              "prediction": [
+                23,
+                11,
+                12,
+                18
+              ],
+              "status": "correct"
+            }
+          ]
+        },
+        "random": {
+          "measured": [
+            [
+              [
+                1,
+                4,
+                3,
+                2
+              ],
+              [
+                1,
+                4,
+                3,
+                2
+              ]
+            ]
+          ],
+          "report": {
+            "key": "target",
+            "candidate": {
+              "term": [
+                "arg"
+              ],
+              "cost": 1,
+              "dependencies": [],
+              "generation": 1
+            },
+            "promoted": false,
+            "reason": "audit_contradiction",
+            "request": {
+              "kind": "fresh_evidence_and_new_learning_episode_required",
+              "observed_input_depth": 1,
+              "observed_output_depth": 1
+            },
+            "queries": [],
+            "audits": [
+              {
+                "input": [
+                  -9,
+                  -8,
+                  -4,
+                  -9
+                ],
+                "prediction": [
+                  -9,
+                  -8,
+                  -4,
+                  -9
+                ],
+                "votes": {
+                  "a": [
+                    9,
+                    8,
+                    4,
+                    9
+                  ],
+                  "b": [
+                    9,
+                    8,
+                    4,
+                    9
+                  ]
+                },
+                "accepted": false
+              },
+              {
+                "input": [
+                  -3,
+                  -7,
+                  -8
+                ],
+                "prediction": [
+                  -3,
+                  -7,
+                  -8
+                ],
+                "votes": {
+                  "a": [
+                    3,
+                    7,
+                    8
+                  ],
+                  "b": [
+                    3,
+                    7,
+                    8
+                  ]
+                },
+                "accepted": false
+              },
+              {
+                "input": [
+                  -6
+                ],
+                "prediction": [
+                  -6
+                ],
+                "votes": {
+                  "a": [
+                    6
+                  ],
+                  "b": [
+                    6
+                  ]
+                },
+                "accepted": false
+              },
+              {
+                "input": [
+                  -6,
+                  -5,
+                  -5,
+                  -7,
+                  -2
+                ],
+                "prediction": [
+                  -6,
+                  -5,
+                  -5,
+                  -7,
+                  -2
+                ],
+                "votes": {
+                  "a": [
+                    6,
+                    5,
+                    5,
+                    7,
+                    2
+                  ],
+                  "b": [
+                    6,
+                    5,
+                    5,
+                    7,
+                    2
+                  ]
+                },
+                "accepted": false
+              },
+              {
+                "input": [
+                  -6,
+                  -6,
+                  -1,
+                  -9
+                ],
+                "prediction": [
+                  -6,
+                  -6,
+                  -1,
+                  -9
+                ],
+                "votes": {
+                  "a": [
+                    6,
+                    6,
+                    1,
+                    9
+                  ],
+                  "b": [
+                    6,
+                    6,
+                    1,
+                    9
+                  ]
+                },
+                "accepted": false
+              }
+            ],
+            "actual_independence_verified": false,
+            "search_rounds": [
+              {
+                "attempts": 5931,
+                "invalid": 2173,
+                "retained": 180,
+                "stages": [
+                  {
+                    "stage": 1,
+                    "attempts": 5925,
+                    "retained": 174,
+                    "exact": 2
+                  }
+                ],
+                "candidate_input_evaluations": 35586,
+                "fuel_per_evaluation": 8192
+              }
+            ],
+            "total_attempts": 5931,
+            "search_policy": {
+              "active": true,
+              "random_seed": 0,
+              "decomposition_depth": 0,
+              "budget_per_round": 6000,
+              "stages": 1,
+              "width": 16,
+              "reuse": true
+            },
+            "alternatives": 2,
+            "representation_id": null
+          },
+          "correct": 0,
+          "wrong": 0,
+          "abstained": 24,
+          "predictions": [
+            {
+              "input": [
+                -23,
+                -24,
+                -19,
+                -22,
+                -13,
+                -19,
+                -18
+              ],
+              "expected": [
+                23,
+                24,
+                19,
+                22,
+                13,
+                19,
+                18
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -12,
+                -13,
+                -21,
+                -19,
+                -10
+              ],
+              "expected": [
+                12,
+                13,
+                21,
+                19,
+                10
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -18,
+                -25
+              ],
+              "expected": [
+                18,
+                25
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -23,
+                -11,
+                -16,
+                -24,
+                -21,
+                -16,
+                -25
+              ],
+              "expected": [
+                23,
+                11,
+                16,
+                24,
+                21,
+                16,
+                25
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -25
+              ],
+              "expected": [
+                25
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -10,
+                -20,
+                -10,
+                -19,
+                -25
+              ],
+              "expected": [
+                10,
+                20,
+                10,
+                19,
+                25
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -20,
+                -21
+              ],
+              "expected": [
+                20,
+                21
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -12,
+                -11,
+                -20,
+                -15,
+                -23
+              ],
+              "expected": [
+                12,
+                11,
+                20,
+                15,
+                23
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -17,
+                -11,
+                -14,
+                -24,
+                -10,
+                -25
+              ],
+              "expected": [
+                17,
+                11,
+                14,
+                24,
+                10,
+                25
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -17
+              ],
+              "expected": [
+                17
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -11,
+                -14
+              ],
+              "expected": [
+                11,
+                14
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -25,
+                -14,
+                -25,
+                -13,
+                -24,
+                -17
+              ],
+              "expected": [
+                25,
+                14,
+                25,
+                13,
+                24,
+                17
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -18,
+                -22,
+                -16
+              ],
+              "expected": [
+                18,
+                22,
+                16
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -25,
+                -24,
+                -22,
+                -10,
+                -22,
+                -19
+              ],
+              "expected": [
+                25,
+                24,
+                22,
+                10,
+                22,
+                19
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -18
+              ],
+              "expected": [
+                18
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -18,
+                -22,
+                -24,
+                -11
+              ],
+              "expected": [
+                18,
+                22,
+                24,
+                11
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -19
+              ],
+              "expected": [
+                19
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -24
+              ],
+              "expected": [
+                24
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -14,
+                -24,
+                -20,
+                -21,
+                -12,
+                -10
+              ],
+              "expected": [
+                14,
+                24,
+                20,
+                21,
+                12,
+                10
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -12
+              ],
+              "expected": [
+                12
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -21,
+                -18,
+                -18,
+                -16,
+                -17,
+                -12
+              ],
+              "expected": [
+                21,
+                18,
+                18,
+                16,
+                17,
+                12
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -25,
+                -17,
+                -19,
+                -21,
+                -13,
+                -25
+              ],
+              "expected": [
+                25,
+                17,
+                19,
+                21,
+                13,
+                25
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -19,
+                -14
+              ],
+              "expected": [
+                19,
+                14
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -23,
+                -11,
+                -12,
+                -18
+              ],
+              "expected": [
+                23,
+                11,
+                12,
+                18
+              ],
+              "prediction": null,
+              "status": "abstained"
+            }
+          ]
+        },
+        "no_new_label": {
+          "measured": [],
+          "report": {
+            "key": "target",
+            "candidate": {
+              "term": [
+                "arg"
+              ],
+              "cost": 1,
+              "dependencies": [],
+              "generation": 1
+            },
+            "promoted": false,
+            "reason": "audit_contradiction",
+            "request": {
+              "kind": "fresh_evidence_and_new_learning_episode_required",
+              "observed_input_depth": 1,
+              "observed_output_depth": 1
+            },
+            "queries": [],
+            "audits": [
+              {
+                "input": [
+                  -9,
+                  -8,
+                  -4,
+                  -9
+                ],
+                "prediction": [
+                  -9,
+                  -8,
+                  -4,
+                  -9
+                ],
+                "votes": {
+                  "a": [
+                    9,
+                    8,
+                    4,
+                    9
+                  ],
+                  "b": [
+                    9,
+                    8,
+                    4,
+                    9
+                  ]
+                },
+                "accepted": false
+              },
+              {
+                "input": [
+                  -3,
+                  -7,
+                  -8
+                ],
+                "prediction": [
+                  -3,
+                  -7,
+                  -8
+                ],
+                "votes": {
+                  "a": [
+                    3,
+                    7,
+                    8
+                  ],
+                  "b": [
+                    3,
+                    7,
+                    8
+                  ]
+                },
+                "accepted": false
+              },
+              {
+                "input": [
+                  -6
+                ],
+                "prediction": [
+                  -6
+                ],
+                "votes": {
+                  "a": [
+                    6
+                  ],
+                  "b": [
+                    6
+                  ]
+                },
+                "accepted": false
+              },
+              {
+                "input": [
+                  -6,
+                  -5,
+                  -5,
+                  -7,
+                  -2
+                ],
+                "prediction": [
+                  -6,
+                  -5,
+                  -5,
+                  -7,
+                  -2
+                ],
+                "votes": {
+                  "a": [
+                    6,
+                    5,
+                    5,
+                    7,
+                    2
+                  ],
+                  "b": [
+                    6,
+                    5,
+                    5,
+                    7,
+                    2
+                  ]
+                },
+                "accepted": false
+              },
+              {
+                "input": [
+                  -6,
+                  -6,
+                  -1,
+                  -9
+                ],
+                "prediction": [
+                  -6,
+                  -6,
+                  -1,
+                  -9
+                ],
+                "votes": {
+                  "a": [
+                    6,
+                    6,
+                    1,
+                    9
+                  ],
+                  "b": [
+                    6,
+                    6,
+                    1,
+                    9
+                  ]
+                },
+                "accepted": false
+              }
+            ],
+            "actual_independence_verified": false,
+            "search_rounds": [
+              {
+                "attempts": 5931,
+                "invalid": 2173,
+                "retained": 176,
+                "stages": [
+                  {
+                    "stage": 1,
+                    "attempts": 5925,
+                    "retained": 170,
+                    "exact": 2
+                  }
+                ],
+                "candidate_input_evaluations": 29655,
+                "fuel_per_evaluation": 8192
+              }
+            ],
+            "total_attempts": 5931,
+            "search_policy": {
+              "active": true,
+              "random_seed": 0,
+              "decomposition_depth": 0,
+              "budget_per_round": 6000,
+              "stages": 1,
+              "width": 16,
+              "reuse": true
+            },
+            "alternatives": 2,
+            "representation_id": null
+          },
+          "correct": 0,
+          "wrong": 0,
+          "abstained": 24,
+          "predictions": [
+            {
+              "input": [
+                -23,
+                -24,
+                -19,
+                -22,
+                -13,
+                -19,
+                -18
+              ],
+              "expected": [
+                23,
+                24,
+                19,
+                22,
+                13,
+                19,
+                18
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -12,
+                -13,
+                -21,
+                -19,
+                -10
+              ],
+              "expected": [
+                12,
+                13,
+                21,
+                19,
+                10
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -18,
+                -25
+              ],
+              "expected": [
+                18,
+                25
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -23,
+                -11,
+                -16,
+                -24,
+                -21,
+                -16,
+                -25
+              ],
+              "expected": [
+                23,
+                11,
+                16,
+                24,
+                21,
+                16,
+                25
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -25
+              ],
+              "expected": [
+                25
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -10,
+                -20,
+                -10,
+                -19,
+                -25
+              ],
+              "expected": [
+                10,
+                20,
+                10,
+                19,
+                25
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -20,
+                -21
+              ],
+              "expected": [
+                20,
+                21
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -12,
+                -11,
+                -20,
+                -15,
+                -23
+              ],
+              "expected": [
+                12,
+                11,
+                20,
+                15,
+                23
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -17,
+                -11,
+                -14,
+                -24,
+                -10,
+                -25
+              ],
+              "expected": [
+                17,
+                11,
+                14,
+                24,
+                10,
+                25
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -17
+              ],
+              "expected": [
+                17
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -11,
+                -14
+              ],
+              "expected": [
+                11,
+                14
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -25,
+                -14,
+                -25,
+                -13,
+                -24,
+                -17
+              ],
+              "expected": [
+                25,
+                14,
+                25,
+                13,
+                24,
+                17
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -18,
+                -22,
+                -16
+              ],
+              "expected": [
+                18,
+                22,
+                16
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -25,
+                -24,
+                -22,
+                -10,
+                -22,
+                -19
+              ],
+              "expected": [
+                25,
+                24,
+                22,
+                10,
+                22,
+                19
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -18
+              ],
+              "expected": [
+                18
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -18,
+                -22,
+                -24,
+                -11
+              ],
+              "expected": [
+                18,
+                22,
+                24,
+                11
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -19
+              ],
+              "expected": [
+                19
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -24
+              ],
+              "expected": [
+                24
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -14,
+                -24,
+                -20,
+                -21,
+                -12,
+                -10
+              ],
+              "expected": [
+                14,
+                24,
+                20,
+                21,
+                12,
+                10
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -12
+              ],
+              "expected": [
+                12
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -21,
+                -18,
+                -18,
+                -16,
+                -17,
+                -12
+              ],
+              "expected": [
+                21,
+                18,
+                18,
+                16,
+                17,
+                12
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -25,
+                -17,
+                -19,
+                -21,
+                -13,
+                -25
+              ],
+              "expected": [
+                25,
+                17,
+                19,
+                21,
+                13,
+                25
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -19,
+                -14
+              ],
+              "expected": [
+                19,
+                14
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                -23,
+                -11,
+                -12,
+                -18
+              ],
+              "expected": [
+                23,
+                11,
+                12,
+                18
+              ],
+              "prediction": null,
+              "status": "abstained"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "seed": 693000,
+      "family": "filter_zero",
+      "training": [
+        [
+          [
+            1,
+            5,
+            6,
+            5
+          ],
+          [
+            1,
+            5,
+            6,
+            5
+          ]
+        ],
+        [
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            6
+          ]
+        ],
+        [
+          [
+            7,
+            5,
+            5
+          ],
+          [
+            7,
+            5,
+            5
+          ]
+        ],
+        [
+          [
+            1,
+            6,
+            5
+          ],
+          [
+            1,
+            6,
+            5
+          ]
+        ],
+        [
+          [
+            8,
+            2,
+            8
+          ],
+          [
+            8,
+            2,
+            8
+          ]
+        ]
+      ],
+      "proposal": {
+        "kind": "request_measurements",
+        "requests": [
+          {
+            "input": [
+              -1,
+              5,
+              6,
+              5
+            ],
+            "disagreement_gain": 58,
+            "novelty": 0,
+            "hypothetical_predictions": [
+              {
+                "value": [
+                  -1,
+                  5,
+                  6,
+                  5
+                ],
+                "hypotheses": 5
+              },
+              {
+                "value": [
+                  5,
+                  6,
+                  5
+                ],
+                "hypotheses": 4
+              },
+              {
+                "value": [
+                  1,
+                  5,
+                  6,
+                  5
+                ],
+                "hypotheses": 1
+              }
+            ],
+            "distinct_predictions": 3,
+            "observed": false
+          }
+        ],
+        "generated_inputs": [
+          [
+            -1,
+            5,
+            6,
+            5
+          ],
+          [
+            -1,
+            6
+          ],
+          [
+            -7,
+            5,
+            5
+          ],
+          [
+            -1,
+            6,
+            5
+          ],
+          [
+            -8,
+            2,
+            8
+          ],
+          [
+            1,
+            5,
+            6,
+            5,
+            1,
+            6
+          ],
+          [
+            2,
+            5,
+            6,
+            5
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            8,
+            5,
+            5
+          ],
+          [
+            2,
+            6,
+            5
+          ],
+          [
+            9,
+            2,
+            8
+          ],
+          [
+            1,
+            6,
+            1,
+            5,
+            6,
+            5
+          ],
+          [
+            0,
+            5,
+            6,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            6,
+            5,
+            5
+          ],
+          [
+            0,
+            6,
+            5
+          ],
+          [
+            7,
+            2,
+            8
+          ],
+          [
+            1,
+            6,
+            7,
+            5,
+            5
+          ],
+          [
+            0,
+            5,
+            5
+          ],
+          [
+            0,
+            2,
+            8
+          ],
+          [
+            7,
+            5,
+            5,
+            1,
+            6
+          ],
+          [
+            14,
+            5,
+            5
+          ],
+          [
+            16,
+            2,
+            8
+          ],
+          [
+            7,
+            5,
+            5,
+            1,
+            6,
+            5
+          ],
+          [
+            1,
+            -5,
+            6,
+            5
+          ],
+          [
+            1,
+            -6
+          ],
+          [
+            7,
+            -5,
+            5
+          ],
+          [
+            1,
+            -6,
+            5
+          ],
+          [
+            8,
+            -2,
+            8
+          ],
+          [
+            1,
+            6,
+            5,
+            7,
+            5,
+            5
+          ],
+          [
+            1,
+            6,
+            6,
+            5
+          ],
+          [
+            1,
+            7
+          ]
+        ],
+        "generation_attempts": 38,
+        "exact_fitting_hypotheses": 10,
+        "candidate_digest": "ba5a05fe40c10f4796d524239b23b77bf4d951e7468df73669be45e8e7557eae",
+        "search": {
+          "attempts": 5931,
+          "invalid": 2172,
+          "retained": 233,
+          "stages": [
+            {
+              "stage": 1,
+              "attempts": 5925,
+              "retained": 227,
+              "exact": 10
+            }
+          ],
+          "candidate_input_evaluations": 219447,
+          "fuel_per_evaluation": 8192
+        },
+        "promoted": false,
+        "claim": "hypothetical inputs and candidate predictions only; no actual observations or independent evidence acquired"
+      },
+      "arms": {
+        "guided": {
+          "measured": [
+            [
+              [
+                -1,
+                5,
+                6,
+                5
+              ],
+              [
+                -1,
+                5,
+                6,
+                5
+              ]
+            ]
+          ],
+          "report": {
+            "key": "target",
+            "candidate": {
+              "term": [
+                "arg"
+              ],
+              "cost": 1,
+              "dependencies": [],
+              "generation": 1
+            },
+            "promoted": false,
+            "reason": "audit_contradiction",
+            "request": {
+              "kind": "fresh_evidence_and_new_learning_episode_required",
+              "observed_input_depth": 1,
+              "observed_output_depth": 1
+            },
+            "queries": [],
+            "audits": [
+              {
+                "input": [
+                  9,
+                  0,
+                  11,
+                  12
+                ],
+                "prediction": [
+                  9,
+                  0,
+                  11,
+                  12
+                ],
+                "votes": {
+                  "a": [
+                    9,
+                    11,
+                    12
+                  ],
+                  "b": [
+                    9,
+                    11,
+                    12
+                  ]
+                },
+                "accepted": false
+              },
+              {
+                "input": [
+                  0,
+                  14
+                ],
+                "prediction": [
+                  0,
+                  14
+                ],
+                "votes": {
+                  "a": [
+                    14
+                  ],
+                  "b": [
+                    14
+                  ]
+                },
+                "accepted": false
+              },
+              {
+                "input": [
+                  0,
+                  15,
+                  15
+                ],
+                "prediction": [
+                  0,
+                  15,
+                  15
+                ],
+                "votes": {
+                  "a": [
+                    15,
+                    15
+                  ],
+                  "b": [
+                    15,
+                    15
+                  ]
+                },
+                "accepted": false
+              },
+              {
+                "input": [
+                  0,
+                  0
+                ],
+                "prediction": [
+                  0,
+                  0
+                ],
+                "votes": {
+                  "a": [],
+                  "b": []
+                },
+                "accepted": false
+              },
+              {
+                "input": [
+                  11,
+                  9
+                ],
+                "prediction": [
+                  11,
+                  9
+                ],
+                "votes": {
+                  "a": [
+                    11,
+                    9
+                  ],
+                  "b": [
+                    11,
+                    9
+                  ]
+                },
+                "accepted": true
+              }
+            ],
+            "actual_independence_verified": false,
+            "search_rounds": [
+              {
+                "attempts": 5931,
+                "invalid": 2172,
+                "retained": 170,
+                "stages": [
+                  {
+                    "stage": 1,
+                    "attempts": 5925,
+                    "retained": 164,
+                    "exact": 2
+                  }
+                ],
+                "candidate_input_evaluations": 35586,
+                "fuel_per_evaluation": 8192
+              }
+            ],
+            "total_attempts": 5931,
+            "search_policy": {
+              "active": true,
+              "random_seed": 0,
+              "decomposition_depth": 0,
+              "budget_per_round": 6000,
+              "stages": 1,
+              "width": 16,
+              "reuse": true
+            },
+            "alternatives": 2,
+            "representation_id": null
+          },
+          "correct": 0,
+          "wrong": 0,
+          "abstained": 24,
+          "predictions": [
+            {
+              "input": [
+                25,
+                0
+              ],
+              "expected": [
+                25
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                17,
+                0,
+                0,
+                0,
+                0,
+                21
+              ],
+              "expected": [
+                17,
+                21
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                15,
+                15,
+                0,
+                0,
+                19
+              ],
+              "expected": [
+                15,
+                15,
+                19
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                17,
+                21,
+                11,
+                0
+              ],
+              "expected": [
+                17,
+                21,
+                11
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                11
+              ],
+              "expected": [
+                11
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                21,
+                0,
+                0
+              ],
+              "expected": [
+                21
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                18,
+                0,
+                21
+              ],
+              "expected": [
+                18,
+                21
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                14,
+                23,
+                0
+              ],
+              "expected": [
+                14,
+                23
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                18,
+                25,
+                11,
+                24,
+                14,
+                24
+              ],
+              "expected": [
+                18,
+                25,
+                11,
+                24,
+                14,
+                24
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                25
+              ],
+              "expected": [
+                25
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                20,
+                10
+              ],
+              "expected": [
+                20,
+                10
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                21,
+                0,
+                16,
+                0,
+                17,
+                0
+              ],
+              "expected": [
+                21,
+                16,
+                17
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                21,
+                0,
+                23,
+                17,
+                24
+              ],
+              "expected": [
+                21,
+                23,
+                17,
+                24
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                25,
+                0,
+                18,
+                0,
+                0
+              ],
+              "expected": [
+                25,
+                18
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                0,
+                24
+              ],
+              "expected": [
+                24
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                24,
+                0,
+                14,
+                0,
+                0
+              ],
+              "expected": [
+                24,
+                14
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                25
+              ],
+              "expected": [
+                25
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                10
+              ],
+              "expected": [
+                10
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                15,
+                0
+              ],
+              "expected": [
+                15
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                24,
+                0,
+                14,
+                11,
+                16
+              ],
+              "expected": [
+                24,
+                14,
+                11,
+                16
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                24,
+                20,
+                0
+              ],
+              "expected": [
+                24,
+                20
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                24,
+                0
+              ],
+              "expected": [
+                24
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                23,
+                0,
+                16,
+                0,
+                18,
+                10
+              ],
+              "expected": [
+                23,
+                16,
+                18,
+                10
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                0,
+                15,
+                24
+              ],
+              "expected": [
+                15,
+                24
+              ],
+              "prediction": null,
+              "status": "abstained"
+            }
+          ]
+        },
+        "random": {
+          "measured": [
+            [
+              [
+                8,
+                5,
+                5
+              ],
+              [
+                8,
+                5,
+                5
+              ]
+            ]
+          ],
+          "report": {
+            "key": "target",
+            "candidate": {
+              "term": [
+                "arg"
+              ],
+              "cost": 1,
+              "dependencies": [],
+              "generation": 1
+            },
+            "promoted": false,
+            "reason": "audit_contradiction",
+            "request": {
+              "kind": "fresh_evidence_and_new_learning_episode_required",
+              "observed_input_depth": 1,
+              "observed_output_depth": 1
+            },
+            "queries": [],
+            "audits": [
+              {
+                "input": [
+                  9,
+                  0,
+                  11,
+                  12
+                ],
+                "prediction": [
+                  9,
+                  0,
+                  11,
+                  12
+                ],
+                "votes": {
+                  "a": [
+                    9,
+                    11,
+                    12
+                  ],
+                  "b": [
+                    9,
+                    11,
+                    12
+                  ]
+                },
+                "accepted": false
+              },
+              {
+                "input": [
+                  0,
+                  14
+                ],
+                "prediction": [
+                  0,
+                  14
+                ],
+                "votes": {
+                  "a": [
+                    14
+                  ],
+                  "b": [
+                    14
+                  ]
+                },
+                "accepted": false
+              },
+              {
+                "input": [
+                  0,
+                  15,
+                  15
+                ],
+                "prediction": [
+                  0,
+                  15,
+                  15
+                ],
+                "votes": {
+                  "a": [
+                    15,
+                    15
+                  ],
+                  "b": [
+                    15,
+                    15
+                  ]
+                },
+                "accepted": false
+              },
+              {
+                "input": [
+                  0,
+                  0
+                ],
+                "prediction": [
+                  0,
+                  0
+                ],
+                "votes": {
+                  "a": [],
+                  "b": []
+                },
+                "accepted": false
+              },
+              {
+                "input": [
+                  11,
+                  9
+                ],
+                "prediction": [
+                  11,
+                  9
+                ],
+                "votes": {
+                  "a": [
+                    11,
+                    9
+                  ],
+                  "b": [
+                    11,
+                    9
+                  ]
+                },
+                "accepted": true
+              }
+            ],
+            "actual_independence_verified": false,
+            "search_rounds": [
+              {
+                "attempts": 5931,
+                "invalid": 2039,
+                "retained": 152,
+                "stages": [
+                  {
+                    "stage": 1,
+                    "attempts": 5925,
+                    "retained": 146,
+                    "exact": 2
+                  }
+                ],
+                "candidate_input_evaluations": 35586,
+                "fuel_per_evaluation": 8192
+              }
+            ],
+            "total_attempts": 5931,
+            "search_policy": {
+              "active": true,
+              "random_seed": 0,
+              "decomposition_depth": 0,
+              "budget_per_round": 6000,
+              "stages": 1,
+              "width": 16,
+              "reuse": true
+            },
+            "alternatives": 2,
+            "representation_id": null
+          },
+          "correct": 0,
+          "wrong": 0,
+          "abstained": 24,
+          "predictions": [
+            {
+              "input": [
+                25,
+                0
+              ],
+              "expected": [
+                25
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                17,
+                0,
+                0,
+                0,
+                0,
+                21
+              ],
+              "expected": [
+                17,
+                21
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                15,
+                15,
+                0,
+                0,
+                19
+              ],
+              "expected": [
+                15,
+                15,
+                19
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                17,
+                21,
+                11,
+                0
+              ],
+              "expected": [
+                17,
+                21,
+                11
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                11
+              ],
+              "expected": [
+                11
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                21,
+                0,
+                0
+              ],
+              "expected": [
+                21
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                18,
+                0,
+                21
+              ],
+              "expected": [
+                18,
+                21
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                14,
+                23,
+                0
+              ],
+              "expected": [
+                14,
+                23
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                18,
+                25,
+                11,
+                24,
+                14,
+                24
+              ],
+              "expected": [
+                18,
+                25,
+                11,
+                24,
+                14,
+                24
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                25
+              ],
+              "expected": [
+                25
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                20,
+                10
+              ],
+              "expected": [
+                20,
+                10
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                21,
+                0,
+                16,
+                0,
+                17,
+                0
+              ],
+              "expected": [
+                21,
+                16,
+                17
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                21,
+                0,
+                23,
+                17,
+                24
+              ],
+              "expected": [
+                21,
+                23,
+                17,
+                24
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                25,
+                0,
+                18,
+                0,
+                0
+              ],
+              "expected": [
+                25,
+                18
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                0,
+                24
+              ],
+              "expected": [
+                24
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                24,
+                0,
+                14,
+                0,
+                0
+              ],
+              "expected": [
+                24,
+                14
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                25
+              ],
+              "expected": [
+                25
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                10
+              ],
+              "expected": [
+                10
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                15,
+                0
+              ],
+              "expected": [
+                15
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                24,
+                0,
+                14,
+                11,
+                16
+              ],
+              "expected": [
+                24,
+                14,
+                11,
+                16
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                24,
+                20,
+                0
+              ],
+              "expected": [
+                24,
+                20
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                24,
+                0
+              ],
+              "expected": [
+                24
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                23,
+                0,
+                16,
+                0,
+                18,
+                10
+              ],
+              "expected": [
+                23,
+                16,
+                18,
+                10
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                0,
+                15,
+                24
+              ],
+              "expected": [
+                15,
+                24
+              ],
+              "prediction": null,
+              "status": "abstained"
+            }
+          ]
+        },
+        "no_new_label": {
+          "measured": [],
+          "report": {
+            "key": "target",
+            "candidate": {
+              "term": [
+                "arg"
+              ],
+              "cost": 1,
+              "dependencies": [],
+              "generation": 1
+            },
+            "promoted": false,
+            "reason": "audit_contradiction",
+            "request": {
+              "kind": "fresh_evidence_and_new_learning_episode_required",
+              "observed_input_depth": 1,
+              "observed_output_depth": 1
+            },
+            "queries": [],
+            "audits": [
+              {
+                "input": [
+                  9,
+                  0,
+                  11,
+                  12
+                ],
+                "prediction": [
+                  9,
+                  0,
+                  11,
+                  12
+                ],
+                "votes": {
+                  "a": [
+                    9,
+                    11,
+                    12
+                  ],
+                  "b": [
+                    9,
+                    11,
+                    12
+                  ]
+                },
+                "accepted": false
+              },
+              {
+                "input": [
+                  0,
+                  14
+                ],
+                "prediction": [
+                  0,
+                  14
+                ],
+                "votes": {
+                  "a": [
+                    14
+                  ],
+                  "b": [
+                    14
+                  ]
+                },
+                "accepted": false
+              },
+              {
+                "input": [
+                  0,
+                  15,
+                  15
+                ],
+                "prediction": [
+                  0,
+                  15,
+                  15
+                ],
+                "votes": {
+                  "a": [
+                    15,
+                    15
+                  ],
+                  "b": [
+                    15,
+                    15
+                  ]
+                },
+                "accepted": false
+              },
+              {
+                "input": [
+                  0,
+                  0
+                ],
+                "prediction": [
+                  0,
+                  0
+                ],
+                "votes": {
+                  "a": [],
+                  "b": []
+                },
+                "accepted": false
+              },
+              {
+                "input": [
+                  11,
+                  9
+                ],
+                "prediction": [
+                  11,
+                  9
+                ],
+                "votes": {
+                  "a": [
+                    11,
+                    9
+                  ],
+                  "b": [
+                    11,
+                    9
+                  ]
+                },
+                "accepted": true
+              }
+            ],
+            "actual_independence_verified": false,
+            "search_rounds": [
+              {
+                "attempts": 5931,
+                "invalid": 2039,
+                "retained": 152,
+                "stages": [
+                  {
+                    "stage": 1,
+                    "attempts": 5925,
+                    "retained": 146,
+                    "exact": 2
+                  }
+                ],
+                "candidate_input_evaluations": 29655,
+                "fuel_per_evaluation": 8192
+              }
+            ],
+            "total_attempts": 5931,
+            "search_policy": {
+              "active": true,
+              "random_seed": 0,
+              "decomposition_depth": 0,
+              "budget_per_round": 6000,
+              "stages": 1,
+              "width": 16,
+              "reuse": true
+            },
+            "alternatives": 2,
+            "representation_id": null
+          },
+          "correct": 0,
+          "wrong": 0,
+          "abstained": 24,
+          "predictions": [
+            {
+              "input": [
+                25,
+                0
+              ],
+              "expected": [
+                25
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                17,
+                0,
+                0,
+                0,
+                0,
+                21
+              ],
+              "expected": [
+                17,
+                21
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                15,
+                15,
+                0,
+                0,
+                19
+              ],
+              "expected": [
+                15,
+                15,
+                19
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                17,
+                21,
+                11,
+                0
+              ],
+              "expected": [
+                17,
+                21,
+                11
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                11
+              ],
+              "expected": [
+                11
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                21,
+                0,
+                0
+              ],
+              "expected": [
+                21
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                18,
+                0,
+                21
+              ],
+              "expected": [
+                18,
+                21
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                14,
+                23,
+                0
+              ],
+              "expected": [
+                14,
+                23
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                18,
+                25,
+                11,
+                24,
+                14,
+                24
+              ],
+              "expected": [
+                18,
+                25,
+                11,
+                24,
+                14,
+                24
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                25
+              ],
+              "expected": [
+                25
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                20,
+                10
+              ],
+              "expected": [
+                20,
+                10
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                21,
+                0,
+                16,
+                0,
+                17,
+                0
+              ],
+              "expected": [
+                21,
+                16,
+                17
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                21,
+                0,
+                23,
+                17,
+                24
+              ],
+              "expected": [
+                21,
+                23,
+                17,
+                24
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                25,
+                0,
+                18,
+                0,
+                0
+              ],
+              "expected": [
+                25,
+                18
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                0,
+                24
+              ],
+              "expected": [
+                24
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                24,
+                0,
+                14,
+                0,
+                0
+              ],
+              "expected": [
+                24,
+                14
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                25
+              ],
+              "expected": [
+                25
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                10
+              ],
+              "expected": [
+                10
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                15,
+                0
+              ],
+              "expected": [
+                15
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                24,
+                0,
+                14,
+                11,
+                16
+              ],
+              "expected": [
+                24,
+                14,
+                11,
+                16
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                24,
+                20,
+                0
+              ],
+              "expected": [
+                24,
+                20
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                24,
+                0
+              ],
+              "expected": [
+                24
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                23,
+                0,
+                16,
+                0,
+                18,
+                10
+              ],
+              "expected": [
+                23,
+                16,
+                18,
+                10
+              ],
+              "prediction": null,
+              "status": "abstained"
+            },
+            {
+              "input": [
+                0,
+                0,
+                15,
+                24
+              ],
+              "expected": [
+                15,
+                24
+              ],
+              "prediction": null,
+              "status": "abstained"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

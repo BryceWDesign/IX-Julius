@@ -1,0 +1,11 @@
+tal audited {'correct': 48, 'wrong': 0, 'abstained': 0}
+vrek audited {'correct': 48, 'wrong': 0, 'abstained': 0}
+sorn audited {'correct': 48, 'wrong': 0, 'abstained': 0}
+initial_plan True {'chosen': 'semantic_plan', 'result': {'status': 'predicted_goal', 'actions': [['a', 'sorn', 'c'], ['a', 'vrek', 'b']], 'predicted': {'a': {'mur': 11, 'pel': 9}, 'b': {'mur': 7, 'pel': 3}, 'c': {'mur': 11, 'pel': 4}}, 'expanded': 17}}
+recovered_plan True {'chosen': 'semantic_plan', 'result': {'status': 'predicted_goal', 'actions': [['a', 'tal2', 'b']], 'predicted': {'a': {'mur': 11, 'pel': 3}, 'b': {'mur': 4, 'pel': 9}, 'c': {'mur': 2, 'pel': 4}}, 'expanded': 5}}
+shift_before_detection {'correct': 1, 'wrong': 47, 'abstained': 0}
+shift_after_detection {'correct': 0, 'wrong': 0, 'abstained': 48}
+contradiction {'verb': 'tal', 'consistent': False, 'prediction': {'a': {'mur': 11, 'pel': 3}, 'b': {'mur': 11, 'pel': 9}, 'c': {'mur': 2, 'pel': 4}}, 'observed': {'a': {'mur': 11, 'pel': 3}, 'b': {'mur': 4, 'pel': 9}, 'c': {'mur': 2, 'pel': 4}}, 'withdrawn': ['tal']}
+recovery audited {'correct': 48, 'wrong': 0, 'abstained': 0}
+self {'exploration': {'inquiries': 0, 'validated': 0, 'gaps': {}, 'active_macros': 0, 'limitation': 'finite candidate space; audit is evidence, not independent certification'}, 'sally_native': {'measure_count': 0, 'measures': []}, 'cross_mechanism_inquiries': 0, 'cross_mechanism_promotions': 0, 'program_induction_attempts': 0, 'program_promotions': 0, 'program_active_skills': 0, 'tool_induction_attempts': 0, 'tool_promotions': 0, 'web_research_sessions': 0, 'web_evidence_sessions': 0, 'semantic_lexemes': 4, 'semantic_promotions': 3, 'weakest_scope': None}
+open_ended {'chosen': 'general', 'result': {'status': 'unsupported', 'reason': 'outside controlled language grammar'}}

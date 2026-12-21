@@ -1,0 +1,715 @@
+{
+  "conditional": 119,
+  "leave_out": {
+    "101000": 666.5,
+    "101001": 661.5,
+    "101002": 650.5,
+    "101003": 665.0,
+    "101004": 699.75,
+    "101005": 666.5,
+    "101006": 689.5,
+    "101007": 676.75,
+    "101008": 679.0,
+    "101009": 631.5,
+    "101010": 669.5,
+    "101011": 657.5
+  },
+  "margin": 728.5,
+  "no_native_agreement": 8,
+  "passed": true,
+  "results": {
+    "blind": {
+      "active": {
+        "calls_0": 144,
+        "calls_1": 6,
+        "calls_2": 714,
+        "cases": 864,
+        "contradictions": 0,
+        "correct": 4142,
+        "held": 2770,
+        "loss": 3128.5,
+        "probes": 1434,
+        "wrong": 0
+      },
+      "first": {
+        "calls_0": 144,
+        "calls_2": 720,
+        "cases": 864,
+        "contradictions": 0,
+        "correct": 2842,
+        "held": 4070,
+        "loss": 4430.0,
+        "probes": 1440,
+        "wrong": 0
+      },
+      "greedy": {
+        "calls_0": 144,
+        "calls_1": 16,
+        "calls_2": 704,
+        "cases": 864,
+        "contradictions": 0,
+        "correct": 4120,
+        "held": 2792,
+        "loss": 3148.0,
+        "probes": 1424,
+        "wrong": 0
+      },
+      "none": {
+        "calls_0": 864,
+        "cases": 864,
+        "contradictions": 0,
+        "correct": 0,
+        "held": 6912,
+        "loss": 6912.0,
+        "probes": 0,
+        "wrong": 0
+      },
+      "pair": {
+        "calls_0": 144,
+        "calls_2": 720,
+        "cases": 864,
+        "contradictions": 0,
+        "correct": 3766,
+        "held": 3146,
+        "loss": 3506.0,
+        "probes": 1440,
+        "wrong": 0
+      },
+      "random": {
+        "calls_0": 144,
+        "calls_2": 720,
+        "cases": 864,
+        "contradictions": 0,
+        "correct": 2920,
+        "held": 3992,
+        "loss": 4352.0,
+        "probes": 1440,
+        "wrong": 0
+      }
+    },
+    "chain": {
+      "active": {
+        "calls_0": 105,
+        "calls_1": 6,
+        "calls_2": 309,
+        "cases": 420,
+        "contradictions": 0,
+        "correct": 1806,
+        "held": 1554,
+        "loss": 1710.0,
+        "probes": 624,
+        "wrong": 0
+      },
+      "first": {
+        "calls_0": 105,
+        "calls_2": 315,
+        "cases": 420,
+        "contradictions": 0,
+        "correct": 1214,
+        "held": 2146,
+        "loss": 2303.5,
+        "probes": 630,
+        "wrong": 0
+      },
+      "greedy": {
+        "calls_0": 105,
+        "calls_1": 6,
+        "calls_2": 309,
+        "cases": 420,
+        "contradictions": 0,
+        "correct": 1798,
+        "held": 1562,
+        "loss": 1718.0,
+        "probes": 624,
+        "wrong": 0
+      },
+      "none": {
+        "calls_0": 420,
+        "cases": 420,
+        "contradictions": 0,
+        "correct": 0,
+        "held": 3360,
+        "loss": 3360.0,
+        "probes": 0,
+        "wrong": 0
+      },
+      "pair": {
+        "calls_0": 105,
+        "calls_2": 315,
+        "cases": 420,
+        "contradictions": 0,
+        "correct": 1651,
+        "held": 1709,
+        "loss": 1866.5,
+        "probes": 630,
+        "wrong": 0
+      },
+      "random": {
+        "calls_0": 105,
+        "calls_2": 315,
+        "cases": 420,
+        "contradictions": 0,
+        "correct": 1226,
+        "held": 2134,
+        "loss": 2291.5,
+        "probes": 630,
+        "wrong": 0
+      }
+    },
+    "diffuse": {
+      "active": {
+        "calls_0": 35,
+        "calls_1": 8,
+        "calls_2": 377,
+        "cases": 420,
+        "contradictions": 0,
+        "correct": 2431,
+        "held": 929,
+        "loss": 1119.5,
+        "probes": 762,
+        "wrong": 0
+      },
+      "first": {
+        "calls_0": 35,
+        "calls_2": 385,
+        "cases": 420,
+        "contradictions": 0,
+        "correct": 1607,
+        "held": 1753,
+        "loss": 1945.5,
+        "probes": 770,
+        "wrong": 0
+      },
+      "greedy": {
+        "calls_0": 35,
+        "calls_1": 7,
+        "calls_2": 378,
+        "cases": 420,
+        "contradictions": 0,
+        "correct": 2415,
+        "held": 945,
+        "loss": 1135.75,
+        "probes": 763,
+        "wrong": 0
+      },
+      "none": {
+        "calls_0": 420,
+        "cases": 420,
+        "contradictions": 0,
+        "correct": 0,
+        "held": 3360,
+        "loss": 3360.0,
+        "probes": 0,
+        "wrong": 0
+      },
+      "pair": {
+        "calls_0": 35,
+        "calls_2": 385,
+        "cases": 420,
+        "contradictions": 0,
+        "correct": 2228,
+        "held": 1132,
+        "loss": 1324.5,
+        "probes": 770,
+        "wrong": 0
+      },
+      "random": {
+        "calls_0": 35,
+        "calls_2": 385,
+        "cases": 420,
+        "contradictions": 0,
+        "correct": 1670,
+        "held": 1690,
+        "loss": 1882.5,
+        "probes": 770,
+        "wrong": 0
+      }
+    },
+    "inverted": {
+      "active": {
+        "calls_0": 280,
+        "calls_1": 52,
+        "calls_2": 1348,
+        "cases": 1680,
+        "contradictions": 0,
+        "correct": 1902,
+        "held": 4392,
+        "loss": 47955.0,
+        "probes": 2748,
+        "wrong": 7146
+      },
+      "first": {
+        "calls_0": 280,
+        "calls_2": 1400,
+        "cases": 1680,
+        "contradictions": 463,
+        "correct": 1198,
+        "held": 7949,
+        "loss": 34407.0,
+        "probes": 2800,
+        "wrong": 4293
+      },
+      "greedy": {
+        "calls_0": 280,
+        "calls_1": 102,
+        "calls_2": 1298,
+        "cases": 1680,
+        "contradictions": 0,
+        "correct": 1804,
+        "held": 4369,
+        "loss": 48645.5,
+        "probes": 2698,
+        "wrong": 7267
+      },
+      "none": {
+        "calls_0": 1680,
+        "cases": 1680,
+        "contradictions": 0,
+        "correct": 0,
+        "held": 13440,
+        "loss": 13440.0,
+        "probes": 0,
+        "wrong": 0
+      },
+      "pair": {
+        "calls_0": 280,
+        "calls_1": 8,
+        "calls_2": 1392,
+        "cases": 1680,
+        "contradictions": 484,
+        "correct": 565,
+        "held": 7875,
+        "loss": 38573.0,
+        "probes": 2792,
+        "wrong": 5000
+      },
+      "random": {
+        "calls_0": 280,
+        "calls_2": 1400,
+        "cases": 1680,
+        "contradictions": 457,
+        "correct": 1125,
+        "held": 8168,
+        "loss": 33750.0,
+        "probes": 2800,
+        "wrong": 4147
+      }
+    },
+    "omitted": {
+      "active": {
+        "calls_0": 72,
+        "calls_2": 360,
+        "cases": 432,
+        "contradictions": 0,
+        "correct": 2050,
+        "held": 1090,
+        "loss": 3166.0,
+        "probes": 720,
+        "wrong": 316
+      },
+      "first": {
+        "calls_0": 72,
+        "calls_2": 360,
+        "cases": 432,
+        "contradictions": 0,
+        "correct": 1421,
+        "held": 1840,
+        "loss": 3190.0,
+        "probes": 720,
+        "wrong": 195
+      },
+      "greedy": {
+        "calls_0": 72,
+        "calls_1": 5,
+        "calls_2": 355,
+        "cases": 432,
+        "contradictions": 0,
+        "correct": 2036,
+        "held": 1119,
+        "loss": 3103.75,
+        "probes": 715,
+        "wrong": 301
+      },
+      "none": {
+        "calls_0": 432,
+        "cases": 432,
+        "contradictions": 0,
+        "correct": 0,
+        "held": 3456,
+        "loss": 3456.0,
+        "probes": 0,
+        "wrong": 0
+      },
+      "pair": {
+        "calls_0": 72,
+        "calls_2": 360,
+        "cases": 432,
+        "contradictions": 0,
+        "correct": 1866,
+        "held": 1321,
+        "loss": 3115.0,
+        "probes": 720,
+        "wrong": 269
+      },
+      "random": {
+        "calls_0": 72,
+        "calls_2": 360,
+        "cases": 432,
+        "contradictions": 0,
+        "correct": 1305,
+        "held": 1953,
+        "loss": 3321.0,
+        "probes": 720,
+        "wrong": 198
+      }
+    },
+    "primary": {
+      "active": {
+        "calls_0": 280,
+        "calls_1": 38,
+        "calls_2": 1362,
+        "cases": 1680,
+        "contradictions": 0,
+        "correct": 8741,
+        "held": 4699,
+        "loss": 5389.5,
+        "probes": 2762,
+        "wrong": 0
+      },
+      "first": {
+        "calls_0": 280,
+        "calls_2": 1400,
+        "cases": 1680,
+        "contradictions": 0,
+        "correct": 5877,
+        "held": 7563,
+        "loss": 8263.0,
+        "probes": 2800,
+        "wrong": 0
+      },
+      "greedy": {
+        "calls_0": 280,
+        "calls_1": 58,
+        "calls_2": 1342,
+        "cases": 1680,
+        "contradictions": 0,
+        "correct": 8678,
+        "held": 4762,
+        "loss": 5447.5,
+        "probes": 2742,
+        "wrong": 0
+      },
+      "none": {
+        "calls_0": 1680,
+        "cases": 1680,
+        "contradictions": 0,
+        "correct": 0,
+        "held": 13440,
+        "loss": 13440.0,
+        "probes": 0,
+        "wrong": 0
+      },
+      "pair": {
+        "calls_0": 280,
+        "calls_1": 8,
+        "calls_2": 1392,
+        "cases": 1680,
+        "contradictions": 0,
+        "correct": 8020,
+        "held": 5420,
+        "loss": 6118.0,
+        "probes": 2792,
+        "wrong": 0
+      },
+      "random": {
+        "calls_0": 280,
+        "calls_2": 1400,
+        "cases": 1680,
+        "contradictions": 0,
+        "correct": 6026,
+        "held": 7414,
+        "loss": 8114.0,
+        "probes": 2800,
+        "wrong": 0
+      }
+    },
+    "radius": {
+      "active": {
+        "calls_0": 64,
+        "calls_1": 32,
+        "calls_2": 288,
+        "cases": 384,
+        "contradictions": 0,
+        "correct": 2233,
+        "held": 839,
+        "loss": 991.0,
+        "probes": 608,
+        "wrong": 0
+      },
+      "first": {
+        "calls_0": 64,
+        "calls_2": 320,
+        "cases": 384,
+        "contradictions": 0,
+        "correct": 1419,
+        "held": 1653,
+        "loss": 1813.0,
+        "probes": 640,
+        "wrong": 0
+      },
+      "greedy": {
+        "calls_0": 64,
+        "calls_1": 37,
+        "calls_2": 283,
+        "cases": 384,
+        "contradictions": 0,
+        "correct": 2221,
+        "held": 851,
+        "loss": 1001.75,
+        "probes": 603,
+        "wrong": 0
+      },
+      "none": {
+        "calls_0": 384,
+        "cases": 384,
+        "contradictions": 0,
+        "correct": 0,
+        "held": 3072,
+        "loss": 3072.0,
+        "probes": 0,
+        "wrong": 0
+      },
+      "pair": {
+        "calls_0": 64,
+        "calls_1": 8,
+        "calls_2": 312,
+        "cases": 384,
+        "contradictions": 0,
+        "correct": 2119,
+        "held": 953,
+        "loss": 1111.0,
+        "probes": 632,
+        "wrong": 0
+      },
+      "random": {
+        "calls_0": 64,
+        "calls_2": 320,
+        "cases": 384,
+        "contradictions": 0,
+        "correct": 1603,
+        "held": 1469,
+        "loss": 1629.0,
+        "probes": 640,
+        "wrong": 0
+      }
+    },
+    "relations": {
+      "active": {
+        "calls_0": 35,
+        "calls_1": 13,
+        "calls_2": 372,
+        "cases": 420,
+        "contradictions": 0,
+        "correct": 2488,
+        "held": 872,
+        "loss": 1061.25,
+        "probes": 757,
+        "wrong": 0
+      },
+      "first": {
+        "calls_0": 35,
+        "calls_2": 385,
+        "cases": 420,
+        "contradictions": 0,
+        "correct": 1729,
+        "held": 1631,
+        "loss": 1823.5,
+        "probes": 770,
+        "wrong": 0
+      },
+      "greedy": {
+        "calls_0": 35,
+        "calls_1": 25,
+        "calls_2": 360,
+        "cases": 420,
+        "contradictions": 0,
+        "correct": 2469,
+        "held": 891,
+        "loss": 1077.25,
+        "probes": 745,
+        "wrong": 0
+      },
+      "none": {
+        "calls_0": 420,
+        "cases": 420,
+        "contradictions": 0,
+        "correct": 0,
+        "held": 3360,
+        "loss": 3360.0,
+        "probes": 0,
+        "wrong": 0
+      },
+      "pair": {
+        "calls_0": 35,
+        "calls_2": 385,
+        "cases": 420,
+        "contradictions": 0,
+        "correct": 2306,
+        "held": 1054,
+        "loss": 1246.5,
+        "probes": 770,
+        "wrong": 0
+      },
+      "random": {
+        "calls_0": 35,
+        "calls_2": 385,
+        "cases": 420,
+        "contradictions": 0,
+        "correct": 1748,
+        "held": 1612,
+        "loss": 1804.5,
+        "probes": 770,
+        "wrong": 0
+      }
+    },
+    "shell": {
+      "active": {
+        "calls_0": 105,
+        "calls_1": 11,
+        "calls_2": 304,
+        "cases": 420,
+        "contradictions": 0,
+        "correct": 2016,
+        "held": 1344,
+        "loss": 1498.75,
+        "probes": 619,
+        "wrong": 0
+      },
+      "first": {
+        "calls_0": 105,
+        "calls_2": 315,
+        "cases": 420,
+        "contradictions": 0,
+        "correct": 1327,
+        "held": 2033,
+        "loss": 2190.5,
+        "probes": 630,
+        "wrong": 0
+      },
+      "greedy": {
+        "calls_0": 105,
+        "calls_1": 20,
+        "calls_2": 295,
+        "cases": 420,
+        "contradictions": 0,
+        "correct": 1996,
+        "held": 1364,
+        "loss": 1516.5,
+        "probes": 610,
+        "wrong": 0
+      },
+      "none": {
+        "calls_0": 420,
+        "cases": 420,
+        "contradictions": 0,
+        "correct": 0,
+        "held": 3360,
+        "loss": 3360.0,
+        "probes": 0,
+        "wrong": 0
+      },
+      "pair": {
+        "calls_0": 105,
+        "calls_1": 8,
+        "calls_2": 307,
+        "cases": 420,
+        "contradictions": 0,
+        "correct": 1835,
+        "held": 1525,
+        "loss": 1680.5,
+        "probes": 622,
+        "wrong": 0
+      },
+      "random": {
+        "calls_0": 105,
+        "calls_2": 315,
+        "cases": 420,
+        "contradictions": 0,
+        "correct": 1382,
+        "held": 1978,
+        "loss": 2135.5,
+        "probes": 630,
+        "wrong": 0
+      }
+    },
+    "threshold": {
+      "active": {
+        "calls_0": 72,
+        "calls_2": 360,
+        "cases": 432,
+        "contradictions": 0,
+        "correct": 2366,
+        "held": 1090,
+        "loss": 1270.0,
+        "probes": 720,
+        "wrong": 0
+      },
+      "first": {
+        "calls_0": 72,
+        "calls_2": 360,
+        "cases": 432,
+        "contradictions": 0,
+        "correct": 1616,
+        "held": 1840,
+        "loss": 2020.0,
+        "probes": 720,
+        "wrong": 0
+      },
+      "greedy": {
+        "calls_0": 72,
+        "calls_1": 5,
+        "calls_2": 355,
+        "cases": 432,
+        "contradictions": 0,
+        "correct": 2337,
+        "held": 1119,
+        "loss": 1297.75,
+        "probes": 715,
+        "wrong": 0
+      },
+      "none": {
+        "calls_0": 432,
+        "cases": 432,
+        "contradictions": 0,
+        "correct": 0,
+        "held": 3456,
+        "loss": 3456.0,
+        "probes": 0,
+        "wrong": 0
+      },
+      "pair": {
+        "calls_0": 72,
+        "calls_2": 360,
+        "cases": 432,
+        "contradictions": 0,
+        "correct": 2135,
+        "held": 1321,
+        "loss": 1501.0,
+        "probes": 720,
+        "wrong": 0
+      },
+      "random": {
+        "calls_0": 72,
+        "calls_2": 360,
+        "cases": 432,
+        "contradictions": 0,
+        "correct": 1503,
+        "held": 1953,
+        "loss": 2133.0,
+        "probes": 720,
+        "wrong": 0
+      }
+    }
+  },
+  "trace_digest": "e3764559c708478a12a8eb1721bdb085d759738d957d80800cc19aec263ff9a3"
+}

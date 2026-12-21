@@ -1,0 +1,32 @@
+{
+  "fresh/combined": {
+    "correct": 382,
+    "held": 74,
+    "loss": 74,
+    "wrong": 0
+  },
+  "fresh/compare": {
+    "different": 0
+  },
+  "fresh/fixed": {
+    "correct": 382,
+    "held": 74,
+    "loss": 74,
+    "wrong": 0
+  },
+  "primary/combined": {
+    "correct": 710,
+    "held": 178,
+    "loss": 214,
+    "wrong": 6
+  },
+  "primary/compare": {
+    "different": 34
+  },
+  "primary/fixed": {
+    "correct": 676,
+    "held": 212,
+    "loss": 248,
+    "wrong": 6
+  }
+}

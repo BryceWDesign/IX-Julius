@@ -1,0 +1,39 @@
+test_agreement_one_origin (test_contract.Contracts.test_agreement_one_origin) ... ok
+test_bad_cost (test_contract.Contracts.test_bad_cost) ... ok
+test_bound_commitment (test_contract.Contracts.test_bound_commitment) ... ok
+test_caps (test_contract.Contracts.test_caps) ... ok
+test_context_bound (test_contract.Contracts.test_context_bound) ... ok
+test_control_has_no_vote (test_contract.Contracts.test_control_has_no_vote) ... ok
+test_costs_shared_once (test_contract.Contracts.test_costs_shared_once) ... ok
+test_distinguish_absence_and_refutation (test_contract.Contracts.test_distinguish_absence_and_refutation) ... ok
+test_duplicate_offer (test_contract.Contracts.test_duplicate_offer) ... ok
+test_duplicate_or_overlap (test_contract.Contracts.test_duplicate_or_overlap) ... ok
+test_exhaustive_binary_policy_logic (test_contract.Contracts.test_exhaustive_binary_policy_logic) ... ok
+test_freeze_before_seal (test_contract.Contracts.test_freeze_before_seal) ... ok
+test_grid_normalization (test_contract.Contracts.test_grid_normalization) ... ok
+test_invalid_outputs (test_contract.Contracts.test_invalid_outputs) ... ok
+test_label_injection (test_contract.Contracts.test_label_injection) ... ok
+test_missing_worker_blocks (test_contract.Contracts.test_missing_worker_blocks) ... ok
+test_probe_denials (test_contract.Contracts.test_probe_denials) ... ok
+test_replayed_decision_tampering (test_contract.Contracts.test_replayed_decision_tampering) ... ok
+test_request_isolation (test_contract.Contracts.test_request_isolation) ... ok
+test_result_wire_format (test_contract.Contracts.test_result_wire_format) ... ok
+test_retirement (test_contract.Contracts.test_retirement) ... ok
+test_shape_validation (test_contract.Contracts.test_shape_validation) ... ok
+test_snapshot (test_contract.Contracts.test_snapshot) ... ok
+test_wrong_arm_ticket (test_contract.Contracts.test_wrong_arm_ticket) ... ok
+test_altered_trace (test_live.LiveTests.test_altered_trace) ... ok
+test_bad_response (test_live.LiveTests.test_bad_response) ... ok
+test_freeze_all_before_audit (test_live.LiveTests.test_freeze_all_before_audit) ... ok
+test_missing_parent (test_live.LiveTests.test_missing_parent) ... ok
+test_single_use (test_live.LiveTests.test_single_use) ... ok
+test_stale_packet (test_live.LiveTests.test_stale_packet) ... ok
+test_target_injection (test_live.LiveTests.test_target_injection) ... ok
+test_timeout_charged (test_live.LiveTests.test_timeout_charged) ... ok
+test_unrecognized_archive (test_live.LiveTests.test_unrecognized_archive) ... ok
+test_worker_crash (test_live.LiveTests.test_worker_crash) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.530s
+
+OK

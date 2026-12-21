@@ -1,0 +1,199 @@
+{
+  "platform": "Linux Python 3.13.5",
+  "scope": "original uploaded v8 checkout, unchanged legacy implementation; combined tests run separately in v9 checkout",
+  "steps": [
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "status": "pass_on_original_and_combined"
+    },
+    {
+      "command": "python -m ix_zero.experiment --trials 2 --out .ixzero-ci-campaign.json",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.validation --trials 2 --out .ixzero-ci-validation.json",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.challenges --out .ixzero-ci-challenges.json",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.discovery_experiment --trials 2",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.discovery_experiment --strict --seed 200 --trials 2",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.discovery_planning --trials 2",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.unified_experiment --trials 2",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.superiority_experiment --trials 2 --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.operator_experiment --trials 2 --seed 9400 --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.strategy_experiment --trials 1 --seed 67000 --mode exact --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.analogy_experiment --trials 2 --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.language_experiment --trials 2 --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.language_demo --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.acce_experiment --trials 2 --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.acce_demo --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.compositional_experiment --trials 2 --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.compositional_demo --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.representation_experiment --trials 2 --seed 185000 --novel --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.representation_demo --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.contextual_experiment --trials 2 --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.contextual_demo --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.developmental_experiment --trials 2 --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.developmental_cli --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.developmental_challenge --trials 2 --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.epistemic_experiment --trials 2 --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.hybrid_experiment --trials 2 --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.continual_experiment --trials 1 --episodes 8 --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.stack_experiment --trials 1 --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.general_experiment --trials 2 --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.research_experiment --trials 2 --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.completion_experiment --trials 2 --seed 271100 --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.revision_experiment --trials 2 --seed 291100 --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.semantic_experiment --trials 2 --seed 351200 --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.semantic_transfer_experiment --trials 2 --seed 361100 --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.inventive_experiment --trials 2 --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.representation_growth_experiment --mode transfer --seed 87 --trials 2 --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.structural_experiment --mode smoke --seed 681000 --trials 1 --check",
+      "status": "pass"
+    },
+    {
+      "command": "python -m ix_zero.structural_probes_experiment --seed 683000 --trials 1 --check",
+      "status": "pass"
+    },
+    {
+      "command": "python tools/reconstruct_v7.py --verify",
+      "status": "pass"
+    },
+    {
+      "command": "python tools/verify_development_evidence.py --replay",
+      "status": "pass"
+    },
+    {
+      "command": "python tools/initiative_campaign.py --check",
+      "status": "pass"
+    },
+    {
+      "command": "python tools/verify_transfer_evidence.py --replay-initial --workers 2",
+      "status": "pass"
+    },
+    {
+      "command": "python tools/transfer_confirmation.py --check --workers 2",
+      "status": "pass"
+    },
+    {
+      "command": "python tools/conditional_campaign.py --check --workers 2",
+      "status": "started_not_finished_at_capture"
+    },
+    {
+      "command": "python tools/reference_campaign.py --check",
+      "status": "not_run_at_capture"
+    },
+    {
+      "command": "python tools/reference_revision_campaign.py --check",
+      "status": "not_run_at_capture"
+    },
+    {
+      "command": "python tools/verify_release.py",
+      "status": "not_run_at_capture"
+    }
+  ],
+  "live_github_actions": "not run"
+}

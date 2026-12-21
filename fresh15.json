@@ -1,0 +1,104 @@
+{
+  "mismatch": {
+    "direct": {
+      "correct": 532,
+      "depth3": 0,
+      "held": 743,
+      "loss": 773,
+      "work": 52960,
+      "wrong": 5
+    },
+    "original": {
+      "correct": 353,
+      "depth3": 14,
+      "held": 922,
+      "loss": 952,
+      "work": 36576,
+      "wrong": 5
+    },
+    "raw": {
+      "correct": 564,
+      "depth3": 0,
+      "held": 711,
+      "loss": 741,
+      "work": 0,
+      "wrong": 5
+    },
+    "recent": {
+      "correct": 257,
+      "depth3": 20,
+      "held": 1018,
+      "loss": 1048,
+      "work": 43030,
+      "wrong": 5
+    }
+  },
+  "ordered": {
+    "direct": {
+      "correct": 683,
+      "depth3": 0,
+      "held": 592,
+      "loss": 622,
+      "work": 52960,
+      "wrong": 5
+    },
+    "original": {
+      "correct": 1152,
+      "depth3": 14,
+      "held": 128,
+      "loss": 128,
+      "work": 36576,
+      "wrong": 0
+    },
+    "raw": {
+      "correct": 564,
+      "depth3": 0,
+      "held": 711,
+      "loss": 741,
+      "work": 0,
+      "wrong": 5
+    },
+    "recent": {
+      "correct": 1248,
+      "depth3": 20,
+      "held": 32,
+      "loss": 32,
+      "work": 43030,
+      "wrong": 0
+    }
+  },
+  "shuffled": {
+    "direct": {
+      "correct": 683,
+      "depth3": 0,
+      "held": 592,
+      "loss": 622,
+      "work": 52960,
+      "wrong": 5
+    },
+    "original": {
+      "correct": 880,
+      "depth3": 3,
+      "held": 400,
+      "loss": 400,
+      "work": 46110,
+      "wrong": 0
+    },
+    "raw": {
+      "correct": 564,
+      "depth3": 0,
+      "held": 711,
+      "loss": 741,
+      "work": 0,
+      "wrong": 5
+    },
+    "recent": {
+      "correct": 928,
+      "depth3": 6,
+      "held": 352,
+      "loss": 352,
+      "work": 47664,
+      "wrong": 0
+    }
+  }
+}

@@ -1,0 +1,3 @@
+Independent audit: {"blind_word_checks": 48, "source_corpora": 96, "source_episodes": 6048, "source_receipts": 18144, "target_episodes": 19200, "target_receipts": 10800, "tools": 480, "validation_episodes": 2400, "validation_receipts": 4290}
+Fresh full campaign replay: byte-identical uncompressed canonical JSON.
+Canonical campaign digest: 8dfca0c3d7d991e4b265ff115ed9a2dc40de8178f593930ede003affc6e1184e

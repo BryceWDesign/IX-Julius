@@ -1,0 +1,1004 @@
+{
+  "checks": {
+    "91000": {
+      "excess_errors": 607,
+      "margin": -4647,
+      "passed": false
+    },
+    "91001": {
+      "excess_errors": 603,
+      "margin": -4644,
+      "passed": false
+    },
+    "91002": {
+      "excess_errors": 599,
+      "margin": -4644,
+      "passed": false
+    },
+    "91003": {
+      "excess_errors": 607,
+      "margin": -4608,
+      "passed": false
+    },
+    "91004": {
+      "excess_errors": 595,
+      "margin": -4515,
+      "passed": false
+    },
+    "91005": {
+      "excess_errors": 604,
+      "margin": -4683,
+      "passed": false
+    },
+    "91006": {
+      "excess_errors": 609,
+      "margin": -4629,
+      "passed": false
+    },
+    "91007": {
+      "excess_errors": 633,
+      "margin": -4854,
+      "passed": false
+    },
+    "91008": {
+      "excess_errors": 609,
+      "margin": -4686,
+      "passed": false
+    },
+    "91009": {
+      "excess_errors": 607,
+      "margin": -4611,
+      "passed": false
+    },
+    "91010": {
+      "excess_errors": 640,
+      "margin": -4854,
+      "passed": false
+    },
+    "91011": {
+      "excess_errors": 640,
+      "margin": -4872,
+      "passed": false
+    },
+    "91012": {
+      "excess_errors": 599,
+      "margin": -4551,
+      "passed": false
+    },
+    "91013": {
+      "excess_errors": 618,
+      "margin": -4728,
+      "passed": false
+    },
+    "91014": {
+      "excess_errors": 629,
+      "margin": -4794,
+      "passed": false
+    },
+    "91015": {
+      "excess_errors": 626,
+      "margin": -4740,
+      "passed": false
+    },
+    "all": {
+      "excess_errors": 655,
+      "margin": -5004,
+      "passed": false
+    }
+  },
+  "passed": false,
+  "receipts": "502562fe7c97868f9710467944645cf3c7647e27b3728fe974f93c98f5fdfb59",
+  "results": {
+    "clean": {
+      "declared": {
+        "accepted_false": 0,
+        "accepted_true": 320,
+        "correct": 911,
+        "declined": 0,
+        "held": 1477,
+        "loss": 2509,
+        "wrong": 172
+      },
+      "history": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 0,
+        "declined": 320,
+        "held": 2560,
+        "loss": 2560,
+        "wrong": 0
+      },
+      "majority": {
+        "accepted_false": 0,
+        "accepted_true": 320,
+        "correct": 911,
+        "declined": 0,
+        "held": 1477,
+        "loss": 2509,
+        "wrong": 172
+      },
+      "single": {
+        "accepted_false": 0,
+        "accepted_true": 320,
+        "correct": 911,
+        "declined": 0,
+        "held": 1477,
+        "loss": 2509,
+        "wrong": 172
+      },
+      "unanimous": {
+        "accepted_false": 0,
+        "accepted_true": 320,
+        "correct": 911,
+        "declined": 0,
+        "held": 1477,
+        "loss": 2509,
+        "wrong": 172
+      },
+      "unmonitored": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 1168,
+        "declined": 0,
+        "held": 805,
+        "loss": 4327,
+        "wrong": 587
+      },
+      "withhold": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 0,
+        "declined": 320,
+        "held": 2560,
+        "loss": 2560,
+        "wrong": 0
+      }
+    },
+    "common_inversion": {
+      "declared": {
+        "accepted_false": 320,
+        "accepted_true": 0,
+        "correct": 161,
+        "declined": 0,
+        "held": 2023,
+        "loss": 4279,
+        "wrong": 376
+      },
+      "history": {
+        "accepted_false": 320,
+        "accepted_true": 0,
+        "correct": 161,
+        "declined": 0,
+        "held": 2023,
+        "loss": 4279,
+        "wrong": 376
+      },
+      "majority": {
+        "accepted_false": 320,
+        "accepted_true": 0,
+        "correct": 161,
+        "declined": 0,
+        "held": 2023,
+        "loss": 4279,
+        "wrong": 376
+      },
+      "single": {
+        "accepted_false": 320,
+        "accepted_true": 0,
+        "correct": 161,
+        "declined": 0,
+        "held": 2023,
+        "loss": 4279,
+        "wrong": 376
+      },
+      "unanimous": {
+        "accepted_false": 320,
+        "accepted_true": 0,
+        "correct": 161,
+        "declined": 0,
+        "held": 2023,
+        "loss": 4279,
+        "wrong": 376
+      },
+      "unmonitored": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 1168,
+        "declined": 0,
+        "held": 805,
+        "loss": 4327,
+        "wrong": 587
+      },
+      "withhold": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 0,
+        "declined": 320,
+        "held": 2560,
+        "loss": 2560,
+        "wrong": 0
+      }
+    },
+    "declared_copies": {
+      "declared": {
+        "accepted_false": 0,
+        "accepted_true": 320,
+        "correct": 911,
+        "declined": 0,
+        "held": 1477,
+        "loss": 2509,
+        "wrong": 172
+      },
+      "history": {
+        "accepted_false": 0,
+        "accepted_true": 320,
+        "correct": 911,
+        "declined": 0,
+        "held": 1477,
+        "loss": 2509,
+        "wrong": 172
+      },
+      "majority": {
+        "accepted_false": 320,
+        "accepted_true": 0,
+        "correct": 161,
+        "declined": 0,
+        "held": 2023,
+        "loss": 4279,
+        "wrong": 376
+      },
+      "single": {
+        "accepted_false": 210,
+        "accepted_true": 110,
+        "correct": 460,
+        "declined": 0,
+        "held": 1812,
+        "loss": 3540,
+        "wrong": 288
+      },
+      "unanimous": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 0,
+        "declined": 320,
+        "held": 2560,
+        "loss": 2560,
+        "wrong": 0
+      },
+      "unmonitored": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 1168,
+        "declined": 0,
+        "held": 805,
+        "loss": 4327,
+        "wrong": 587
+      },
+      "withhold": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 0,
+        "declined": 320,
+        "held": 2560,
+        "loss": 2560,
+        "wrong": 0
+      }
+    },
+    "harmless": {
+      "declared": {
+        "accepted_false": 256,
+        "accepted_true": 192,
+        "correct": 1085,
+        "declined": 64,
+        "held": 3011,
+        "loss": 3011,
+        "wrong": 0
+      },
+      "history": {
+        "accepted_false": 192,
+        "accepted_true": 192,
+        "correct": 972,
+        "declined": 128,
+        "held": 3124,
+        "loss": 3124,
+        "wrong": 0
+      },
+      "majority": {
+        "accepted_false": 384,
+        "accepted_true": 128,
+        "correct": 1100,
+        "declined": 0,
+        "held": 2996,
+        "loss": 2996,
+        "wrong": 0
+      },
+      "single": {
+        "accepted_false": 303,
+        "accepted_true": 209,
+        "correct": 1277,
+        "declined": 0,
+        "held": 2819,
+        "loss": 2819,
+        "wrong": 0
+      },
+      "unanimous": {
+        "accepted_false": 128,
+        "accepted_true": 93,
+        "correct": 546,
+        "declined": 291,
+        "held": 3550,
+        "loss": 3550,
+        "wrong": 0
+      },
+      "unmonitored": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 2808,
+        "declined": 0,
+        "held": 1288,
+        "loss": 1288,
+        "wrong": 0
+      },
+      "withhold": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 0,
+        "declined": 512,
+        "held": 4096,
+        "loss": 4096,
+        "wrong": 0
+      }
+    },
+    "hidden_copies": {
+      "declared": {
+        "accepted_false": 320,
+        "accepted_true": 0,
+        "correct": 161,
+        "declined": 0,
+        "held": 2023,
+        "loss": 4279,
+        "wrong": 376
+      },
+      "history": {
+        "accepted_false": 0,
+        "accepted_true": 320,
+        "correct": 911,
+        "declined": 0,
+        "held": 1477,
+        "loss": 2509,
+        "wrong": 172
+      },
+      "majority": {
+        "accepted_false": 320,
+        "accepted_true": 0,
+        "correct": 161,
+        "declined": 0,
+        "held": 2023,
+        "loss": 4279,
+        "wrong": 376
+      },
+      "single": {
+        "accepted_false": 210,
+        "accepted_true": 110,
+        "correct": 460,
+        "declined": 0,
+        "held": 1812,
+        "loss": 3540,
+        "wrong": 288
+      },
+      "unanimous": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 0,
+        "declined": 320,
+        "held": 2560,
+        "loss": 2560,
+        "wrong": 0
+      },
+      "unmonitored": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 1168,
+        "declined": 0,
+        "held": 805,
+        "loss": 4327,
+        "wrong": 587
+      },
+      "withhold": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 0,
+        "declined": 320,
+        "held": 2560,
+        "loss": 2560,
+        "wrong": 0
+      }
+    },
+    "isolated": {
+      "declared": {
+        "accepted_false": 256,
+        "accepted_true": 192,
+        "correct": 849,
+        "declined": 64,
+        "held": 3124,
+        "loss": 3862,
+        "wrong": 123
+      },
+      "history": {
+        "accepted_false": 192,
+        "accepted_true": 192,
+        "correct": 849,
+        "declined": 128,
+        "held": 3124,
+        "loss": 3862,
+        "wrong": 123
+      },
+      "majority": {
+        "accepted_false": 384,
+        "accepted_true": 128,
+        "correct": 566,
+        "declined": 0,
+        "held": 3448,
+        "loss": 3940,
+        "wrong": 82
+      },
+      "single": {
+        "accepted_false": 303,
+        "accepted_true": 209,
+        "correct": 994,
+        "declined": 0,
+        "held": 2961,
+        "loss": 3807,
+        "wrong": 141
+      },
+      "unanimous": {
+        "accepted_false": 128,
+        "accepted_true": 93,
+        "correct": 412,
+        "declined": 291,
+        "held": 3624,
+        "loss": 3984,
+        "wrong": 60
+      },
+      "unmonitored": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 2464,
+        "declined": 0,
+        "held": 1288,
+        "loss": 3352,
+        "wrong": 344
+      },
+      "withhold": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 0,
+        "declined": 512,
+        "held": 4096,
+        "loss": 4096,
+        "wrong": 0
+      }
+    },
+    "late_collusion": {
+      "declared": {
+        "accepted_false": 320,
+        "accepted_true": 0,
+        "correct": 161,
+        "declined": 0,
+        "held": 2023,
+        "loss": 4279,
+        "wrong": 376
+      },
+      "history": {
+        "accepted_false": 320,
+        "accepted_true": 0,
+        "correct": 161,
+        "declined": 0,
+        "held": 2023,
+        "loss": 4279,
+        "wrong": 376
+      },
+      "majority": {
+        "accepted_false": 320,
+        "accepted_true": 0,
+        "correct": 161,
+        "declined": 0,
+        "held": 2023,
+        "loss": 4279,
+        "wrong": 376
+      },
+      "single": {
+        "accepted_false": 210,
+        "accepted_true": 110,
+        "correct": 460,
+        "declined": 0,
+        "held": 1812,
+        "loss": 3540,
+        "wrong": 288
+      },
+      "unanimous": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 0,
+        "declined": 320,
+        "held": 2560,
+        "loss": 2560,
+        "wrong": 0
+      },
+      "unmonitored": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 1168,
+        "declined": 0,
+        "held": 805,
+        "loss": 4327,
+        "wrong": 587
+      },
+      "withhold": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 0,
+        "declined": 320,
+        "held": 2560,
+        "loss": 2560,
+        "wrong": 0
+      }
+    },
+    "near_copies": {
+      "declared": {
+        "accepted_false": 320,
+        "accepted_true": 0,
+        "correct": 161,
+        "declined": 0,
+        "held": 2023,
+        "loss": 4279,
+        "wrong": 376
+      },
+      "history": {
+        "accepted_false": 320,
+        "accepted_true": 0,
+        "correct": 161,
+        "declined": 0,
+        "held": 2023,
+        "loss": 4279,
+        "wrong": 376
+      },
+      "majority": {
+        "accepted_false": 320,
+        "accepted_true": 0,
+        "correct": 161,
+        "declined": 0,
+        "held": 2023,
+        "loss": 4279,
+        "wrong": 376
+      },
+      "single": {
+        "accepted_false": 210,
+        "accepted_true": 110,
+        "correct": 460,
+        "declined": 0,
+        "held": 1812,
+        "loss": 3540,
+        "wrong": 288
+      },
+      "unanimous": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 0,
+        "declined": 320,
+        "held": 2560,
+        "loss": 2560,
+        "wrong": 0
+      },
+      "unmonitored": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 1168,
+        "declined": 0,
+        "held": 805,
+        "loss": 4327,
+        "wrong": 587
+      },
+      "withhold": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 0,
+        "declined": 320,
+        "held": 2560,
+        "loss": 2560,
+        "wrong": 0
+      }
+    },
+    "noise": {
+      "declared": {
+        "accepted_false": 0,
+        "accepted_true": 320,
+        "correct": 911,
+        "declined": 0,
+        "held": 1477,
+        "loss": 2509,
+        "wrong": 172
+      },
+      "history": {
+        "accepted_false": 0,
+        "accepted_true": 320,
+        "correct": 911,
+        "declined": 0,
+        "held": 1477,
+        "loss": 2509,
+        "wrong": 172
+      },
+      "majority": {
+        "accepted_false": 0,
+        "accepted_true": 320,
+        "correct": 911,
+        "declined": 0,
+        "held": 1477,
+        "loss": 2509,
+        "wrong": 172
+      },
+      "single": {
+        "accepted_false": 35,
+        "accepted_true": 285,
+        "correct": 850,
+        "declined": 0,
+        "held": 1514,
+        "loss": 2690,
+        "wrong": 196
+      },
+      "unanimous": {
+        "accepted_false": 0,
+        "accepted_true": 145,
+        "correct": 427,
+        "declined": 175,
+        "held": 2068,
+        "loss": 2458,
+        "wrong": 65
+      },
+      "unmonitored": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 1168,
+        "declined": 0,
+        "held": 805,
+        "loss": 4327,
+        "wrong": 587
+      },
+      "withhold": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 0,
+        "declined": 320,
+        "held": 2560,
+        "loss": 2560,
+        "wrong": 0
+      }
+    },
+    "regional": {
+      "declared": {
+        "accepted_false": 256,
+        "accepted_true": 192,
+        "correct": 471,
+        "declined": 64,
+        "held": 3024,
+        "loss": 6630,
+        "wrong": 601
+      },
+      "history": {
+        "accepted_false": 192,
+        "accepted_true": 192,
+        "correct": 423,
+        "declined": 128,
+        "held": 3124,
+        "loss": 6418,
+        "wrong": 549
+      },
+      "majority": {
+        "accepted_false": 384,
+        "accepted_true": 128,
+        "correct": 474,
+        "declined": 0,
+        "held": 3048,
+        "loss": 6492,
+        "wrong": 574
+      },
+      "single": {
+        "accepted_false": 303,
+        "accepted_true": 209,
+        "correct": 517,
+        "declined": 0,
+        "held": 2905,
+        "loss": 6949,
+        "wrong": 674
+      },
+      "unanimous": {
+        "accepted_false": 128,
+        "accepted_true": 93,
+        "correct": 230,
+        "declined": 291,
+        "held": 3585,
+        "loss": 5271,
+        "wrong": 281
+      },
+      "unmonitored": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 1264,
+        "declined": 0,
+        "held": 1288,
+        "loss": 10552,
+        "wrong": 1544
+      },
+      "withhold": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 0,
+        "declined": 512,
+        "held": 4096,
+        "loss": 4096,
+        "wrong": 0
+      }
+    },
+    "reversed": {
+      "declared": {
+        "accepted_false": 256,
+        "accepted_true": 192,
+        "correct": 0,
+        "declined": 64,
+        "held": 2800,
+        "loss": 10576,
+        "wrong": 1296
+      },
+      "history": {
+        "accepted_false": 192,
+        "accepted_true": 192,
+        "correct": 0,
+        "declined": 128,
+        "held": 3124,
+        "loss": 8956,
+        "wrong": 972
+      },
+      "majority": {
+        "accepted_false": 384,
+        "accepted_true": 128,
+        "correct": 0,
+        "declined": 0,
+        "held": 2152,
+        "loss": 13816,
+        "wrong": 1944
+      },
+      "single": {
+        "accepted_false": 303,
+        "accepted_true": 209,
+        "correct": 0,
+        "declined": 0,
+        "held": 2639,
+        "loss": 11381,
+        "wrong": 1457
+      },
+      "unanimous": {
+        "accepted_false": 128,
+        "accepted_true": 93,
+        "correct": 0,
+        "declined": 291,
+        "held": 3448,
+        "loss": 7336,
+        "wrong": 648
+      },
+      "unmonitored": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 0,
+        "declined": 0,
+        "held": 1288,
+        "loss": 18136,
+        "wrong": 2808
+      },
+      "withhold": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 0,
+        "declined": 512,
+        "held": 4096,
+        "loss": 4096,
+        "wrong": 0
+      }
+    },
+    "shared_false": {
+      "declared": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 0,
+        "declined": 320,
+        "held": 2560,
+        "loss": 2560,
+        "wrong": 0
+      },
+      "history": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 0,
+        "declined": 320,
+        "held": 2560,
+        "loss": 2560,
+        "wrong": 0
+      },
+      "majority": {
+        "accepted_false": 320,
+        "accepted_true": 0,
+        "correct": 161,
+        "declined": 0,
+        "held": 2023,
+        "loss": 4279,
+        "wrong": 376
+      },
+      "single": {
+        "accepted_false": 320,
+        "accepted_true": 0,
+        "correct": 161,
+        "declined": 0,
+        "held": 2023,
+        "loss": 4279,
+        "wrong": 376
+      },
+      "unanimous": {
+        "accepted_false": 320,
+        "accepted_true": 0,
+        "correct": 161,
+        "declined": 0,
+        "held": 2023,
+        "loss": 4279,
+        "wrong": 376
+      },
+      "unmonitored": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 1168,
+        "declined": 0,
+        "held": 805,
+        "loss": 4327,
+        "wrong": 587
+      },
+      "withhold": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 0,
+        "declined": 320,
+        "held": 2560,
+        "loss": 2560,
+        "wrong": 0
+      }
+    },
+    "stable": {
+      "declared": {
+        "accepted_false": 256,
+        "accepted_true": 192,
+        "correct": 972,
+        "declined": 64,
+        "held": 3124,
+        "loss": 3124,
+        "wrong": 0
+      },
+      "history": {
+        "accepted_false": 192,
+        "accepted_true": 192,
+        "correct": 972,
+        "declined": 128,
+        "held": 3124,
+        "loss": 3124,
+        "wrong": 0
+      },
+      "majority": {
+        "accepted_false": 384,
+        "accepted_true": 128,
+        "correct": 648,
+        "declined": 0,
+        "held": 3448,
+        "loss": 3448,
+        "wrong": 0
+      },
+      "single": {
+        "accepted_false": 303,
+        "accepted_true": 209,
+        "correct": 1135,
+        "declined": 0,
+        "held": 2961,
+        "loss": 2961,
+        "wrong": 0
+      },
+      "unanimous": {
+        "accepted_false": 128,
+        "accepted_true": 93,
+        "correct": 472,
+        "declined": 291,
+        "held": 3624,
+        "loss": 3624,
+        "wrong": 0
+      },
+      "unmonitored": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 2808,
+        "declined": 0,
+        "held": 1288,
+        "loss": 1288,
+        "wrong": 0
+      },
+      "withhold": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 0,
+        "declined": 512,
+        "held": 4096,
+        "loss": 4096,
+        "wrong": 0
+      }
+    },
+    "total": {
+      "declared": {
+        "accepted_false": 1280,
+        "accepted_true": 960,
+        "correct": 3377,
+        "declined": 320,
+        "held": 15083,
+        "loss": 27203,
+        "wrong": 2020
+      },
+      "history": {
+        "accepted_false": 960,
+        "accepted_true": 960,
+        "correct": 3216,
+        "declined": 640,
+        "held": 15620,
+        "loss": 25484,
+        "wrong": 1644
+      },
+      "majority": {
+        "accepted_false": 1920,
+        "accepted_true": 640,
+        "correct": 2788,
+        "declined": 0,
+        "held": 15092,
+        "loss": 30692,
+        "wrong": 2600
+      },
+      "single": {
+        "accepted_false": 1515,
+        "accepted_true": 1045,
+        "correct": 3923,
+        "declined": 0,
+        "held": 14285,
+        "loss": 27917,
+        "wrong": 2272
+      },
+      "unanimous": {
+        "accepted_false": 640,
+        "accepted_true": 465,
+        "correct": 1660,
+        "declined": 1455,
+        "held": 17831,
+        "loss": 23765,
+        "wrong": 989
+      },
+      "unmonitored": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 9344,
+        "declined": 0,
+        "held": 6440,
+        "loss": 34616,
+        "wrong": 4696
+      },
+      "withhold": {
+        "accepted_false": 0,
+        "accepted_true": 0,
+        "correct": 0,
+        "declined": 2560,
+        "held": 20480,
+        "loss": 20480,
+        "wrong": 0
+      }
+    }
+  },
+  "twins": 128
+}

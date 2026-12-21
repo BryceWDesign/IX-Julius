@@ -1,0 +1,3 @@
+# Single-error sensitivity
+
+After the primary study, extend the candidate set to all functions with at most one mismatch across training and replies. Use the same score and four-query ceiling. Compare exact and tolerant directed and balanced strategies on 32 new seeds 242000 through 242031. Test clean and single corrupted label versions of all four supported families, plus parity of four coordinates and an invisible change. This is a sensitivity test using the same generator. The original source is preserved under curiosity_original.py. Its hash is unchanged and its file path in the manifest has been updated.

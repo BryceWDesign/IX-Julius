@@ -1,0 +1,1 @@
+{"command": "python -m ix_zero.superiority_experiment --trials 2 --check", "exit": 0, "seconds": 13.755}

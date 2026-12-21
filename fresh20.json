@@ -1,0 +1,482 @@
+{
+  "all/combined": {
+    "correct": 382,
+    "held": 74,
+    "loss": 74,
+    "wrong": 0
+  },
+  "all/direct": {
+    "correct": 250,
+    "held": 206,
+    "loss": 206,
+    "wrong": 0
+  },
+  "all/julius": {
+    "correct": 316,
+    "held": 140,
+    "loss": 140,
+    "wrong": 0
+  },
+  "all/vincent": {
+    "correct": 202,
+    "held": 254,
+    "loss": 254,
+    "wrong": 0
+  },
+  "all/zero": {
+    "correct": 148,
+    "held": 308,
+    "loss": 308,
+    "wrong": 0
+  },
+  "bits/and/combined": {
+    "correct": 48,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "bits/and/direct": {
+    "correct": 48,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "bits/and/julius": {
+    "correct": 48,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "bits/and/vincent": {
+    "correct": 0,
+    "held": 48,
+    "loss": 48,
+    "wrong": 0
+  },
+  "bits/and/zero": {
+    "correct": 48,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "bits/combined": {
+    "correct": 184,
+    "held": 8,
+    "loss": 8,
+    "wrong": 0
+  },
+  "bits/direct": {
+    "correct": 184,
+    "held": 8,
+    "loss": 8,
+    "wrong": 0
+  },
+  "bits/julius": {
+    "correct": 118,
+    "held": 74,
+    "loss": 74,
+    "wrong": 0
+  },
+  "bits/nested/combined": {
+    "correct": 40,
+    "held": 8,
+    "loss": 8,
+    "wrong": 0
+  },
+  "bits/nested/direct": {
+    "correct": 40,
+    "held": 8,
+    "loss": 8,
+    "wrong": 0
+  },
+  "bits/nested/julius": {
+    "correct": 22,
+    "held": 26,
+    "loss": 26,
+    "wrong": 0
+  },
+  "bits/nested/vincent": {
+    "correct": 22,
+    "held": 26,
+    "loss": 26,
+    "wrong": 0
+  },
+  "bits/nested/zero": {
+    "correct": 0,
+    "held": 48,
+    "loss": 48,
+    "wrong": 0
+  },
+  "bits/pair_equal/combined": {
+    "correct": 48,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "bits/pair_equal/direct": {
+    "correct": 48,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "bits/pair_equal/julius": {
+    "correct": 48,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "bits/pair_equal/vincent": {
+    "correct": 0,
+    "held": 48,
+    "loss": 48,
+    "wrong": 0
+  },
+  "bits/pair_equal/zero": {
+    "correct": 48,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "bits/parity3/combined": {
+    "correct": 48,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "bits/parity3/direct": {
+    "correct": 48,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "bits/parity3/julius": {
+    "correct": 0,
+    "held": 48,
+    "loss": 48,
+    "wrong": 0
+  },
+  "bits/parity3/vincent": {
+    "correct": 0,
+    "held": 48,
+    "loss": 48,
+    "wrong": 0
+  },
+  "bits/parity3/zero": {
+    "correct": 0,
+    "held": 48,
+    "loss": 48,
+    "wrong": 0
+  },
+  "bits/vincent": {
+    "correct": 22,
+    "held": 170,
+    "loss": 170,
+    "wrong": 0
+  },
+  "bits/zero": {
+    "correct": 96,
+    "held": 96,
+    "loss": 96,
+    "wrong": 0
+  },
+  "grids/combined": {
+    "correct": 54,
+    "held": 18,
+    "loss": 18,
+    "wrong": 0
+  },
+  "grids/direct": {
+    "correct": 18,
+    "held": 54,
+    "loss": 54,
+    "wrong": 0
+  },
+  "grids/half_turn/combined": {
+    "correct": 18,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "grids/half_turn/direct": {
+    "correct": 0,
+    "held": 18,
+    "loss": 18,
+    "wrong": 0
+  },
+  "grids/half_turn/julius": {
+    "correct": 18,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "grids/half_turn/vincent": {
+    "correct": 18,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "grids/half_turn/zero": {
+    "correct": 18,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "grids/julius": {
+    "correct": 54,
+    "held": 18,
+    "loss": 18,
+    "wrong": 0
+  },
+  "grids/last/combined": {
+    "correct": 18,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "grids/last/direct": {
+    "correct": 18,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "grids/last/julius": {
+    "correct": 18,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "grids/last/vincent": {
+    "correct": 0,
+    "held": 18,
+    "loss": 18,
+    "wrong": 0
+  },
+  "grids/last/zero": {
+    "correct": 18,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "grids/mirror/combined": {
+    "correct": 18,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "grids/mirror/direct": {
+    "correct": 0,
+    "held": 18,
+    "loss": 18,
+    "wrong": 0
+  },
+  "grids/mirror/julius": {
+    "correct": 18,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "grids/mirror/vincent": {
+    "correct": 18,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "grids/mirror/zero": {
+    "correct": 0,
+    "held": 18,
+    "loss": 18,
+    "wrong": 0
+  },
+  "grids/row_cycle/combined": {
+    "correct": 0,
+    "held": 18,
+    "loss": 18,
+    "wrong": 0
+  },
+  "grids/row_cycle/direct": {
+    "correct": 0,
+    "held": 18,
+    "loss": 18,
+    "wrong": 0
+  },
+  "grids/row_cycle/julius": {
+    "correct": 0,
+    "held": 18,
+    "loss": 18,
+    "wrong": 0
+  },
+  "grids/row_cycle/vincent": {
+    "correct": 0,
+    "held": 18,
+    "loss": 18,
+    "wrong": 0
+  },
+  "grids/row_cycle/zero": {
+    "correct": 0,
+    "held": 18,
+    "loss": 18,
+    "wrong": 0
+  },
+  "grids/vincent": {
+    "correct": 36,
+    "held": 36,
+    "loss": 36,
+    "wrong": 0
+  },
+  "grids/zero": {
+    "correct": 36,
+    "held": 36,
+    "loss": 36,
+    "wrong": 0
+  },
+  "numbers/combined": {
+    "correct": 144,
+    "held": 48,
+    "loss": 48,
+    "wrong": 0
+  },
+  "numbers/direct": {
+    "correct": 48,
+    "held": 144,
+    "loss": 144,
+    "wrong": 0
+  },
+  "numbers/ends/combined": {
+    "correct": 48,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "numbers/ends/direct": {
+    "correct": 0,
+    "held": 48,
+    "loss": 48,
+    "wrong": 0
+  },
+  "numbers/ends/julius": {
+    "correct": 48,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "numbers/ends/vincent": {
+    "correct": 48,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "numbers/ends/zero": {
+    "correct": 0,
+    "held": 48,
+    "loss": 48,
+    "wrong": 0
+  },
+  "numbers/julius": {
+    "correct": 144,
+    "held": 48,
+    "loss": 48,
+    "wrong": 0
+  },
+  "numbers/minimum/combined": {
+    "correct": 48,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "numbers/minimum/direct": {
+    "correct": 48,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "numbers/minimum/julius": {
+    "correct": 48,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "numbers/minimum/vincent": {
+    "correct": 48,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "numbers/minimum/zero": {
+    "correct": 16,
+    "held": 32,
+    "loss": 32,
+    "wrong": 0
+  },
+  "numbers/product_sum/combined": {
+    "correct": 48,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "numbers/product_sum/direct": {
+    "correct": 0,
+    "held": 48,
+    "loss": 48,
+    "wrong": 0
+  },
+  "numbers/product_sum/julius": {
+    "correct": 48,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "numbers/product_sum/vincent": {
+    "correct": 48,
+    "held": 0,
+    "loss": 0,
+    "wrong": 0
+  },
+  "numbers/product_sum/zero": {
+    "correct": 0,
+    "held": 48,
+    "loss": 48,
+    "wrong": 0
+  },
+  "numbers/squares/combined": {
+    "correct": 0,
+    "held": 48,
+    "loss": 48,
+    "wrong": 0
+  },
+  "numbers/squares/direct": {
+    "correct": 0,
+    "held": 48,
+    "loss": 48,
+    "wrong": 0
+  },
+  "numbers/squares/julius": {
+    "correct": 0,
+    "held": 48,
+    "loss": 48,
+    "wrong": 0
+  },
+  "numbers/squares/vincent": {
+    "correct": 0,
+    "held": 48,
+    "loss": 48,
+    "wrong": 0
+  },
+  "numbers/squares/zero": {
+    "correct": 0,
+    "held": 48,
+    "loss": 48,
+    "wrong": 0
+  },
+  "numbers/vincent": {
+    "correct": 144,
+    "held": 48,
+    "loss": 48,
+    "wrong": 0
+  },
+  "numbers/zero": {
+    "correct": 16,
+    "held": 176,
+    "loss": 176,
+    "wrong": 0
+  }
+}

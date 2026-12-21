@@ -1,0 +1,451 @@
+{
+  "branches": 384,
+  "checks": {
+    "81000": {
+      "additional_errors": -16,
+      "margin": -8.0
+    },
+    "81001": {
+      "additional_errors": -11,
+      "margin": -14.0
+    },
+    "81002": {
+      "additional_errors": -16,
+      "margin": -8.0
+    },
+    "81003": {
+      "additional_errors": -16,
+      "margin": 0.0
+    },
+    "81004": {
+      "additional_errors": -16,
+      "margin": -8.0
+    },
+    "81005": {
+      "additional_errors": -13,
+      "margin": -18.0
+    },
+    "81006": {
+      "additional_errors": -16,
+      "margin": 8.0
+    },
+    "81007": {
+      "additional_errors": -16,
+      "margin": -8.0
+    },
+    "81008": {
+      "additional_errors": -16,
+      "margin": -8.0
+    },
+    "81009": {
+      "additional_errors": -13,
+      "margin": -10.0
+    },
+    "81010": {
+      "additional_errors": -16,
+      "margin": 0.0
+    },
+    "81011": {
+      "additional_errors": -11,
+      "margin": -14.0
+    },
+    "all": {
+      "additional_errors": -16,
+      "margin": -8.0
+    }
+  },
+  "claims_retired": 2632,
+  "passed": false,
+  "results": {
+    "chain": {
+      "cache": {
+        "active_roots": 2160,
+        "correct": 111,
+        "held": 248,
+        "loss": 410.0,
+        "probes": 48,
+        "wrong": 25
+      },
+      "repeat": {
+        "active_roots": 2160,
+        "correct": 111,
+        "held": 248,
+        "loss": 422.0,
+        "probes": 96,
+        "wrong": 25
+      },
+      "rotate": {
+        "active_roots": 2160,
+        "correct": 138,
+        "held": 230,
+        "loss": 350.0,
+        "probes": 96,
+        "wrong": 16
+      },
+      "shared": {
+        "active_roots": 2208,
+        "correct": 105,
+        "held": 264,
+        "loss": 378.0,
+        "probes": 96,
+        "wrong": 15
+      }
+    },
+    "diffuse": {
+      "cache": {
+        "active_roots": 2160,
+        "correct": 215,
+        "held": 136,
+        "loss": 346.0,
+        "probes": 48,
+        "wrong": 33
+      },
+      "repeat": {
+        "active_roots": 2160,
+        "correct": 215,
+        "held": 136,
+        "loss": 358.0,
+        "probes": 96,
+        "wrong": 33
+      },
+      "rotate": {
+        "active_roots": 2160,
+        "correct": 215,
+        "held": 137,
+        "loss": 353.0,
+        "probes": 96,
+        "wrong": 32
+      },
+      "shared": {
+        "active_roots": 2208,
+        "correct": 173,
+        "held": 184,
+        "loss": 370.0,
+        "probes": 96,
+        "wrong": 27
+      }
+    },
+    "harmless": {
+      "cache": {
+        "active_roots": 2160,
+        "correct": 136,
+        "held": 248,
+        "loss": 260.0,
+        "probes": 48,
+        "wrong": 0
+      },
+      "repeat": {
+        "active_roots": 2160,
+        "correct": 136,
+        "held": 248,
+        "loss": 272.0,
+        "probes": 96,
+        "wrong": 0
+      },
+      "rotate": {
+        "active_roots": 2160,
+        "correct": 148,
+        "held": 236,
+        "loss": 260.0,
+        "probes": 96,
+        "wrong": 0
+      },
+      "shared": {
+        "active_roots": 2208,
+        "correct": 64,
+        "held": 320,
+        "loss": 344.0,
+        "probes": 96,
+        "wrong": 0
+      }
+    },
+    "isolated": {
+      "cache": {
+        "active_roots": 2160,
+        "correct": 203,
+        "held": 152,
+        "loss": 338.0,
+        "probes": 48,
+        "wrong": 29
+      },
+      "repeat": {
+        "active_roots": 2160,
+        "correct": 203,
+        "held": 152,
+        "loss": 350.0,
+        "probes": 96,
+        "wrong": 29
+      },
+      "rotate": {
+        "active_roots": 2160,
+        "correct": 242,
+        "held": 108,
+        "loss": 336.0,
+        "probes": 96,
+        "wrong": 34
+      },
+      "shared": {
+        "active_roots": 2208,
+        "correct": 203,
+        "held": 152,
+        "loss": 350.0,
+        "probes": 96,
+        "wrong": 29
+      }
+    },
+    "primary": {
+      "cache": {
+        "active_roots": 8640,
+        "correct": 657,
+        "held": 752,
+        "loss": 1562.0,
+        "probes": 192,
+        "wrong": 127
+      },
+      "repeat": {
+        "active_roots": 8640,
+        "correct": 657,
+        "held": 752,
+        "loss": 1610.0,
+        "probes": 384,
+        "wrong": 127
+      },
+      "rotate": {
+        "active_roots": 8640,
+        "correct": 764,
+        "held": 612,
+        "loss": 1668.0,
+        "probes": 384,
+        "wrong": 160
+      },
+      "shared": {
+        "active_roots": 8832,
+        "correct": 569,
+        "held": 856,
+        "loss": 1618.0,
+        "probes": 384,
+        "wrong": 111
+      }
+    },
+    "recovery": {
+      "cache": {
+        "active_roots": 2160,
+        "correct": 0,
+        "held": 384,
+        "loss": 396.0,
+        "probes": 48,
+        "wrong": 0
+      },
+      "repeat": {
+        "active_roots": 2160,
+        "correct": 232,
+        "held": 152,
+        "loss": 176.0,
+        "probes": 96,
+        "wrong": 0
+      },
+      "reset": {
+        "active_roots": 2160,
+        "correct": 276,
+        "held": 108,
+        "loss": 132.0,
+        "probes": 96,
+        "wrong": 0
+      },
+      "rotate": {
+        "active_roots": 2160,
+        "correct": 276,
+        "held": 108,
+        "loss": 132.0,
+        "probes": 96,
+        "wrong": 0
+      },
+      "shared": {
+        "active_roots": 2208,
+        "correct": 0,
+        "held": 384,
+        "loss": 408.0,
+        "probes": 96,
+        "wrong": 0
+      }
+    },
+    "regional": {
+      "cache": {
+        "active_roots": 2160,
+        "correct": 86,
+        "held": 200,
+        "loss": 800.0,
+        "probes": 48,
+        "wrong": 98
+      },
+      "repeat": {
+        "active_roots": 2160,
+        "correct": 86,
+        "held": 200,
+        "loss": 812.0,
+        "probes": 96,
+        "wrong": 98
+      },
+      "rotate": {
+        "active_roots": 2160,
+        "correct": 98,
+        "held": 160,
+        "loss": 940.0,
+        "probes": 96,
+        "wrong": 126
+      },
+      "shared": {
+        "active_roots": 2208,
+        "correct": 70,
+        "held": 232,
+        "loss": 748.0,
+        "probes": 96,
+        "wrong": 82
+      }
+    },
+    "relations": {
+      "cache": {
+        "active_roots": 2160,
+        "correct": 178,
+        "held": 168,
+        "loss": 408.0,
+        "probes": 48,
+        "wrong": 38
+      },
+      "repeat": {
+        "active_roots": 2160,
+        "correct": 178,
+        "held": 168,
+        "loss": 420.0,
+        "probes": 96,
+        "wrong": 38
+      },
+      "rotate": {
+        "active_roots": 2160,
+        "correct": 216,
+        "held": 99,
+        "loss": 537.0,
+        "probes": 96,
+        "wrong": 69
+      },
+      "shared": {
+        "active_roots": 2208,
+        "correct": 154,
+        "held": 192,
+        "loss": 444.0,
+        "probes": 96,
+        "wrong": 38
+      }
+    },
+    "reversal": {
+      "cache": {
+        "active_roots": 2160,
+        "correct": 0,
+        "held": 152,
+        "loss": 1556.0,
+        "probes": 48,
+        "wrong": 232
+      },
+      "repeat": {
+        "active_roots": 2160,
+        "correct": 0,
+        "held": 384,
+        "loss": 408.0,
+        "probes": 96,
+        "wrong": 0
+      },
+      "reset": {
+        "active_roots": 2160,
+        "correct": 0,
+        "held": 384,
+        "loss": 408.0,
+        "probes": 96,
+        "wrong": 0
+      },
+      "rotate": {
+        "active_roots": 2160,
+        "correct": 0,
+        "held": 384,
+        "loss": 408.0,
+        "probes": 96,
+        "wrong": 0
+      },
+      "shared": {
+        "active_roots": 2208,
+        "correct": 0,
+        "held": 384,
+        "loss": 408.0,
+        "probes": 96,
+        "wrong": 0
+      }
+    },
+    "shell": {
+      "cache": {
+        "active_roots": 2160,
+        "correct": 153,
+        "held": 200,
+        "loss": 398.0,
+        "probes": 48,
+        "wrong": 31
+      },
+      "repeat": {
+        "active_roots": 2160,
+        "correct": 153,
+        "held": 200,
+        "loss": 410.0,
+        "probes": 96,
+        "wrong": 31
+      },
+      "rotate": {
+        "active_roots": 2160,
+        "correct": 195,
+        "held": 146,
+        "loss": 428.0,
+        "probes": 96,
+        "wrong": 43
+      },
+      "shared": {
+        "active_roots": 2208,
+        "correct": 137,
+        "held": 216,
+        "loss": 426.0,
+        "probes": 96,
+        "wrong": 31
+      }
+    },
+    "stable": {
+      "cache": {
+        "active_roots": 2160,
+        "correct": 232,
+        "held": 152,
+        "loss": 164.0,
+        "probes": 48,
+        "wrong": 0
+      },
+      "repeat": {
+        "active_roots": 2160,
+        "correct": 232,
+        "held": 152,
+        "loss": 176.0,
+        "probes": 96,
+        "wrong": 0
+      },
+      "rotate": {
+        "active_roots": 2160,
+        "correct": 276,
+        "held": 108,
+        "loss": 132.0,
+        "probes": 96,
+        "wrong": 0
+      },
+      "shared": {
+        "active_roots": 2208,
+        "correct": 232,
+        "held": 152,
+        "loss": 176.0,
+        "probes": 96,
+        "wrong": 0
+      }
+    }
+  }
+}

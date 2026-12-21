@@ -1,0 +1,3 @@
+# Exploratory hidden-region test
+
+Use 32 new seeds 172000 through 172031. Randomize six coordinates. Base output is the XOR of the first two. Withhold a quarter of the domain defined by two parity constraints on the remaining four coordinates. An alternative law flips just that quarter. Both worlds have identical observable labels. Fit raw native readers on 20 training and four audit labels. Screen on eight additional examples. Test on all 16 withheld points. Measure the shared answers, screened answers and the effect of requiring every two-bit or three-bit projection of a query to occur among all 32 observed inputs. Coverage filters use no labels and operate after screening. This diagnostic is separate from the promotion test.

@@ -1,0 +1,26 @@
+test_audit_required (test_continual_v9.EpisodicTests.test_audit_required) ... ok
+test_context_source_policy_cannot_silently_change (test_continual_v9.EpisodicTests.test_context_source_policy_cannot_silently_change) ... ok
+test_duplicate_and_work_bound (test_continual_v9.EpisodicTests.test_duplicate_and_work_bound) ... ok
+test_duplicate_blob_not_copied (test_continual_v9.EpisodicTests.test_duplicate_blob_not_copied) ... ok
+test_fresh_evidence_required_for_retrieval (test_continual_v9.EpisodicTests.test_fresh_evidence_required_for_retrieval) ... ok
+test_lineage_from_actual_reference_and_local_invalidation (test_continual_v9.EpisodicTests.test_lineage_from_actual_reference_and_local_invalidation) ... ok
+test_recall_replays_original_scope_and_rivals (test_continual_v9.EpisodicTests.test_recall_replays_original_scope_and_rivals) ... ok
+test_rejected_target_does_not_erase_source (test_continual_v9.EpisodicTests.test_rejected_target_does_not_erase_source) ... ok
+test_restore_accepts_alternative_valid_compression (test_continual_v9.EpisodicTests.test_restore_accepts_alternative_valid_compression) ... ok
+test_restore_rejects_changed_parent_and_blob (test_continual_v9.EpisodicTests.test_restore_rejects_changed_parent_and_blob) ... ok
+test_restore_requires_matching_source_policy (test_continual_v9.EpisodicTests.test_restore_requires_matching_source_policy) ... ok
+test_review_with_denial_is_not_refutation (test_continual_v9.EpisodicTests.test_review_with_denial_is_not_refutation) ... ok
+test_scope_of_review (test_continual_v9.EpisodicTests.test_scope_of_review) ... ok
+test_composition_is_constructed_when_simple_features_fail (test_continual_v9.MethodTests.test_composition_is_constructed_when_simple_features_fail) ... ok
+test_denial_not_training_label (test_continual_v9.MethodTests.test_denial_not_training_label) ... ok
+test_forged_frozen_features_rejected (test_continual_v9.MethodTests.test_forged_frozen_features_rejected) ... ok
+test_incomplete_trial_and_changed_epoch_rejected (test_continual_v9.MethodTests.test_incomplete_trial_and_changed_epoch_rejected) ... ok
+test_learning_excludes_unmeasured_targets (test_continual_v9.MethodTests.test_learning_excludes_unmeasured_targets) ... ok
+test_real_experience_frozen_then_measured (test_continual_v9.MethodTests.test_real_experience_frozen_then_measured) ... ok
+test_untrusted_source_and_scope (test_continual_v9.MethodTests.test_untrusted_source_and_scope) ... ok
+test_work_grants_and_data_only_operators (test_continual_v9.MethodTests.test_work_grants_and_data_only_operators) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 1.820s
+
+OK

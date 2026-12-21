@@ -1,0 +1,5 @@
+# Study 27 comparison design
+
+Freeze before comparative timing. Compare exact adaptive planning with Study 25 on seeds 271000 to 271031 across the seven study24 worlds. Include depths zero, one and two, reversed initial rows, blocked inputs and fixed plans. Require equality of all returned fields. Measure depth two on all 224 unblocked requests in one process with the model library initialized. Report cold unique requests separately from replay.
+
+Measure the Study 26 SQLite inspection path on a transfer backed by the Study 25 demo episode. Compare one inspection on a fresh controller and 32 on one controller. Reopen SQLite and revalidate receipts every time. Use nine alternating paired rounds, report raw wall nanoseconds and ratios of medians. Compare cache capacity zero as a control. Record real times separately from deterministic verification. No timing threshold in CI. Retain as opt-in only, with performance claims limited to measured workloads. Check invalidation, eviction, stale and altered records.

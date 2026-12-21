@@ -1,0 +1,369 @@
+{
+  "opposite_pairs": 48,
+  "results": {
+    "bad_fit": {
+      "delay_all": {
+        "correct": 500,
+        "correct_lost": 250,
+        "held": 652,
+        "loss": 652,
+        "wrong": 0,
+        "wrong_prevented": 0
+      },
+      "delay_trial": {
+        "correct": 750,
+        "correct_lost": 0,
+        "held": 402,
+        "loss": 402,
+        "wrong": 0,
+        "wrong_prevented": 0
+      },
+      "immediate": {
+        "correct": 750,
+        "correct_lost": 0,
+        "held": 402,
+        "loss": 402,
+        "wrong": 0,
+        "wrong_prevented": 0
+      }
+    },
+    "bad_stage": {
+      "delay_all": {
+        "correct": 500,
+        "correct_lost": 0,
+        "held": 652,
+        "loss": 652,
+        "wrong": 0,
+        "wrong_prevented": 250
+      },
+      "delay_trial": {
+        "correct": 500,
+        "correct_lost": 0,
+        "held": 652,
+        "loss": 652,
+        "wrong": 0,
+        "wrong_prevented": 250
+      },
+      "immediate": {
+        "correct": 500,
+        "correct_lost": 0,
+        "held": 402,
+        "loss": 1902,
+        "wrong": 250,
+        "wrong_prevented": 0
+      }
+    },
+    "bad_substitute": {
+      "delay_all": {
+        "correct": 253,
+        "correct_lost": 13,
+        "held": 891,
+        "loss": 939,
+        "wrong": 8,
+        "wrong_prevented": 210
+      },
+      "delay_trial": {
+        "correct": 266,
+        "correct_lost": 0,
+        "held": 875,
+        "loss": 941,
+        "wrong": 11,
+        "wrong_prevented": 207
+      },
+      "immediate": {
+        "correct": 266,
+        "correct_lost": 0,
+        "held": 668,
+        "loss": 1976,
+        "wrong": 218,
+        "wrong_prevented": 0
+      }
+    },
+    "both": {
+      "delay_all": {
+        "correct": 482,
+        "correct_lost": 250,
+        "held": 670,
+        "loss": 670,
+        "wrong": 0,
+        "wrong_prevented": 0
+      },
+      "delay_trial": {
+        "correct": 482,
+        "correct_lost": 250,
+        "held": 670,
+        "loss": 670,
+        "wrong": 0,
+        "wrong_prevented": 0
+      },
+      "immediate": {
+        "correct": 732,
+        "correct_lost": 0,
+        "held": 420,
+        "loss": 420,
+        "wrong": 0,
+        "wrong_prevented": 0
+      }
+    },
+    "false_final": {
+      "delay_all": {
+        "correct": 232,
+        "correct_lost": 250,
+        "held": 920,
+        "loss": 920,
+        "wrong": 0,
+        "wrong_prevented": 0
+      },
+      "delay_trial": {
+        "correct": 232,
+        "correct_lost": 250,
+        "held": 920,
+        "loss": 920,
+        "wrong": 0,
+        "wrong_prevented": 0
+      },
+      "immediate": {
+        "correct": 482,
+        "correct_lost": 0,
+        "held": 670,
+        "loss": 670,
+        "wrong": 0,
+        "wrong_prevented": 0
+      }
+    },
+    "false_rejection": {
+      "delay_all": {
+        "correct": 250,
+        "correct_lost": 250,
+        "held": 652,
+        "loss": 2152,
+        "wrong": 250,
+        "wrong_prevented": 0
+      },
+      "delay_trial": {
+        "correct": 250,
+        "correct_lost": 250,
+        "held": 652,
+        "loss": 2152,
+        "wrong": 250,
+        "wrong_prevented": 0
+      },
+      "immediate": {
+        "correct": 500,
+        "correct_lost": 0,
+        "held": 402,
+        "loss": 1902,
+        "wrong": 250,
+        "wrong_prevented": 0
+      }
+    },
+    "hidden": {
+      "delay_all": {
+        "correct": 436,
+        "correct_lost": 219,
+        "held": 652,
+        "loss": 1036,
+        "wrong": 64,
+        "wrong_prevented": 31
+      },
+      "delay_trial": {
+        "correct": 655,
+        "correct_lost": 0,
+        "held": 402,
+        "loss": 972,
+        "wrong": 95,
+        "wrong_prevented": 0
+      },
+      "immediate": {
+        "correct": 655,
+        "correct_lost": 0,
+        "held": 402,
+        "loss": 972,
+        "wrong": 95,
+        "wrong_prevented": 0
+      }
+    },
+    "primary": {
+      "delay_all": {
+        "correct": 3673,
+        "correct_lost": 1478,
+        "held": 5532,
+        "loss": 5598,
+        "wrong": 11,
+        "wrong_prevented": 468
+      },
+      "delay_trial": {
+        "correct": 4440,
+        "correct_lost": 711,
+        "held": 4754,
+        "loss": 4886,
+        "wrong": 22,
+        "wrong_prevented": 457
+      },
+      "immediate": {
+        "correct": 5151,
+        "correct_lost": 0,
+        "held": 3586,
+        "loss": 6460,
+        "wrong": 479,
+        "wrong_prevented": 0
+      }
+    },
+    "reference": {
+      "delay_all": {
+        "correct": 0,
+        "correct_lost": 0,
+        "held": 670,
+        "loss": 3562,
+        "wrong": 482,
+        "wrong_prevented": 250
+      },
+      "delay_trial": {
+        "correct": 0,
+        "correct_lost": 0,
+        "held": 670,
+        "loss": 3562,
+        "wrong": 482,
+        "wrong_prevented": 250
+      },
+      "immediate": {
+        "correct": 0,
+        "correct_lost": 0,
+        "held": 420,
+        "loss": 4812,
+        "wrong": 732,
+        "wrong_prevented": 0
+      }
+    },
+    "rule": {
+      "delay_all": {
+        "correct": 482,
+        "correct_lost": 250,
+        "held": 670,
+        "loss": 670,
+        "wrong": 0,
+        "wrong_prevented": 0
+      },
+      "delay_trial": {
+        "correct": 482,
+        "correct_lost": 250,
+        "held": 670,
+        "loss": 670,
+        "wrong": 0,
+        "wrong_prevented": 0
+      },
+      "immediate": {
+        "correct": 732,
+        "correct_lost": 0,
+        "held": 420,
+        "loss": 420,
+        "wrong": 0,
+        "wrong_prevented": 0
+      }
+    },
+    "source": {
+      "delay_all": {
+        "correct": 500,
+        "correct_lost": 250,
+        "held": 652,
+        "loss": 652,
+        "wrong": 0,
+        "wrong_prevented": 0
+      },
+      "delay_trial": {
+        "correct": 750,
+        "correct_lost": 0,
+        "held": 402,
+        "loss": 402,
+        "wrong": 0,
+        "wrong_prevented": 0
+      },
+      "immediate": {
+        "correct": 750,
+        "correct_lost": 0,
+        "held": 402,
+        "loss": 402,
+        "wrong": 0,
+        "wrong_prevented": 0
+      }
+    },
+    "stress": {
+      "delay_all": {
+        "correct": 918,
+        "correct_lost": 719,
+        "held": 2894,
+        "loss": 7670,
+        "wrong": 796,
+        "wrong_prevented": 281
+      },
+      "delay_trial": {
+        "correct": 1137,
+        "correct_lost": 500,
+        "held": 2644,
+        "loss": 7606,
+        "wrong": 827,
+        "wrong_prevented": 250
+      },
+      "immediate": {
+        "correct": 1637,
+        "correct_lost": 0,
+        "held": 1894,
+        "loss": 8356,
+        "wrong": 1077,
+        "wrong_prevented": 0
+      }
+    },
+    "substitute": {
+      "delay_all": {
+        "correct": 456,
+        "correct_lost": 215,
+        "held": 693,
+        "loss": 711,
+        "wrong": 3,
+        "wrong_prevented": 8
+      },
+      "delay_trial": {
+        "correct": 460,
+        "correct_lost": 211,
+        "held": 681,
+        "loss": 747,
+        "wrong": 11,
+        "wrong_prevented": 0
+      },
+      "immediate": {
+        "correct": 671,
+        "correct_lost": 0,
+        "held": 470,
+        "loss": 536,
+        "wrong": 11,
+        "wrong_prevented": 0
+      }
+    },
+    "unchanged": {
+      "delay_all": {
+        "correct": 500,
+        "correct_lost": 250,
+        "held": 652,
+        "loss": 652,
+        "wrong": 0,
+        "wrong_prevented": 0
+      },
+      "delay_trial": {
+        "correct": 750,
+        "correct_lost": 0,
+        "held": 402,
+        "loss": 402,
+        "wrong": 0,
+        "wrong_prevented": 0
+      },
+      "immediate": {
+        "correct": 750,
+        "correct_lost": 0,
+        "held": 402,
+        "loss": 402,
+        "wrong": 0,
+        "wrong_prevented": 0
+      }
+    }
+  }
+}

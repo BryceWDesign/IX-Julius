@@ -1,0 +1,14 @@
+{
+  "allowed": 16,
+  "answers": 316,
+  "blocked": 20,
+  "combined_correct": 382,
+  "combined_wrong": 0,
+  "julius_correct": 316,
+  "julius_wrong": 0,
+  "main_batches": 72,
+  "policy_differences": 66,
+  "questions": 3,
+  "recovered": 1,
+  "trial_batches": 72
+}

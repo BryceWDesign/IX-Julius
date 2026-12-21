@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "bits": 24,
+    "correct": 316,
+    "grids": 24,
+    "held": 140,
+    "isolated_trials": 9,
+    "linked_correct": 192,
+    "linked_held": 0,
+    "linked_jobs": 24,
+    "matched_views": 216,
+    "numbers": 24,
+    "remaining": 48,
+    "retired_blocked": 72
+  },
+  "reference": "e591a78029ae6c2f7a8a52f85790cac92710b83cb0248edce1831ea75171c46b"
+}

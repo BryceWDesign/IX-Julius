@@ -1,0 +1,33 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing /mnt/data/zero7-grounded-validation/wheel/ix_zero-7.0.0-py3-none-any.whl
+Installing collected packages: ix-zero
+Successfully installed ix-zero-7.0.0
+Installed package: 7.0.0 /mnt/data/zero7-grounded-validation/installed/ix_zero/__init__.py
+Installed native grounding, scoped audit, 100-action prediction and planning: PASS
+usage: grounding_cli.py [-h] [--authority AUTHORITY]
+
+Host-mediated JSON-lines interface for predictive world-model learning. During
+learn/monitor the host receives experiment requests, resets its own permitted
+environment, and returns one observation per action plus the initial
+observation. No arbitrary external action execution is supplied by this CLI.
+
+options:
+  -h, --help            show this help message and exit
+  --authority AUTHORITY
+                        optional host-only JSON registry (required to
+                        audit/promote)
+usage: adaptive_cli.py [-h] --authority AUTHORITY [--load LOAD]
+                       [--expected-head EXPECTED_HEAD]
+                       [--evaluation-limit EVALUATION_LIMIT]
+                       [--journal-limit JOURNAL_LIMIT]
+
+JSON-lines adaptive learner. Observer credentials belong to the host.
+
+options:
+  -h, --help            show this help message and exit
+  --authority AUTHORITY
+                        host-only JSON source registry
+  --load LOAD
+  --expected-head EXPECTED_HEAD
+  --evaluation-limit EVALUATION_LIMIT
+  --journal-limit JOURNAL_LIMIT

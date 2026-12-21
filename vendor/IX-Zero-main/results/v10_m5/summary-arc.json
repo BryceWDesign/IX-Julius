@@ -1,0 +1,122 @@
+{
+  "source_grid_work": {
+    "candidates": 40970,
+    "examples": 41341,
+    "input_cells": 10932550,
+    "instructions": 82850,
+    "mapping_cells": 111952,
+    "ranking_rows": 0,
+    "relational_candidates": 0
+  },
+  "source_neural": {
+    "custom_training_rows": 79760,
+    "external_inference": false,
+    "feature_sha256": "3f532467c6fe0d4c89805d1ed5d412865cd1cce795baa0cc4589763af5d1e19f",
+    "hidden": 16,
+    "initial_seed": 20261214,
+    "label_sha256": "0ed10b9c60d3c30de43981791d4a46212f2cd23f6e06798df72ebf2884510c5f",
+    "matrix_parameter_count": 1089,
+    "max_logit_delta": 1.7763568394002505e-15,
+    "max_parameter_delta": 1.1102230246251565e-16,
+    "numpy_version": "2.3.5",
+    "parity_control_rows": 79760,
+    "positives": 30,
+    "pretrained": false,
+    "source_feature_rows": 1994,
+    "torch_training_rows": 79760,
+    "torch_version": "2.10.0+cpu",
+    "width": 66
+  },
+  "source_task_count": 120,
+  "target": {
+    "fixed": {
+      "score": {
+        "correct": 11,
+        "exact_task": 11,
+        "withheld": 407,
+        "wrong": 1
+      },
+      "tasks": 400,
+      "work": {
+        "calls": 3196,
+        "candidates": 3200,
+        "examples": 14256,
+        "input_cells": 2830562,
+        "instructions": 12474,
+        "mapping_cells": 0,
+        "ranking_rows": 0,
+        "relational_candidates": 405869
+      }
+    },
+    "geometry": {
+      "score": {
+        "correct": 11,
+        "exact_task": 11,
+        "withheld": 408,
+        "wrong": 0
+      },
+      "tasks": 400,
+      "work": {
+        "calls": 3190,
+        "candidates": 3200,
+        "examples": 14256,
+        "input_cells": 2830562,
+        "instructions": 12474,
+        "mapping_cells": 0,
+        "ranking_rows": 7200,
+        "relational_candidates": 337873
+      }
+    },
+    "learned": {
+      "score": {
+        "correct": 11,
+        "exact_task": 11,
+        "withheld": 407,
+        "wrong": 1
+      },
+      "tasks": 400,
+      "work": {
+        "calls": 3075,
+        "candidates": 3200,
+        "examples": 14256,
+        "input_cells": 2981521,
+        "instructions": 12924,
+        "mapping_cells": 0,
+        "ranking_rows": 7600,
+        "relational_candidates": 363819
+      }
+    },
+    "learned_without_library": {
+      "score": {
+        "correct": 11,
+        "exact_task": 11,
+        "withheld": 407,
+        "wrong": 1
+      },
+      "tasks": 400,
+      "work": {
+        "calls": 3017,
+        "candidates": 3200,
+        "examples": 14256,
+        "input_cells": 2830562,
+        "instructions": 12474,
+        "mapping_cells": 0,
+        "ranking_rows": 7200,
+        "relational_candidates": 356174
+      }
+    },
+    "native": {
+      "score": {
+        "correct": 9,
+        "exact_task": 9,
+        "withheld": 409,
+        "wrong": 1
+      },
+      "tasks": 400,
+      "work": {
+        "calls": 400,
+        "relational_candidates": 52788
+      }
+    }
+  }
+}

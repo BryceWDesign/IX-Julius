@@ -1,0 +1,2054 @@
+{
+  "checks": {
+    "131000": {
+      "gaps": {
+        "cold": 472,
+        "fixed": 654,
+        "pooled": 0,
+        "raw": 562,
+        "sham": 674,
+        "tree": 708
+      },
+      "passed": true
+    },
+    "131001": {
+      "gaps": {
+        "cold": 488,
+        "fixed": 654,
+        "pooled": 0,
+        "raw": 578,
+        "sham": 690,
+        "tree": 750
+      },
+      "passed": true
+    },
+    "131002": {
+      "gaps": {
+        "cold": 472,
+        "fixed": 654,
+        "pooled": 0,
+        "raw": 562,
+        "sham": 658,
+        "tree": 734
+      },
+      "passed": true
+    },
+    "131003": {
+      "gaps": {
+        "cold": 488,
+        "fixed": 654,
+        "pooled": 0,
+        "raw": 562,
+        "sham": 658,
+        "tree": 734
+      },
+      "passed": true
+    },
+    "131004": {
+      "gaps": {
+        "cold": 504,
+        "fixed": 654,
+        "pooled": 0,
+        "raw": 578,
+        "sham": 674,
+        "tree": 750
+      },
+      "passed": true
+    },
+    "131005": {
+      "gaps": {
+        "cold": 502,
+        "fixed": 654,
+        "pooled": 0,
+        "raw": 578,
+        "sham": 690,
+        "tree": 740
+      },
+      "passed": true
+    },
+    "131006": {
+      "gaps": {
+        "cold": 472,
+        "fixed": 638,
+        "pooled": 0,
+        "raw": 546,
+        "sham": 658,
+        "tree": 734
+      },
+      "passed": true
+    },
+    "131007": {
+      "gaps": {
+        "cold": 488,
+        "fixed": 670,
+        "pooled": 0,
+        "raw": 578,
+        "sham": 690,
+        "tree": 750
+      },
+      "passed": true
+    },
+    "131008": {
+      "gaps": {
+        "cold": 454,
+        "fixed": 642,
+        "pooled": 0,
+        "raw": 544,
+        "sham": 656,
+        "tree": 716
+      },
+      "passed": true
+    },
+    "131009": {
+      "gaps": {
+        "cold": 434,
+        "fixed": 638,
+        "pooled": 0,
+        "raw": 562,
+        "sham": 658,
+        "tree": 700
+      },
+      "passed": true
+    },
+    "131010": {
+      "gaps": {
+        "cold": 448,
+        "fixed": 638,
+        "pooled": 0,
+        "raw": 546,
+        "sham": 658,
+        "tree": 716
+      },
+      "passed": true
+    },
+    "131011": {
+      "gaps": {
+        "cold": 488,
+        "fixed": 654,
+        "pooled": 0,
+        "raw": 562,
+        "sham": 706,
+        "tree": 734
+      },
+      "passed": true
+    },
+    "131012": {
+      "gaps": {
+        "cold": 504,
+        "fixed": 670,
+        "pooled": 0,
+        "raw": 578,
+        "sham": 658,
+        "tree": 750
+      },
+      "passed": true
+    },
+    "131013": {
+      "gaps": {
+        "cold": 472,
+        "fixed": 638,
+        "pooled": 0,
+        "raw": 562,
+        "sham": 658,
+        "tree": 734
+      },
+      "passed": true
+    },
+    "131014": {
+      "gaps": {
+        "cold": 402,
+        "fixed": 654,
+        "pooled": 0,
+        "raw": 562,
+        "sham": 674,
+        "tree": 676
+      },
+      "passed": true
+    },
+    "131015": {
+      "gaps": {
+        "cold": 488,
+        "fixed": 654,
+        "pooled": 0,
+        "raw": 562,
+        "sham": 674,
+        "tree": 734
+      },
+      "passed": true
+    },
+    "131016": {
+      "gaps": {
+        "cold": 504,
+        "fixed": 654,
+        "pooled": 0,
+        "raw": 578,
+        "sham": 674,
+        "tree": 716
+      },
+      "passed": true
+    },
+    "131017": {
+      "gaps": {
+        "cold": 488,
+        "fixed": 652,
+        "pooled": 0,
+        "raw": 562,
+        "sham": 674,
+        "tree": 734
+      },
+      "passed": true
+    },
+    "131018": {
+      "gaps": {
+        "cold": 488,
+        "fixed": 638,
+        "pooled": 0,
+        "raw": 546,
+        "sham": 658,
+        "tree": 710
+      },
+      "passed": true
+    },
+    "131019": {
+      "gaps": {
+        "cold": 520,
+        "fixed": 670,
+        "pooled": 0,
+        "raw": 578,
+        "sham": 674,
+        "tree": 734
+      },
+      "passed": true
+    },
+    "all": {
+      "gaps": {
+        "cold": 504,
+        "fixed": 686,
+        "pooled": 0,
+        "raw": 594,
+        "sham": 706,
+        "tree": 766
+      },
+      "passed": true
+    }
+  },
+  "counts": {
+    "activated": 20,
+    "cold_partitions": 496500,
+    "pooled_partitions": 1986000,
+    "recovered": 20,
+    "sham_same": 5,
+    "source_partitions": 297900,
+    "source_vincent_audit": 43,
+    "source_zero_admitted": 0,
+    "unique_best": 20
+  },
+  "digest": "250faa339e428db81b2963f5797b56529b0b87613711034e92a64a64c3c18eb6",
+  "passed": true,
+  "records": [
+    {
+      "recovered": true,
+      "seed": 131000,
+      "selected": [
+        1,
+        4,
+        5,
+        8
+      ],
+      "ties": 1
+    },
+    {
+      "recovered": true,
+      "seed": 131001,
+      "selected": [
+        0,
+        1,
+        5,
+        4
+      ],
+      "ties": 1
+    },
+    {
+      "recovered": true,
+      "seed": 131002,
+      "selected": [
+        2,
+        4,
+        5,
+        14
+      ],
+      "ties": 1
+    },
+    {
+      "recovered": true,
+      "seed": 131003,
+      "selected": [
+        2,
+        0,
+        5,
+        8
+      ],
+      "ties": 1
+    },
+    {
+      "recovered": true,
+      "seed": 131004,
+      "selected": [
+        0,
+        1,
+        3,
+        14
+      ],
+      "ties": 1
+    },
+    {
+      "recovered": true,
+      "seed": 131005,
+      "selected": [
+        0,
+        4,
+        5,
+        8
+      ],
+      "ties": 1
+    },
+    {
+      "recovered": true,
+      "seed": 131006,
+      "selected": [
+        1,
+        0,
+        4,
+        4
+      ],
+      "ties": 1
+    },
+    {
+      "recovered": true,
+      "seed": 131007,
+      "selected": [
+        0,
+        1,
+        4,
+        2
+      ],
+      "ties": 1
+    },
+    {
+      "recovered": true,
+      "seed": 131008,
+      "selected": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "ties": 1
+    },
+    {
+      "recovered": true,
+      "seed": 131009,
+      "selected": [
+        5,
+        0,
+        1,
+        14
+      ],
+      "ties": 1
+    },
+    {
+      "recovered": true,
+      "seed": 131010,
+      "selected": [
+        5,
+        2,
+        3,
+        4
+      ],
+      "ties": 1
+    },
+    {
+      "recovered": true,
+      "seed": 131011,
+      "selected": [
+        3,
+        1,
+        5,
+        4
+      ],
+      "ties": 1
+    },
+    {
+      "recovered": true,
+      "seed": 131012,
+      "selected": [
+        3,
+        1,
+        5,
+        4
+      ],
+      "ties": 1
+    },
+    {
+      "recovered": true,
+      "seed": 131013,
+      "selected": [
+        3,
+        0,
+        5,
+        8
+      ],
+      "ties": 1
+    },
+    {
+      "recovered": true,
+      "seed": 131014,
+      "selected": [
+        5,
+        0,
+        3,
+        14
+      ],
+      "ties": 1
+    },
+    {
+      "recovered": true,
+      "seed": 131015,
+      "selected": [
+        3,
+        2,
+        5,
+        4
+      ],
+      "ties": 1
+    },
+    {
+      "recovered": true,
+      "seed": 131016,
+      "selected": [
+        2,
+        0,
+        4,
+        14
+      ],
+      "ties": 1
+    },
+    {
+      "recovered": true,
+      "seed": 131017,
+      "selected": [
+        0,
+        2,
+        3,
+        8
+      ],
+      "ties": 1
+    },
+    {
+      "recovered": true,
+      "seed": 131018,
+      "selected": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "ties": 1
+    },
+    {
+      "recovered": true,
+      "seed": 131019,
+      "selected": [
+        1,
+        3,
+        5,
+        8
+      ],
+      "ties": 1
+    }
+  ],
+  "results": {
+    "and": {
+      "agreement": {
+        "cold": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "fixed": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "transfer": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "cold": {
+          "correct": 201,
+          "held": 112,
+          "loss": 154,
+          "wrong": 7
+        },
+        "fixed": {
+          "correct": 74,
+          "held": 240,
+          "loss": 276,
+          "wrong": 6
+        },
+        "pooled": {
+          "correct": 301,
+          "held": 16,
+          "loss": 34,
+          "wrong": 3
+        },
+        "raw": {
+          "correct": 125,
+          "held": 192,
+          "loss": 210,
+          "wrong": 3
+        },
+        "removed": {
+          "correct": 125,
+          "held": 192,
+          "loss": 210,
+          "wrong": 3
+        },
+        "restored": {
+          "correct": 301,
+          "held": 16,
+          "loss": 34,
+          "wrong": 3
+        },
+        "sham": {
+          "correct": 61,
+          "held": 256,
+          "loss": 274,
+          "wrong": 3
+        },
+        "transfer": {
+          "correct": 301,
+          "held": 16,
+          "loss": 34,
+          "wrong": 3
+        },
+        "tree": {
+          "correct": 174,
+          "held": 128,
+          "loss": 236,
+          "wrong": 18
+        }
+      },
+      "vincent": {
+        "cold": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "fixed": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "transfer": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        }
+      },
+      "zero": {
+        "cold": {
+          "correct": 201,
+          "held": 112,
+          "loss": 154,
+          "wrong": 7
+        },
+        "fixed": {
+          "correct": 74,
+          "held": 240,
+          "loss": 276,
+          "wrong": 6
+        },
+        "pooled": {
+          "correct": 301,
+          "held": 16,
+          "loss": 34,
+          "wrong": 3
+        },
+        "raw": {
+          "correct": 125,
+          "held": 192,
+          "loss": 210,
+          "wrong": 3
+        },
+        "removed": {
+          "correct": 125,
+          "held": 192,
+          "loss": 210,
+          "wrong": 3
+        },
+        "restored": {
+          "correct": 301,
+          "held": 16,
+          "loss": 34,
+          "wrong": 3
+        },
+        "sham": {
+          "correct": 61,
+          "held": 256,
+          "loss": 274,
+          "wrong": 3
+        },
+        "transfer": {
+          "correct": 301,
+          "held": 16,
+          "loss": 34,
+          "wrong": 3
+        },
+        "tree": {
+          "correct": 174,
+          "held": 128,
+          "loss": 236,
+          "wrong": 18
+        }
+      }
+    },
+    "main": {
+      "agreement": {
+        "cold": {
+          "correct": 0,
+          "held": 960,
+          "loss": 960,
+          "wrong": 0
+        },
+        "fixed": {
+          "correct": 0,
+          "held": 960,
+          "loss": 960,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 960,
+          "loss": 960,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 960,
+          "loss": 960,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 960,
+          "loss": 960,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 960,
+          "loss": 960,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 960,
+          "loss": 960,
+          "wrong": 0
+        },
+        "transfer": {
+          "correct": 0,
+          "held": 960,
+          "loss": 960,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 960,
+          "loss": 960,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "cold": {
+          "correct": 521,
+          "held": 400,
+          "loss": 634,
+          "wrong": 39
+        },
+        "fixed": {
+          "correct": 184,
+          "held": 768,
+          "loss": 816,
+          "wrong": 8
+        },
+        "pooled": {
+          "correct": 845,
+          "held": 112,
+          "loss": 130,
+          "wrong": 3
+        },
+        "raw": {
+          "correct": 266,
+          "held": 688,
+          "loss": 724,
+          "wrong": 6
+        },
+        "removed": {
+          "correct": 266,
+          "held": 688,
+          "loss": 724,
+          "wrong": 6
+        },
+        "restored": {
+          "correct": 845,
+          "held": 112,
+          "loss": 130,
+          "wrong": 3
+        },
+        "sham": {
+          "correct": 154,
+          "held": 800,
+          "loss": 836,
+          "wrong": 6
+        },
+        "transfer": {
+          "correct": 845,
+          "held": 112,
+          "loss": 130,
+          "wrong": 3
+        },
+        "tree": {
+          "correct": 384,
+          "held": 512,
+          "loss": 896,
+          "wrong": 64
+        }
+      },
+      "vincent": {
+        "cold": {
+          "correct": 0,
+          "held": 960,
+          "loss": 960,
+          "wrong": 0
+        },
+        "fixed": {
+          "correct": 0,
+          "held": 960,
+          "loss": 960,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 960,
+          "loss": 960,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 960,
+          "loss": 960,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 960,
+          "loss": 960,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 960,
+          "loss": 960,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 960,
+          "loss": 960,
+          "wrong": 0
+        },
+        "transfer": {
+          "correct": 0,
+          "held": 960,
+          "loss": 960,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 960,
+          "loss": 960,
+          "wrong": 0
+        }
+      },
+      "zero": {
+        "cold": {
+          "correct": 521,
+          "held": 400,
+          "loss": 634,
+          "wrong": 39
+        },
+        "fixed": {
+          "correct": 184,
+          "held": 768,
+          "loss": 816,
+          "wrong": 8
+        },
+        "pooled": {
+          "correct": 845,
+          "held": 112,
+          "loss": 130,
+          "wrong": 3
+        },
+        "raw": {
+          "correct": 266,
+          "held": 688,
+          "loss": 724,
+          "wrong": 6
+        },
+        "removed": {
+          "correct": 266,
+          "held": 688,
+          "loss": 724,
+          "wrong": 6
+        },
+        "restored": {
+          "correct": 845,
+          "held": 112,
+          "loss": 130,
+          "wrong": 3
+        },
+        "sham": {
+          "correct": 154,
+          "held": 800,
+          "loss": 836,
+          "wrong": 6
+        },
+        "transfer": {
+          "correct": 845,
+          "held": 112,
+          "loss": 130,
+          "wrong": 3
+        },
+        "tree": {
+          "correct": 384,
+          "held": 512,
+          "loss": 896,
+          "wrong": 64
+        }
+      }
+    },
+    "new_edit": {
+      "agreement": {
+        "cold": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "fixed": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "transfer": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "cold": {
+          "correct": 211,
+          "held": 96,
+          "loss": 174,
+          "wrong": 13
+        },
+        "fixed": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "transfer": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 12,
+          "held": 304,
+          "loss": 328,
+          "wrong": 4
+        }
+      },
+      "vincent": {
+        "cold": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "fixed": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "transfer": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        }
+      },
+      "zero": {
+        "cold": {
+          "correct": 211,
+          "held": 96,
+          "loss": 174,
+          "wrong": 13
+        },
+        "fixed": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "transfer": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 12,
+          "held": 304,
+          "loss": 328,
+          "wrong": 4
+        }
+      }
+    },
+    "or": {
+      "agreement": {
+        "cold": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "fixed": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "transfer": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "cold": {
+          "correct": 169,
+          "held": 144,
+          "loss": 186,
+          "wrong": 7
+        },
+        "fixed": {
+          "correct": 110,
+          "held": 208,
+          "loss": 220,
+          "wrong": 2
+        },
+        "pooled": {
+          "correct": 256,
+          "held": 64,
+          "loss": 64,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 128,
+          "held": 192,
+          "loss": 192,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 128,
+          "held": 192,
+          "loss": 192,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 256,
+          "held": 64,
+          "loss": 64,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 64,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "transfer": {
+          "correct": 256,
+          "held": 64,
+          "loss": 64,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 162,
+          "held": 144,
+          "loss": 228,
+          "wrong": 14
+        }
+      },
+      "vincent": {
+        "cold": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "fixed": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "transfer": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        }
+      },
+      "zero": {
+        "cold": {
+          "correct": 169,
+          "held": 144,
+          "loss": 186,
+          "wrong": 7
+        },
+        "fixed": {
+          "correct": 110,
+          "held": 208,
+          "loss": 220,
+          "wrong": 2
+        },
+        "pooled": {
+          "correct": 256,
+          "held": 64,
+          "loss": 64,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 128,
+          "held": 192,
+          "loss": 192,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 128,
+          "held": 192,
+          "loss": 192,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 256,
+          "held": 64,
+          "loss": 64,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 64,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "transfer": {
+          "correct": 256,
+          "held": 64,
+          "loss": 64,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 162,
+          "held": 144,
+          "loss": 228,
+          "wrong": 14
+        }
+      }
+    },
+    "raw_shift": {
+      "agreement": {
+        "cold": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "fixed": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "transfer": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "cold": {
+          "correct": 288,
+          "held": 32,
+          "loss": 32,
+          "wrong": 0
+        },
+        "fixed": {
+          "correct": 128,
+          "held": 192,
+          "loss": 192,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 288,
+          "held": 32,
+          "loss": 32,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 288,
+          "held": 32,
+          "loss": 32,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 96,
+          "held": 224,
+          "loss": 224,
+          "wrong": 0
+        },
+        "transfer": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 260,
+          "held": 48,
+          "loss": 120,
+          "wrong": 12
+        }
+      },
+      "vincent": {
+        "cold": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "fixed": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "transfer": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        }
+      },
+      "zero": {
+        "cold": {
+          "correct": 288,
+          "held": 32,
+          "loss": 32,
+          "wrong": 0
+        },
+        "fixed": {
+          "correct": 128,
+          "held": 192,
+          "loss": 192,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 288,
+          "held": 32,
+          "loss": 32,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 288,
+          "held": 32,
+          "loss": 32,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 96,
+          "held": 224,
+          "loss": 224,
+          "wrong": 0
+        },
+        "transfer": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 260,
+          "held": 48,
+          "loss": 120,
+          "wrong": 12
+        }
+      }
+    },
+    "shifts": {
+      "agreement": {
+        "cold": {
+          "correct": 0,
+          "held": 640,
+          "loss": 640,
+          "wrong": 0
+        },
+        "fixed": {
+          "correct": 0,
+          "held": 640,
+          "loss": 640,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 640,
+          "loss": 640,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 640,
+          "loss": 640,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 640,
+          "loss": 640,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 640,
+          "loss": 640,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 640,
+          "loss": 640,
+          "wrong": 0
+        },
+        "transfer": {
+          "correct": 0,
+          "held": 640,
+          "loss": 640,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 640,
+          "loss": 640,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "cold": {
+          "correct": 499,
+          "held": 128,
+          "loss": 206,
+          "wrong": 13
+        },
+        "fixed": {
+          "correct": 128,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 640,
+          "loss": 640,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 288,
+          "held": 352,
+          "loss": 352,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 288,
+          "held": 352,
+          "loss": 352,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 640,
+          "loss": 640,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 96,
+          "held": 544,
+          "loss": 544,
+          "wrong": 0
+        },
+        "transfer": {
+          "correct": 0,
+          "held": 640,
+          "loss": 640,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 272,
+          "held": 352,
+          "loss": 448,
+          "wrong": 16
+        }
+      },
+      "vincent": {
+        "cold": {
+          "correct": 0,
+          "held": 640,
+          "loss": 640,
+          "wrong": 0
+        },
+        "fixed": {
+          "correct": 0,
+          "held": 640,
+          "loss": 640,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 640,
+          "loss": 640,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 640,
+          "loss": 640,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 640,
+          "loss": 640,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 640,
+          "loss": 640,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 640,
+          "loss": 640,
+          "wrong": 0
+        },
+        "transfer": {
+          "correct": 0,
+          "held": 640,
+          "loss": 640,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 640,
+          "loss": 640,
+          "wrong": 0
+        }
+      },
+      "zero": {
+        "cold": {
+          "correct": 499,
+          "held": 128,
+          "loss": 206,
+          "wrong": 13
+        },
+        "fixed": {
+          "correct": 128,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 640,
+          "loss": 640,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 288,
+          "held": 352,
+          "loss": 352,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 288,
+          "held": 352,
+          "loss": 352,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 640,
+          "loss": 640,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 96,
+          "held": 544,
+          "loss": 544,
+          "wrong": 0
+        },
+        "transfer": {
+          "correct": 0,
+          "held": 640,
+          "loss": 640,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 272,
+          "held": 352,
+          "loss": 448,
+          "wrong": 16
+        }
+      }
+    },
+    "xor": {
+      "agreement": {
+        "cold": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "fixed": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "transfer": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "cold": {
+          "correct": 151,
+          "held": 144,
+          "loss": 294,
+          "wrong": 25
+        },
+        "fixed": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 288,
+          "held": 32,
+          "loss": 32,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 13,
+          "held": 304,
+          "loss": 322,
+          "wrong": 3
+        },
+        "removed": {
+          "correct": 13,
+          "held": 304,
+          "loss": 322,
+          "wrong": 3
+        },
+        "restored": {
+          "correct": 288,
+          "held": 32,
+          "loss": 32,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 29,
+          "held": 288,
+          "loss": 306,
+          "wrong": 3
+        },
+        "transfer": {
+          "correct": 288,
+          "held": 32,
+          "loss": 32,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 48,
+          "held": 240,
+          "loss": 432,
+          "wrong": 32
+        }
+      },
+      "vincent": {
+        "cold": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "fixed": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "transfer": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        }
+      },
+      "zero": {
+        "cold": {
+          "correct": 151,
+          "held": 144,
+          "loss": 294,
+          "wrong": 25
+        },
+        "fixed": {
+          "correct": 0,
+          "held": 320,
+          "loss": 320,
+          "wrong": 0
+        },
+        "pooled": {
+          "correct": 288,
+          "held": 32,
+          "loss": 32,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 13,
+          "held": 304,
+          "loss": 322,
+          "wrong": 3
+        },
+        "removed": {
+          "correct": 13,
+          "held": 304,
+          "loss": 322,
+          "wrong": 3
+        },
+        "restored": {
+          "correct": 288,
+          "held": 32,
+          "loss": 32,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 29,
+          "held": 288,
+          "loss": 306,
+          "wrong": 3
+        },
+        "transfer": {
+          "correct": 288,
+          "held": 32,
+          "loss": 32,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 48,
+          "held": 240,
+          "loss": 432,
+          "wrong": 32
+        }
+      }
+    }
+  }
+}

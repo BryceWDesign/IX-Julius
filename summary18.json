@@ -1,0 +1,2208 @@
+{
+  "counts": {
+    "blocked/half/coverage/0/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/coverage/0/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/coverage/1/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/coverage/1/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/coverage/2/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/coverage/2/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/coverage/3/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/coverage/3/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/coverage/4/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/coverage/4/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/random/0/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/random/0/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/random/1/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/random/1/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/random/2/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/random/2/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/random/3/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/random/3/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/random/4/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/random/4/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/split/0/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/split/0/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/split/1/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/split/1/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/split/2/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/split/2/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/split/3/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/split/3/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/split/4/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/half/split/4/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/coverage/0/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/coverage/0/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/coverage/1/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/coverage/1/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/coverage/2/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/coverage/2/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/coverage/3/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/coverage/3/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/coverage/4/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/coverage/4/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/random/0/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/random/0/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/random/1/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/random/1/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/random/2/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/random/2/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/random/3/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/random/3/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/random/4/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/random/4/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/split/0/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/split/0/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/split/1/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/split/1/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/split/2/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/split/2/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/split/3/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/split/3/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/split/4/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/parity/split/4/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/coverage/0/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/coverage/0/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/coverage/1/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/coverage/1/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/coverage/2/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/coverage/2/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/coverage/3/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/coverage/3/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/coverage/4/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/coverage/4/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/random/0/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/random/0/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/random/1/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/random/1/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/random/2/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/random/2/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/random/3/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/random/3/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/random/4/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/random/4/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/split/0/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/split/0/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/split/1/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/split/1/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/split/2/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/split/2/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/split/3/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/split/3/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/split/4/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/stable/split/4/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/coverage/0/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/coverage/0/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/coverage/1/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/coverage/1/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/coverage/2/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/coverage/2/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/coverage/3/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/coverage/3/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/coverage/4/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/coverage/4/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/random/0/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/random/0/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/random/1/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/random/1/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/random/2/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/random/2/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/random/3/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/random/3/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/random/4/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/random/4/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/split/0/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/split/0/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/split/1/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/split/1/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/split/2/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/split/2/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/split/3/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/split/3/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/split/4/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "blocked/whole/split/4/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "inventory": {
+      "answered": 384,
+      "shared": 26
+    },
+    "native/half": {
+      "correct": 190,
+      "held": 0,
+      "loss": 1164,
+      "shared_errors": 11,
+      "wrong": 194
+    },
+    "native/parity": {
+      "correct": 185,
+      "held": 0,
+      "loss": 1194,
+      "shared_errors": 17,
+      "wrong": 199
+    },
+    "native/stable": {
+      "correct": 384,
+      "held": 0,
+      "loss": 0,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "native/whole": {
+      "correct": 0,
+      "held": 0,
+      "loss": 2304,
+      "shared_errors": 26,
+      "wrong": 384
+    },
+    "open/half/coverage/0/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/coverage/0/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/coverage/1/direct": {
+      "correct": 18,
+      "detected": 3,
+      "empty": 0,
+      "held": 366,
+      "loss": 366,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/coverage/1/joint": {
+      "correct": 18,
+      "detected": 3,
+      "empty": 0,
+      "held": 366,
+      "loss": 366,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/coverage/2/direct": {
+      "correct": 35,
+      "detected": 6,
+      "empty": 0,
+      "held": 349,
+      "loss": 349,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/coverage/2/joint": {
+      "correct": 35,
+      "detected": 6,
+      "empty": 0,
+      "held": 349,
+      "loss": 349,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/coverage/3/direct": {
+      "correct": 57,
+      "detected": 9,
+      "empty": 0,
+      "held": 327,
+      "loss": 327,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/coverage/3/joint": {
+      "correct": 57,
+      "detected": 9,
+      "empty": 0,
+      "held": 327,
+      "loss": 327,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/coverage/4/direct": {
+      "correct": 86,
+      "detected": 14,
+      "empty": 0,
+      "held": 298,
+      "loss": 298,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/coverage/4/joint": {
+      "correct": 86,
+      "detected": 14,
+      "empty": 0,
+      "held": 298,
+      "loss": 298,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/random/0/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/random/0/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/random/1/direct": {
+      "correct": 20,
+      "detected": 4,
+      "empty": 0,
+      "held": 364,
+      "loss": 364,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/random/1/joint": {
+      "correct": 20,
+      "detected": 4,
+      "empty": 0,
+      "held": 364,
+      "loss": 364,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/random/2/direct": {
+      "correct": 38,
+      "detected": 6,
+      "empty": 0,
+      "held": 346,
+      "loss": 346,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/random/2/joint": {
+      "correct": 38,
+      "detected": 6,
+      "empty": 0,
+      "held": 346,
+      "loss": 346,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/random/3/direct": {
+      "correct": 57,
+      "detected": 9,
+      "empty": 0,
+      "held": 327,
+      "loss": 327,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/random/3/joint": {
+      "correct": 57,
+      "detected": 9,
+      "empty": 0,
+      "held": 327,
+      "loss": 327,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/random/4/direct": {
+      "correct": 86,
+      "detected": 14,
+      "empty": 0,
+      "held": 298,
+      "loss": 298,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/random/4/joint": {
+      "correct": 86,
+      "detected": 14,
+      "empty": 0,
+      "held": 298,
+      "loss": 298,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/split/0/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/split/0/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/split/1/direct": {
+      "correct": 71,
+      "detected": 13,
+      "empty": 0,
+      "held": 313,
+      "loss": 313,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/split/1/joint": {
+      "correct": 71,
+      "detected": 13,
+      "empty": 0,
+      "held": 313,
+      "loss": 313,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/split/2/direct": {
+      "correct": 200,
+      "detected": 27,
+      "empty": 0,
+      "held": 184,
+      "loss": 184,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/split/2/joint": {
+      "correct": 200,
+      "detected": 27,
+      "empty": 0,
+      "held": 184,
+      "loss": 184,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/split/3/direct": {
+      "correct": 324,
+      "detected": 29,
+      "empty": 0,
+      "held": 60,
+      "loss": 60,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/split/3/joint": {
+      "correct": 324,
+      "detected": 29,
+      "empty": 0,
+      "held": 60,
+      "loss": 60,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/split/4/direct": {
+      "correct": 324,
+      "detected": 29,
+      "empty": 0,
+      "held": 60,
+      "loss": 60,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/half/split/4/joint": {
+      "correct": 324,
+      "detected": 29,
+      "empty": 0,
+      "held": 60,
+      "loss": 60,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/parity/coverage/0/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/parity/coverage/0/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/parity/coverage/1/direct": {
+      "correct": 18,
+      "detected": 4,
+      "empty": 0,
+      "held": 366,
+      "loss": 366,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/parity/coverage/1/joint": {
+      "correct": 18,
+      "detected": 4,
+      "empty": 0,
+      "held": 366,
+      "loss": 366,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/parity/coverage/2/direct": {
+      "correct": 35,
+      "detected": 6,
+      "empty": 0,
+      "held": 349,
+      "loss": 349,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/parity/coverage/2/joint": {
+      "correct": 35,
+      "detected": 6,
+      "empty": 0,
+      "held": 349,
+      "loss": 349,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/parity/coverage/3/direct": {
+      "correct": 57,
+      "detected": 11,
+      "empty": 0,
+      "held": 313,
+      "loss": 397,
+      "shared_errors": 0,
+      "wrong": 14
+    },
+    "open/parity/coverage/3/joint": {
+      "correct": 57,
+      "detected": 11,
+      "empty": 0,
+      "held": 313,
+      "loss": 397,
+      "shared_errors": 0,
+      "wrong": 14
+    },
+    "open/parity/coverage/4/direct": {
+      "correct": 79,
+      "detected": 13,
+      "empty": 0,
+      "held": 255,
+      "loss": 555,
+      "shared_errors": 8,
+      "wrong": 50
+    },
+    "open/parity/coverage/4/joint": {
+      "correct": 79,
+      "detected": 13,
+      "empty": 0,
+      "held": 255,
+      "loss": 555,
+      "shared_errors": 8,
+      "wrong": 50
+    },
+    "open/parity/random/0/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/parity/random/0/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/parity/random/1/direct": {
+      "correct": 20,
+      "detected": 4,
+      "empty": 0,
+      "held": 364,
+      "loss": 364,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/parity/random/1/joint": {
+      "correct": 20,
+      "detected": 4,
+      "empty": 0,
+      "held": 364,
+      "loss": 364,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/parity/random/2/direct": {
+      "correct": 38,
+      "detected": 7,
+      "empty": 0,
+      "held": 339,
+      "loss": 381,
+      "shared_errors": 0,
+      "wrong": 7
+    },
+    "open/parity/random/2/joint": {
+      "correct": 38,
+      "detected": 7,
+      "empty": 0,
+      "held": 339,
+      "loss": 381,
+      "shared_errors": 0,
+      "wrong": 7
+    },
+    "open/parity/random/3/direct": {
+      "correct": 57,
+      "detected": 11,
+      "empty": 0,
+      "held": 313,
+      "loss": 397,
+      "shared_errors": 0,
+      "wrong": 14
+    },
+    "open/parity/random/3/joint": {
+      "correct": 57,
+      "detected": 11,
+      "empty": 0,
+      "held": 313,
+      "loss": 397,
+      "shared_errors": 0,
+      "wrong": 14
+    },
+    "open/parity/random/4/direct": {
+      "correct": 79,
+      "detected": 13,
+      "empty": 0,
+      "held": 255,
+      "loss": 555,
+      "shared_errors": 8,
+      "wrong": 50
+    },
+    "open/parity/random/4/joint": {
+      "correct": 79,
+      "detected": 13,
+      "empty": 0,
+      "held": 255,
+      "loss": 555,
+      "shared_errors": 8,
+      "wrong": 50
+    },
+    "open/parity/split/0/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/parity/split/0/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/parity/split/1/direct": {
+      "correct": 71,
+      "detected": 12,
+      "empty": 0,
+      "held": 313,
+      "loss": 313,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/parity/split/1/joint": {
+      "correct": 71,
+      "detected": 12,
+      "empty": 0,
+      "held": 313,
+      "loss": 313,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/parity/split/2/direct": {
+      "correct": 153,
+      "detected": 21,
+      "empty": 0,
+      "held": 16,
+      "loss": 1306,
+      "shared_errors": 18,
+      "wrong": 215
+    },
+    "open/parity/split/2/joint": {
+      "correct": 153,
+      "detected": 21,
+      "empty": 0,
+      "held": 16,
+      "loss": 1306,
+      "shared_errors": 18,
+      "wrong": 215
+    },
+    "open/parity/split/3/direct": {
+      "correct": 155,
+      "detected": 21,
+      "empty": 0,
+      "held": 12,
+      "loss": 1314,
+      "shared_errors": 18,
+      "wrong": 217
+    },
+    "open/parity/split/3/joint": {
+      "correct": 155,
+      "detected": 21,
+      "empty": 0,
+      "held": 12,
+      "loss": 1314,
+      "shared_errors": 18,
+      "wrong": 217
+    },
+    "open/parity/split/4/direct": {
+      "correct": 155,
+      "detected": 21,
+      "empty": 0,
+      "held": 12,
+      "loss": 1314,
+      "shared_errors": 18,
+      "wrong": 217
+    },
+    "open/parity/split/4/joint": {
+      "correct": 155,
+      "detected": 21,
+      "empty": 0,
+      "held": 12,
+      "loss": 1314,
+      "shared_errors": 18,
+      "wrong": 217
+    },
+    "open/stable/coverage/0/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/coverage/0/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/coverage/1/direct": {
+      "correct": 18,
+      "detected": 0,
+      "empty": 0,
+      "held": 366,
+      "loss": 366,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/coverage/1/joint": {
+      "correct": 18,
+      "detected": 0,
+      "empty": 0,
+      "held": 366,
+      "loss": 366,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/coverage/2/direct": {
+      "correct": 35,
+      "detected": 0,
+      "empty": 0,
+      "held": 349,
+      "loss": 349,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/coverage/2/joint": {
+      "correct": 35,
+      "detected": 0,
+      "empty": 0,
+      "held": 349,
+      "loss": 349,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/coverage/3/direct": {
+      "correct": 57,
+      "detected": 0,
+      "empty": 0,
+      "held": 327,
+      "loss": 327,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/coverage/3/joint": {
+      "correct": 57,
+      "detected": 0,
+      "empty": 0,
+      "held": 327,
+      "loss": 327,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/coverage/4/direct": {
+      "correct": 101,
+      "detected": 0,
+      "empty": 0,
+      "held": 283,
+      "loss": 283,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/coverage/4/joint": {
+      "correct": 101,
+      "detected": 0,
+      "empty": 0,
+      "held": 283,
+      "loss": 283,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/random/0/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/random/0/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/random/1/direct": {
+      "correct": 20,
+      "detected": 0,
+      "empty": 0,
+      "held": 364,
+      "loss": 364,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/random/1/joint": {
+      "correct": 20,
+      "detected": 0,
+      "empty": 0,
+      "held": 364,
+      "loss": 364,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/random/2/direct": {
+      "correct": 38,
+      "detected": 0,
+      "empty": 0,
+      "held": 346,
+      "loss": 346,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/random/2/joint": {
+      "correct": 38,
+      "detected": 0,
+      "empty": 0,
+      "held": 346,
+      "loss": 346,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/random/3/direct": {
+      "correct": 57,
+      "detected": 0,
+      "empty": 0,
+      "held": 327,
+      "loss": 327,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/random/3/joint": {
+      "correct": 57,
+      "detected": 0,
+      "empty": 0,
+      "held": 327,
+      "loss": 327,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/random/4/direct": {
+      "correct": 101,
+      "detected": 0,
+      "empty": 0,
+      "held": 283,
+      "loss": 283,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/random/4/joint": {
+      "correct": 101,
+      "detected": 0,
+      "empty": 0,
+      "held": 283,
+      "loss": 283,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/split/0/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/split/0/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/split/1/direct": {
+      "correct": 71,
+      "detected": 0,
+      "empty": 0,
+      "held": 313,
+      "loss": 313,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/split/1/joint": {
+      "correct": 71,
+      "detected": 0,
+      "empty": 0,
+      "held": 313,
+      "loss": 313,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/split/2/direct": {
+      "correct": 247,
+      "detected": 0,
+      "empty": 0,
+      "held": 137,
+      "loss": 137,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/split/2/joint": {
+      "correct": 247,
+      "detected": 0,
+      "empty": 0,
+      "held": 137,
+      "loss": 137,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/split/3/direct": {
+      "correct": 340,
+      "detected": 0,
+      "empty": 0,
+      "held": 44,
+      "loss": 44,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/split/3/joint": {
+      "correct": 340,
+      "detected": 0,
+      "empty": 0,
+      "held": 44,
+      "loss": 44,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/split/4/direct": {
+      "correct": 340,
+      "detected": 0,
+      "empty": 0,
+      "held": 44,
+      "loss": 44,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/stable/split/4/joint": {
+      "correct": 340,
+      "detected": 0,
+      "empty": 0,
+      "held": 44,
+      "loss": 44,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/coverage/0/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/coverage/0/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/coverage/1/direct": {
+      "correct": 18,
+      "detected": 9,
+      "empty": 0,
+      "held": 366,
+      "loss": 366,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/coverage/1/joint": {
+      "correct": 18,
+      "detected": 9,
+      "empty": 0,
+      "held": 366,
+      "loss": 366,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/coverage/2/direct": {
+      "correct": 35,
+      "detected": 16,
+      "empty": 0,
+      "held": 349,
+      "loss": 349,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/coverage/2/joint": {
+      "correct": 35,
+      "detected": 16,
+      "empty": 0,
+      "held": 349,
+      "loss": 349,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/coverage/3/direct": {
+      "correct": 57,
+      "detected": 23,
+      "empty": 0,
+      "held": 327,
+      "loss": 327,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/coverage/3/joint": {
+      "correct": 57,
+      "detected": 23,
+      "empty": 0,
+      "held": 327,
+      "loss": 327,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/coverage/4/direct": {
+      "correct": 101,
+      "detected": 27,
+      "empty": 0,
+      "held": 283,
+      "loss": 283,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/coverage/4/joint": {
+      "correct": 101,
+      "detected": 27,
+      "empty": 0,
+      "held": 283,
+      "loss": 283,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/random/0/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/random/0/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/random/1/direct": {
+      "correct": 20,
+      "detected": 10,
+      "empty": 0,
+      "held": 364,
+      "loss": 364,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/random/1/joint": {
+      "correct": 20,
+      "detected": 10,
+      "empty": 0,
+      "held": 364,
+      "loss": 364,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/random/2/direct": {
+      "correct": 38,
+      "detected": 16,
+      "empty": 0,
+      "held": 346,
+      "loss": 346,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/random/2/joint": {
+      "correct": 38,
+      "detected": 16,
+      "empty": 0,
+      "held": 346,
+      "loss": 346,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/random/3/direct": {
+      "correct": 57,
+      "detected": 23,
+      "empty": 0,
+      "held": 327,
+      "loss": 327,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/random/3/joint": {
+      "correct": 57,
+      "detected": 23,
+      "empty": 0,
+      "held": 327,
+      "loss": 327,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/random/4/direct": {
+      "correct": 101,
+      "detected": 27,
+      "empty": 0,
+      "held": 283,
+      "loss": 283,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/random/4/joint": {
+      "correct": 101,
+      "detected": 27,
+      "empty": 0,
+      "held": 283,
+      "loss": 283,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/split/0/direct": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/split/0/joint": {
+      "correct": 0,
+      "detected": 0,
+      "empty": 0,
+      "held": 384,
+      "loss": 384,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/split/1/direct": {
+      "correct": 71,
+      "detected": 32,
+      "empty": 0,
+      "held": 313,
+      "loss": 313,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/split/1/joint": {
+      "correct": 71,
+      "detected": 32,
+      "empty": 0,
+      "held": 313,
+      "loss": 313,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/split/2/direct": {
+      "correct": 245,
+      "detected": 32,
+      "empty": 0,
+      "held": 139,
+      "loss": 139,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/split/2/joint": {
+      "correct": 245,
+      "detected": 32,
+      "empty": 0,
+      "held": 139,
+      "loss": 139,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/split/3/direct": {
+      "correct": 340,
+      "detected": 32,
+      "empty": 0,
+      "held": 44,
+      "loss": 44,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/split/3/joint": {
+      "correct": 340,
+      "detected": 32,
+      "empty": 0,
+      "held": 44,
+      "loss": 44,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/split/4/direct": {
+      "correct": 340,
+      "detected": 32,
+      "empty": 0,
+      "held": 44,
+      "loss": 44,
+      "shared_errors": 0,
+      "wrong": 0
+    },
+    "open/whole/split/4/joint": {
+      "correct": 340,
+      "detected": 32,
+      "empty": 0,
+      "held": 44,
+      "loss": 44,
+      "shared_errors": 0,
+      "wrong": 0
+    }
+  },
+  "margins": {
+    "coverage": {
+      "minimum_drop": 680,
+      "total": 716
+    },
+    "random": {
+      "minimum_drop": 680,
+      "total": 716
+    }
+  },
+  "passed": false,
+  "trace": "6438d2039ebf91f199441bbf208b554fab6f4314fa383a9302a82c086acbfa94"
+}

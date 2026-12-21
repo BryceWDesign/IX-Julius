@@ -1,0 +1,114 @@
+{
+  "clean/directed/0": {
+    "correct": 2013,
+    "held": 35,
+    "loss4": 425,
+    "questions": 285,
+    "wrong": 0
+  },
+  "clean/directed/1": {
+    "correct": 1277,
+    "held": 771,
+    "loss4": 3596,
+    "questions": 512,
+    "wrong": 0
+  },
+  "clean/split/0": {
+    "correct": 2032,
+    "held": 16,
+    "loss4": 353,
+    "questions": 289,
+    "wrong": 0
+  },
+  "clean/split/1": {
+    "correct": 1196,
+    "held": 852,
+    "loss4": 3920,
+    "questions": 512,
+    "wrong": 0
+  },
+  "four/directed/0": {
+    "correct": 28,
+    "held": 448,
+    "loss4": 2659,
+    "questions": 3,
+    "wrong": 36
+  },
+  "four/directed/1": {
+    "correct": 129,
+    "held": 130,
+    "loss4": 6642,
+    "questions": 50,
+    "wrong": 253
+  },
+  "four/split/0": {
+    "correct": 28,
+    "held": 448,
+    "loss4": 2660,
+    "questions": 4,
+    "wrong": 36
+  },
+  "four/split/1": {
+    "correct": 130,
+    "held": 137,
+    "loss4": 6488,
+    "questions": 60,
+    "wrong": 245
+  },
+  "hidden/directed/0": {
+    "correct": 0,
+    "held": 0,
+    "loss4": 12340,
+    "questions": 52,
+    "wrong": 512
+  },
+  "hidden/directed/1": {
+    "correct": 0,
+    "held": 91,
+    "loss4": 10596,
+    "questions": 128,
+    "wrong": 421
+  },
+  "hidden/split/0": {
+    "correct": 0,
+    "held": 0,
+    "loss4": 12341,
+    "questions": 53,
+    "wrong": 512
+  },
+  "hidden/split/1": {
+    "correct": 0,
+    "held": 147,
+    "loss4": 9476,
+    "questions": 128,
+    "wrong": 365
+  },
+  "noisy/directed/0": {
+    "correct": 639,
+    "held": 1139,
+    "loss4": 11136,
+    "questions": 100,
+    "wrong": 270
+  },
+  "noisy/directed/1": {
+    "correct": 1737,
+    "held": 311,
+    "loss4": 1708,
+    "questions": 464,
+    "wrong": 0
+  },
+  "noisy/split/0": {
+    "correct": 629,
+    "held": 1148,
+    "loss4": 11197,
+    "questions": 101,
+    "wrong": 271
+  },
+  "noisy/split/1": {
+    "correct": 1675,
+    "held": 373,
+    "loss4": 1954,
+    "questions": 462,
+    "wrong": 0
+  }
+}

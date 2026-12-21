@@ -1,0 +1,5142 @@
+{
+  "rows": [
+    {
+      "results": [
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "stable",
+          "x": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "probe_prediction": 1,
+          "world": "stable",
+          "x": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "region",
+          "x": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "blocked": true,
+          "calls": 0,
+          "labels": [
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "probe_prediction": 1,
+          "world": "region",
+          "x": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "isolated",
+          "x": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "probe_prediction": 1,
+          "world": "isolated",
+          "x": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "y": 1
+        }
+      ],
+      "seed": 51001,
+      "vincent": {
+        "coverage_probe": {
+          "missing_projections": 1,
+          "worst_case_eliminated": 1,
+          "x": [
+            1,
+            1,
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        "fit_count": 3,
+        "next_inquiry": {
+          "worst_case_eliminated": 1,
+          "x": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ]
+        },
+        "search_truncated": false,
+        "work": {
+          "and_pair_checks": 28,
+          "local_table_projections": 5120,
+          "matched_encodings": 25,
+          "or_pair_checks": 51,
+          "partitions": 10,
+          "xor_signature_lookups": 2560
+        }
+      },
+      "zero": {
+        "calls": 16,
+        "child": "ea191f1c79a9c6eb8a13365bdbcf1d6b74331ac0ca95368f880bf3d0089cec70",
+        "cold_admitted": false,
+        "parent": "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+        "pre": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "program": {
+          "features": [
+            [
+              "raw",
+              1,
+              0
+            ],
+            [
+              "call",
+              "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+              [
+                0
+              ]
+            ]
+          ],
+          "kind": "table",
+          "rows": [
+            [
+              [
+                0,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "results": [
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "stable",
+          "x": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "stable",
+          "x": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "blocked": true,
+          "calls": 0,
+          "labels": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "policy": "shuffled",
+          "post": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "probe_prediction": 0,
+          "world": "region",
+          "x": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "blocked": true,
+          "calls": 0,
+          "labels": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "policy": "vincent",
+          "post": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "probe_prediction": 0,
+          "world": "region",
+          "x": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "isolated",
+          "x": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "isolated",
+          "x": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "y": 0
+        }
+      ],
+      "seed": 51002,
+      "vincent": {
+        "coverage_probe": {
+          "missing_projections": 1,
+          "worst_case_eliminated": 1,
+          "x": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        "fit_count": 2,
+        "next_inquiry": {
+          "worst_case_eliminated": 1,
+          "x": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        "search_truncated": false,
+        "work": {
+          "and_pair_checks": 29,
+          "local_table_projections": 5120,
+          "matched_encodings": 24,
+          "or_pair_checks": 44,
+          "partitions": 10,
+          "xor_signature_lookups": 2560
+        }
+      },
+      "zero": {
+        "calls": 16,
+        "child": "94448481df0d3548697d5ae2a7fed0669209596b96f0dbaf0db5df67d5d2edea",
+        "cold_admitted": false,
+        "parent": "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+        "pre": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "program": {
+          "features": [
+            [
+              "raw",
+              1,
+              0
+            ],
+            [
+              "call",
+              "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+              [
+                0
+              ]
+            ]
+          ],
+          "kind": "table",
+          "rows": [
+            [
+              [
+                0,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "results": [
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "stable",
+          "x": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "stable",
+          "x": [
+            0,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "region",
+          "x": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "blocked": true,
+          "calls": 0,
+          "labels": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "policy": "vincent",
+          "post": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "probe_prediction": 0,
+          "world": "region",
+          "x": [
+            0,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "isolated",
+          "x": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "isolated",
+          "x": [
+            0,
+            1,
+            0,
+            1,
+            1,
+            1
+          ],
+          "y": 0
+        }
+      ],
+      "seed": 51003,
+      "vincent": {
+        "coverage_probe": {
+          "missing_projections": 1,
+          "worst_case_eliminated": 1,
+          "x": [
+            0,
+            1,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        "fit_count": 2,
+        "next_inquiry": {
+          "worst_case_eliminated": 1,
+          "x": [
+            0,
+            1,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        "search_truncated": false,
+        "work": {
+          "and_pair_checks": 26,
+          "local_table_projections": 5120,
+          "matched_encodings": 24,
+          "or_pair_checks": 36,
+          "partitions": 10,
+          "xor_signature_lookups": 2560
+        }
+      },
+      "zero": {
+        "calls": 16,
+        "child": "993a4358434859eeba125530a30e5a482326a78a1fc169df5e0d339bfd9687d9",
+        "cold_admitted": false,
+        "parent": "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+        "pre": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "program": {
+          "features": [
+            [
+              "raw",
+              1,
+              0
+            ],
+            [
+              "call",
+              "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+              [
+                0
+              ]
+            ]
+          ],
+          "kind": "table",
+          "rows": [
+            [
+              [
+                0,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "results": [
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "probe_prediction": 1,
+          "world": "stable",
+          "x": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "probe_prediction": 1,
+          "world": "stable",
+          "x": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "probe_prediction": 1,
+          "world": "region",
+          "x": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "blocked": true,
+          "calls": 0,
+          "labels": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "probe_prediction": 1,
+          "world": "region",
+          "x": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "probe_prediction": 1,
+          "world": "isolated",
+          "x": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "probe_prediction": 1,
+          "world": "isolated",
+          "x": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "y": 1
+        }
+      ],
+      "seed": 51004,
+      "vincent": {
+        "coverage_probe": {
+          "missing_projections": 1,
+          "worst_case_eliminated": 2,
+          "x": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "fit_count": 5,
+        "next_inquiry": {
+          "worst_case_eliminated": 2,
+          "x": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "search_truncated": false,
+        "work": {
+          "and_pair_checks": 86,
+          "local_table_projections": 5120,
+          "matched_encodings": 27,
+          "or_pair_checks": 26,
+          "partitions": 10,
+          "xor_signature_lookups": 2560
+        }
+      },
+      "zero": {
+        "calls": 16,
+        "child": "4452636dac51e77d7c960cef8295d6fa40a9cd9d0a7c69c38dbddd8b602ff249",
+        "cold_admitted": false,
+        "parent": "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+        "pre": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "program": {
+          "features": [
+            [
+              "raw",
+              1,
+              0
+            ],
+            [
+              "call",
+              "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+              [
+                0
+              ]
+            ]
+          ],
+          "kind": "table",
+          "rows": [
+            [
+              [
+                0,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "results": [
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "stable",
+          "x": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "stable",
+          "x": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "region",
+          "x": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "blocked": true,
+          "calls": 0,
+          "labels": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "probe_prediction": 0,
+          "world": "region",
+          "x": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "isolated",
+          "x": [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "isolated",
+          "x": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "y": 0
+        }
+      ],
+      "seed": 51005,
+      "vincent": {
+        "coverage_probe": {
+          "missing_projections": 1,
+          "worst_case_eliminated": 2,
+          "x": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        "fit_count": 4,
+        "next_inquiry": {
+          "worst_case_eliminated": 2,
+          "x": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        "search_truncated": false,
+        "work": {
+          "and_pair_checks": 44,
+          "local_table_projections": 5120,
+          "matched_encodings": 26,
+          "or_pair_checks": 47,
+          "partitions": 10,
+          "xor_signature_lookups": 2560
+        }
+      },
+      "zero": {
+        "calls": 16,
+        "child": "731ee381fa6d2ef7560c99744f049c01d2f0ba212ea4d094b6ecde88a551d021",
+        "cold_admitted": false,
+        "parent": "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+        "pre": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "program": {
+          "features": [
+            [
+              "raw",
+              1,
+              0
+            ],
+            [
+              "call",
+              "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+              [
+                0
+              ]
+            ]
+          ],
+          "kind": "table",
+          "rows": [
+            [
+              [
+                0,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "results": [
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "probe_prediction": 1,
+          "world": "stable",
+          "x": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "policy": "vincent",
+          "post": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "probe_prediction": 0,
+          "world": "stable",
+          "x": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "probe_prediction": 1,
+          "world": "region",
+          "x": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "blocked": true,
+          "calls": 0,
+          "labels": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "probe_prediction": 0,
+          "world": "region",
+          "x": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "probe_prediction": 1,
+          "world": "isolated",
+          "x": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "policy": "vincent",
+          "post": [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          "probe_prediction": 0,
+          "world": "isolated",
+          "x": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          "y": 0
+        }
+      ],
+      "seed": 51006,
+      "vincent": {
+        "coverage_probe": {
+          "missing_projections": 1,
+          "worst_case_eliminated": 1,
+          "x": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "fit_count": 2,
+        "next_inquiry": {
+          "worst_case_eliminated": 1,
+          "x": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "search_truncated": false,
+        "work": {
+          "and_pair_checks": 28,
+          "local_table_projections": 5120,
+          "matched_encodings": 24,
+          "or_pair_checks": 27,
+          "partitions": 10,
+          "xor_signature_lookups": 2560
+        }
+      },
+      "zero": {
+        "calls": 16,
+        "child": "7c26a4d1c5296c7d5a2be7a1f373a2a97ffd977138522134b2e2be3b90d9d00e",
+        "cold_admitted": false,
+        "parent": "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+        "pre": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "program": {
+          "features": [
+            [
+              "raw",
+              1,
+              0
+            ],
+            [
+              "call",
+              "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+              [
+                0
+              ]
+            ]
+          ],
+          "kind": "table",
+          "rows": [
+            [
+              [
+                0,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "results": [
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "probe_prediction": 1,
+          "world": "stable",
+          "x": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "stable",
+          "x": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "policy": "shuffled",
+          "post": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "probe_prediction": 1,
+          "world": "region",
+          "x": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "blocked": true,
+          "calls": 0,
+          "labels": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "policy": "vincent",
+          "post": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "probe_prediction": 0,
+          "world": "region",
+          "x": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "probe_prediction": 1,
+          "world": "isolated",
+          "x": [
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "isolated",
+          "x": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "y": 0
+        }
+      ],
+      "seed": 51007,
+      "vincent": {
+        "coverage_probe": {
+          "missing_projections": 1,
+          "worst_case_eliminated": 1,
+          "x": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        "fit_count": 2,
+        "next_inquiry": {
+          "worst_case_eliminated": 1,
+          "x": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        "search_truncated": false,
+        "work": {
+          "and_pair_checks": 26,
+          "local_table_projections": 5120,
+          "matched_encodings": 26,
+          "or_pair_checks": 76,
+          "partitions": 10,
+          "xor_signature_lookups": 2560
+        }
+      },
+      "zero": {
+        "calls": 16,
+        "child": "8f431a47acc9de7d013c96ed3f478fcf4941837fb4be4af51705d3f8ca11d012",
+        "cold_admitted": false,
+        "parent": "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+        "pre": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "program": {
+          "features": [
+            [
+              "raw",
+              1,
+              0
+            ],
+            [
+              "call",
+              "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+              [
+                0
+              ]
+            ]
+          ],
+          "kind": "table",
+          "rows": [
+            [
+              [
+                0,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "results": [
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "policy": "shuffled",
+          "post": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "probe_prediction": 1,
+          "world": "stable",
+          "x": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "policy": "vincent",
+          "post": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "probe_prediction": 0,
+          "world": "stable",
+          "x": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "probe_prediction": 1,
+          "world": "region",
+          "x": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "blocked": true,
+          "calls": 0,
+          "labels": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "probe_prediction": 0,
+          "world": "region",
+          "x": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "policy": "shuffled",
+          "post": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "probe_prediction": 1,
+          "world": "isolated",
+          "x": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "policy": "vincent",
+          "post": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "probe_prediction": 0,
+          "world": "isolated",
+          "x": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "y": 0
+        }
+      ],
+      "seed": 51008,
+      "vincent": {
+        "coverage_probe": {
+          "missing_projections": 1,
+          "worst_case_eliminated": 2,
+          "x": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "fit_count": 4,
+        "next_inquiry": {
+          "worst_case_eliminated": 2,
+          "x": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "search_truncated": false,
+        "work": {
+          "and_pair_checks": 56,
+          "local_table_projections": 5120,
+          "matched_encodings": 26,
+          "or_pair_checks": 41,
+          "partitions": 10,
+          "xor_signature_lookups": 2560
+        }
+      },
+      "zero": {
+        "calls": 16,
+        "child": "16481f53b2d949601fb82c17a5942b56af399b79e7295c073d375c4075ac94a8",
+        "cold_admitted": false,
+        "parent": "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+        "pre": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "program": {
+          "features": [
+            [
+              "raw",
+              1,
+              0
+            ],
+            [
+              "call",
+              "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+              [
+                0
+              ]
+            ]
+          ],
+          "kind": "table",
+          "rows": [
+            [
+              [
+                0,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "results": [
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "probe_prediction": 0,
+          "world": "stable",
+          "x": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "policy": "vincent",
+          "post": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "probe_prediction": 0,
+          "world": "stable",
+          "x": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "probe_prediction": 0,
+          "world": "region",
+          "x": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "blocked": true,
+          "calls": 0,
+          "labels": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "probe_prediction": 0,
+          "world": "region",
+          "x": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "probe_prediction": 0,
+          "world": "isolated",
+          "x": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "policy": "vincent",
+          "post": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "probe_prediction": 0,
+          "world": "isolated",
+          "x": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "y": 0
+        }
+      ],
+      "seed": 51009,
+      "vincent": {
+        "coverage_probe": {
+          "missing_projections": 1,
+          "worst_case_eliminated": 1,
+          "x": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "fit_count": 2,
+        "next_inquiry": {
+          "worst_case_eliminated": 1,
+          "x": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "search_truncated": false,
+        "work": {
+          "and_pair_checks": 39,
+          "local_table_projections": 5120,
+          "matched_encodings": 24,
+          "or_pair_checks": 28,
+          "partitions": 10,
+          "xor_signature_lookups": 2560
+        }
+      },
+      "zero": {
+        "calls": 16,
+        "child": "db82738d8105431e875efae0244a0b97b9c2e25bd5b27be759e2186ffbc55023",
+        "cold_admitted": false,
+        "parent": "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+        "pre": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "program": {
+          "features": [
+            [
+              "raw",
+              1,
+              0
+            ],
+            [
+              "call",
+              "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+              [
+                0
+              ]
+            ]
+          ],
+          "kind": "table",
+          "rows": [
+            [
+              [
+                0,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "results": [
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "probe_prediction": 0,
+          "world": "stable",
+          "x": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "policy": "vincent",
+          "post": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "probe_prediction": 0,
+          "world": "stable",
+          "x": [
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "probe_prediction": 0,
+          "world": "region",
+          "x": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "blocked": true,
+          "calls": 0,
+          "labels": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "probe_prediction": 0,
+          "world": "region",
+          "x": [
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "probe_prediction": 0,
+          "world": "isolated",
+          "x": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "policy": "vincent",
+          "post": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "probe_prediction": 0,
+          "world": "isolated",
+          "x": [
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "y": 0
+        }
+      ],
+      "seed": 51010,
+      "vincent": {
+        "coverage_probe": {
+          "missing_projections": 1,
+          "worst_case_eliminated": 1,
+          "x": [
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "fit_count": 2,
+        "next_inquiry": {
+          "worst_case_eliminated": 1,
+          "x": [
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ]
+        },
+        "search_truncated": false,
+        "work": {
+          "and_pair_checks": 26,
+          "local_table_projections": 5120,
+          "matched_encodings": 24,
+          "or_pair_checks": 31,
+          "partitions": 10,
+          "xor_signature_lookups": 2560
+        }
+      },
+      "zero": {
+        "calls": 16,
+        "child": "2e7f4ba80fe5da626930e303f9e0b6f426d04606763be80cfc1a10bcb3a56835",
+        "cold_admitted": false,
+        "parent": "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+        "pre": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "program": {
+          "features": [
+            [
+              "raw",
+              1,
+              0
+            ],
+            [
+              "call",
+              "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+              [
+                0
+              ]
+            ]
+          ],
+          "kind": "table",
+          "rows": [
+            [
+              [
+                0,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "results": [
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "stable",
+          "x": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "stable",
+          "x": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "blocked": true,
+          "calls": 0,
+          "labels": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "probe_prediction": 0,
+          "world": "region",
+          "x": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "blocked": true,
+          "calls": 0,
+          "labels": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "probe_prediction": 0,
+          "world": "region",
+          "x": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "isolated",
+          "x": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "isolated",
+          "x": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "y": 0
+        }
+      ],
+      "seed": 51011,
+      "vincent": {
+        "coverage_probe": {
+          "missing_projections": 1,
+          "worst_case_eliminated": 1,
+          "x": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        "fit_count": 3,
+        "next_inquiry": {
+          "worst_case_eliminated": 1,
+          "x": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        "search_truncated": false,
+        "work": {
+          "and_pair_checks": 28,
+          "local_table_projections": 5120,
+          "matched_encodings": 25,
+          "or_pair_checks": 54,
+          "partitions": 10,
+          "xor_signature_lookups": 2560
+        }
+      },
+      "zero": {
+        "calls": 16,
+        "child": "21f5f377c3384d172826585fd0eba00febd1f3f8d41860b9770c0ee1a946972b",
+        "cold_admitted": false,
+        "parent": "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+        "pre": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "program": {
+          "features": [
+            [
+              "raw",
+              1,
+              0
+            ],
+            [
+              "call",
+              "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+              [
+                0
+              ]
+            ]
+          ],
+          "kind": "table",
+          "rows": [
+            [
+              [
+                0,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "results": [
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "probe_prediction": 0,
+          "world": "stable",
+          "x": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "policy": "vincent",
+          "post": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "probe_prediction": 0,
+          "world": "stable",
+          "x": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "probe_prediction": 0,
+          "world": "region",
+          "x": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "blocked": true,
+          "calls": 0,
+          "labels": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "probe_prediction": 0,
+          "world": "region",
+          "x": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "probe_prediction": 0,
+          "world": "isolated",
+          "x": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "policy": "vincent",
+          "post": [
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "probe_prediction": 0,
+          "world": "isolated",
+          "x": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ],
+          "y": 0
+        }
+      ],
+      "seed": 51012,
+      "vincent": {
+        "coverage_probe": {
+          "missing_projections": 1,
+          "worst_case_eliminated": 1,
+          "x": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        "fit_count": 2,
+        "next_inquiry": {
+          "worst_case_eliminated": 1,
+          "x": [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1
+          ]
+        },
+        "search_truncated": false,
+        "work": {
+          "and_pair_checks": 28,
+          "local_table_projections": 5120,
+          "matched_encodings": 24,
+          "or_pair_checks": 40,
+          "partitions": 10,
+          "xor_signature_lookups": 2560
+        }
+      },
+      "zero": {
+        "calls": 16,
+        "child": "d9d50f5f4d729109ead87602b95a42cbe392da6a5fe7490d0e19a0005436bfa9",
+        "cold_admitted": false,
+        "parent": "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+        "pre": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "program": {
+          "features": [
+            [
+              "raw",
+              1,
+              0
+            ],
+            [
+              "call",
+              "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+              [
+                0
+              ]
+            ]
+          ],
+          "kind": "table",
+          "rows": [
+            [
+              [
+                0,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "results": [
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_prediction": 1,
+          "world": "stable",
+          "x": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "stable",
+          "x": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_prediction": 1,
+          "world": "region",
+          "x": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "blocked": true,
+          "calls": 0,
+          "labels": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "policy": "vincent",
+          "post": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "probe_prediction": 0,
+          "world": "region",
+          "x": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_prediction": 1,
+          "world": "isolated",
+          "x": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "isolated",
+          "x": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "y": 0
+        }
+      ],
+      "seed": 51013,
+      "vincent": {
+        "coverage_probe": {
+          "missing_projections": 1,
+          "worst_case_eliminated": 1,
+          "x": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "fit_count": 2,
+        "next_inquiry": {
+          "worst_case_eliminated": 1,
+          "x": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "search_truncated": false,
+        "work": {
+          "and_pair_checks": 25,
+          "local_table_projections": 5120,
+          "matched_encodings": 26,
+          "or_pair_checks": 120,
+          "partitions": 10,
+          "xor_signature_lookups": 2560
+        }
+      },
+      "zero": {
+        "calls": 16,
+        "child": "1aeb9f87b48ca195028300fa4e81ccb773c1265f3cea8bd46a92bc021c1c3da8",
+        "cold_admitted": false,
+        "parent": "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+        "pre": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "program": {
+          "features": [
+            [
+              "raw",
+              1,
+              0
+            ],
+            [
+              "call",
+              "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+              [
+                0
+              ]
+            ]
+          ],
+          "kind": "table",
+          "rows": [
+            [
+              [
+                0,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "results": [
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "probe_prediction": 1,
+          "world": "stable",
+          "x": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "probe_prediction": 1,
+          "world": "stable",
+          "x": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "probe_prediction": 1,
+          "world": "region",
+          "x": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "blocked": true,
+          "calls": 0,
+          "labels": [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "policy": "vincent",
+          "post": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "probe_prediction": 1,
+          "world": "region",
+          "x": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "probe_prediction": 1,
+          "world": "isolated",
+          "x": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "probe_prediction": 1,
+          "world": "isolated",
+          "x": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "y": 1
+        }
+      ],
+      "seed": 51014,
+      "vincent": {
+        "coverage_probe": {
+          "missing_projections": 1,
+          "worst_case_eliminated": 1,
+          "x": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        "fit_count": 2,
+        "next_inquiry": {
+          "worst_case_eliminated": 1,
+          "x": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        "search_truncated": false,
+        "work": {
+          "and_pair_checks": 28,
+          "local_table_projections": 5120,
+          "matched_encodings": 24,
+          "or_pair_checks": 26,
+          "partitions": 10,
+          "xor_signature_lookups": 2560
+        }
+      },
+      "zero": {
+        "calls": 16,
+        "child": "09f0563ff234bb5d714687ef8fd70c0013c8a3fc46cbda5387a71f2e1e63409c",
+        "cold_admitted": false,
+        "parent": "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+        "pre": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "program": {
+          "features": [
+            [
+              "raw",
+              1,
+              0
+            ],
+            [
+              "call",
+              "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+              [
+                0
+              ]
+            ]
+          ],
+          "kind": "table",
+          "rows": [
+            [
+              [
+                0,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "results": [
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "policy": "shuffled",
+          "post": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "probe_prediction": 0,
+          "world": "stable",
+          "x": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "policy": "vincent",
+          "post": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "probe_prediction": 0,
+          "world": "stable",
+          "x": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "probe_prediction": 0,
+          "world": "region",
+          "x": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "blocked": true,
+          "calls": 0,
+          "labels": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "probe_prediction": 0,
+          "world": "region",
+          "x": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "policy": "shuffled",
+          "post": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "probe_prediction": 0,
+          "world": "isolated",
+          "x": [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "policy": "vincent",
+          "post": [
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1
+          ],
+          "probe_prediction": 0,
+          "world": "isolated",
+          "x": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "y": 0
+        }
+      ],
+      "seed": 51015,
+      "vincent": {
+        "coverage_probe": {
+          "missing_projections": 2,
+          "worst_case_eliminated": 2,
+          "x": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "fit_count": 4,
+        "next_inquiry": {
+          "worst_case_eliminated": 2,
+          "x": [
+            1,
+            0,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "search_truncated": false,
+        "work": {
+          "and_pair_checks": 45,
+          "local_table_projections": 5120,
+          "matched_encodings": 27,
+          "or_pair_checks": 29,
+          "partitions": 10,
+          "xor_signature_lookups": 2560
+        }
+      },
+      "zero": {
+        "calls": 16,
+        "child": "d19ee97198e0b4e2870fc20adcdff37eccdd1113758ac7cccaaab24f340adab7",
+        "cold_admitted": false,
+        "parent": "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+        "pre": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "program": {
+          "features": [
+            [
+              "raw",
+              1,
+              0
+            ],
+            [
+              "call",
+              "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+              [
+                0
+              ]
+            ]
+          ],
+          "kind": "table",
+          "rows": [
+            [
+              [
+                0,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "results": [
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "stable",
+          "x": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "stable",
+          "x": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "region",
+          "x": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "blocked": true,
+          "calls": 0,
+          "labels": [
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          "policy": "vincent",
+          "post": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "probe_prediction": 0,
+          "world": "region",
+          "x": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "y": 1
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "policy": "shuffled",
+          "post": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "isolated",
+          "x": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            1
+          ],
+          "y": 0
+        },
+        {
+          "blocked": false,
+          "calls": 16,
+          "labels": [
+            0,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "policy": "vincent",
+          "post": [
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          "probe_prediction": 0,
+          "world": "isolated",
+          "x": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "y": 0
+        }
+      ],
+      "seed": 51016,
+      "vincent": {
+        "coverage_probe": {
+          "missing_projections": 1,
+          "worst_case_eliminated": 2,
+          "x": [
+            1,
+            0,
+            0,
+            1,
+            1,
+            1
+          ]
+        },
+        "fit_count": 4,
+        "next_inquiry": {
+          "worst_case_eliminated": 2,
+          "x": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "search_truncated": false,
+        "work": {
+          "and_pair_checks": 38,
+          "local_table_projections": 5120,
+          "matched_encodings": 28,
+          "or_pair_checks": 32,
+          "partitions": 10,
+          "xor_signature_lookups": 2560
+        }
+      },
+      "zero": {
+        "calls": 16,
+        "child": "19c35f3018fd8c50b2eeb3f1598ce42fdc6ae5e297fdc2b4c6ec2f8ad5f3abe8",
+        "cold_admitted": false,
+        "parent": "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+        "pre": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "program": {
+          "features": [
+            [
+              "raw",
+              1,
+              0
+            ],
+            [
+              "call",
+              "9e8969139bfd37cd6b50f7c48c55bd5141b7bfa744740d2b5271be9776f6aea7",
+              [
+                0
+              ]
+            ]
+          ],
+          "kind": "table",
+          "rows": [
+            [
+              [
+                0,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              0
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "summary": {
+    "cold_admissions": 0,
+    "fallbacks": 0,
+    "totals": {
+      "isolated_shuffled": {
+        "blocked": 0,
+        "correct": 112,
+        "wrong": 16
+      },
+      "isolated_vincent": {
+        "blocked": 0,
+        "correct": 112,
+        "wrong": 16
+      },
+      "region_shuffled": {
+        "blocked": 2,
+        "correct": 28,
+        "held": 16,
+        "wrong": 84
+      },
+      "region_vincent": {
+        "blocked": 16,
+        "held": 128
+      },
+      "stable_shuffled": {
+        "blocked": 0,
+        "correct": 128
+      },
+      "stable_vincent": {
+        "blocked": 0,
+        "correct": 128
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+test_anchor_is_acquired_and_executable (test_cumulative_v10.CumulativeTests.test_anchor_is_acquired_and_executable) ... ok
+test_bad_dependency_mapping (test_cumulative_v10.CumulativeTests.test_bad_dependency_mapping) ... ok
+test_bank_copy (test_cumulative_v10.CumulativeTests.test_bank_copy) ... ok
+test_budget_no_imputation (test_cumulative_v10.CumulativeTests.test_budget_no_imputation) ... ok
+test_call_mapping (test_cumulative_v10.CumulativeTests.test_call_mapping) ... ok
+test_conflicting_table (test_cumulative_v10.CumulativeTests.test_conflicting_table) ... ok
+test_denial_halts (test_cumulative_v10.CumulativeTests.test_denial_halts) ... ok
+test_duplicate_table_inputs (test_cumulative_v10.CumulativeTests.test_duplicate_table_inputs) ... ok
+test_episode_local_cache (test_cumulative_v10.CumulativeTests.test_episode_local_cache) ... ok
+test_fit_composes_features (test_cumulative_v10.CumulativeTests.test_fit_composes_features) ... ok
+test_missing_dependency (test_cumulative_v10.CumulativeTests.test_missing_dependency) ... ok
+test_missing_table_data (test_cumulative_v10.CumulativeTests.test_missing_table_data) ... ok
+test_nonbinary_data_rejected (test_cumulative_v10.CumulativeTests.test_nonbinary_data_rejected) ... ok
+test_pair_remove_restore_and_strong_control (test_cumulative_v10.CumulativeTests.test_pair_remove_restore_and_strong_control) ... ok
+test_raw_tree_can_use_partial_paths (test_cumulative_v10.CumulativeTests.test_raw_tree_can_use_partial_paths) ... ok
+test_raw_tree_no_missing_imputation (test_cumulative_v10.CumulativeTests.test_raw_tree_no_missing_imputation) ... ok
+test_restore_json (test_cumulative_v10.CumulativeTests.test_restore_json) ... ok
+test_scope_no_host_call (test_cumulative_v10.CumulativeTests.test_scope_no_host_call) ... ok
+test_sham_cost (test_cumulative_v10.CumulativeTests.test_sham_cost) ... ok
+test_snapshot_detached_and_closed (test_cumulative_v10.CumulativeTests.test_snapshot_detached_and_closed) ... ok
+test_sparse_pair_raw_evidence_rescues (test_cumulative_v10.CumulativeTests.test_sparse_pair_raw_evidence_rescues) ... ok
+test_tampered_identity (test_cumulative_v10.CumulativeTests.test_tampered_identity) ... ok
+test_triple_dependency_and_blind_shift (test_cumulative_v10.CumulativeTests.test_triple_dependency_and_blind_shift) ... ok
+test_unadmitted_anchor (test_cumulative_v10.CumulativeTests.test_unadmitted_anchor) ... ok
+test_unidentifiable_source (test_cumulative_v10.CumulativeTests.test_unidentifiable_source) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 1.907s
+
+OK

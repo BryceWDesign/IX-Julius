@@ -1,0 +1,3 @@
+# Post-primary release timing check
+
+Review reduced errors, but its first use came after provisional exposure. Replay the same cases under two alternative timing policies. Defer every first-stage answer, or delay only when a candidate was provisionally chosen. No extra data, retuning or change to the second review and final decisions. Treat every delayed answer as a full abstention even if later correct. Compare loss, correct answers sacrificed and wrong answers prevented by profile. Separately compare the observable decision histories in bad_stage and false_rejection through review. Their target rules differ. This is exploratory reuse of the original scenarios.

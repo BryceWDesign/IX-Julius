@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/tmp/zero5/IX-Zero-v9.0.0/tools/verify_organization_v9.py", line 151, in <module>
+    if __name__=='__main__':main()
+                            ~~~~^^
+  File "/tmp/zero5/IX-Zero-v9.0.0/tools/verify_organization_v9.py", line 147, in main
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('evidence',type=Path);p.add_argument('--replay',action='store_true');a=p.parse_args();raw=gzip.decompress(a.evidence.read_bytes()) if a.evidence.suffix=='.gz' else a.evidence.read_bytes();d=json.loads(raw);print(json.dumps(audit(d),sort_keys=True))
+                                                                                                                                                                                                                                      ~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/pathlib/_abc.py", line 625, in read_bytes
+    with self.open(mode='rb') as f:
+         ~~~~~~~~~^^^^^^^^^^^
+  File "/usr/lib/python3.13/pathlib/_local.py", line 539, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '.ixzero-stage3-ci.json'

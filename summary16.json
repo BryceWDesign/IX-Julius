@@ -1,0 +1,3241 @@
+{
+  "certificates": [
+    {
+      "feature_ones": 20,
+      "positive_counts": [
+        10,
+        42
+      ],
+      "seed": 161000,
+      "selected": {
+        "bits": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "cols": [
+          0,
+          3,
+          4,
+          5
+        ]
+      },
+      "status": "accepted"
+    },
+    {
+      "feature_ones": 28,
+      "positive_counts": [
+        14,
+        46
+      ],
+      "seed": 161001,
+      "selected": {
+        "bits": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "cols": [
+          0,
+          2,
+          3,
+          4
+        ]
+      },
+      "status": "accepted"
+    },
+    {
+      "feature_ones": 36,
+      "positive_counts": [
+        18,
+        50
+      ],
+      "seed": 161002,
+      "selected": {
+        "bits": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "cols": [
+          1,
+          3,
+          4,
+          5
+        ]
+      },
+      "status": "accepted"
+    },
+    {
+      "feature_ones": 44,
+      "positive_counts": [
+        22,
+        54
+      ],
+      "seed": 161003,
+      "selected": {
+        "bits": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "cols": [
+          0,
+          1,
+          3,
+          5
+        ]
+      },
+      "status": "accepted"
+    },
+    {
+      "feature_ones": 20,
+      "positive_counts": [
+        10,
+        42
+      ],
+      "seed": 161004,
+      "selected": {
+        "bits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "cols": [
+          0,
+          1,
+          2,
+          5
+        ]
+      },
+      "status": "accepted"
+    },
+    {
+      "feature_ones": 28,
+      "positive_counts": [
+        14,
+        46
+      ],
+      "seed": 161005,
+      "selected": {
+        "bits": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "cols": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "status": "accepted"
+    },
+    {
+      "feature_ones": 36,
+      "positive_counts": [
+        18,
+        50
+      ],
+      "seed": 161006,
+      "selected": {
+        "bits": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "cols": [
+          1,
+          3,
+          4,
+          5
+        ]
+      },
+      "status": "accepted"
+    },
+    {
+      "feature_ones": 44,
+      "positive_counts": [
+        22,
+        54
+      ],
+      "seed": 161007,
+      "selected": {
+        "bits": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1
+        ],
+        "cols": [
+          0,
+          1,
+          2,
+          5
+        ]
+      },
+      "status": "accepted"
+    },
+    {
+      "feature_ones": 20,
+      "positive_counts": [
+        10,
+        42
+      ],
+      "seed": 161008,
+      "selected": {
+        "bits": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "cols": [
+          0,
+          1,
+          2,
+          4
+        ]
+      },
+      "status": "accepted"
+    },
+    {
+      "feature_ones": 28,
+      "positive_counts": [
+        14,
+        46
+      ],
+      "seed": 161009,
+      "selected": {
+        "bits": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "cols": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "status": "accepted"
+    },
+    {
+      "feature_ones": 36,
+      "positive_counts": [
+        18,
+        50
+      ],
+      "seed": 161010,
+      "selected": {
+        "bits": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "cols": [
+          0,
+          2,
+          3,
+          5
+        ]
+      },
+      "status": "accepted"
+    },
+    {
+      "feature_ones": 44,
+      "positive_counts": [
+        22,
+        54
+      ],
+      "seed": 161011,
+      "selected": {
+        "bits": [
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "cols": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "status": "accepted"
+    },
+    {
+      "feature_ones": 20,
+      "positive_counts": [
+        10,
+        42
+      ],
+      "seed": 161012,
+      "selected": {
+        "bits": [
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "cols": [
+          1,
+          3,
+          4,
+          5
+        ]
+      },
+      "status": "accepted"
+    },
+    {
+      "feature_ones": 28,
+      "positive_counts": [
+        14,
+        46
+      ],
+      "seed": 161013,
+      "selected": {
+        "bits": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "cols": [
+          0,
+          1,
+          4,
+          5
+        ]
+      },
+      "status": "accepted"
+    },
+    {
+      "feature_ones": 36,
+      "positive_counts": [
+        18,
+        50
+      ],
+      "seed": 161014,
+      "selected": {
+        "bits": [
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "cols": [
+          0,
+          1,
+          4,
+          5
+        ]
+      },
+      "status": "accepted"
+    },
+    {
+      "feature_ones": 44,
+      "positive_counts": [
+        22,
+        54
+      ],
+      "seed": 161015,
+      "selected": {
+        "bits": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "cols": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      "status": "accepted"
+    }
+  ],
+  "digest": "20092ce249a9dd7b6b436092c2ad00c0aa0a73a85b1ad705ed28e74562bdd66d",
+  "margins": {
+    "161000": {
+      "legacy": 473,
+      "projection": 472,
+      "raw": 473,
+      "same_feature": 0,
+      "sham": 473,
+      "tree": 509
+    },
+    "161001": {
+      "legacy": 473,
+      "projection": 454,
+      "raw": 473,
+      "same_feature": 0,
+      "sham": 473,
+      "tree": 505
+    },
+    "161002": {
+      "legacy": 473,
+      "projection": 472,
+      "raw": 473,
+      "same_feature": 0,
+      "sham": 473,
+      "tree": 501
+    },
+    "161003": {
+      "legacy": 473,
+      "projection": 472,
+      "raw": 473,
+      "same_feature": 0,
+      "sham": 473,
+      "tree": 509
+    },
+    "161004": {
+      "legacy": 473,
+      "projection": 472,
+      "raw": 473,
+      "same_feature": 0,
+      "sham": 473,
+      "tree": 513
+    },
+    "161005": {
+      "legacy": 473,
+      "projection": 472,
+      "raw": 473,
+      "same_feature": 0,
+      "sham": 473,
+      "tree": 513
+    },
+    "161006": {
+      "legacy": 489,
+      "projection": 488,
+      "raw": 489,
+      "same_feature": 0,
+      "sham": 489,
+      "tree": 525
+    },
+    "161007": {
+      "legacy": 468,
+      "projection": 467,
+      "raw": 468,
+      "same_feature": 0,
+      "sham": 468,
+      "tree": 492
+    },
+    "161008": {
+      "legacy": 469,
+      "projection": 468,
+      "raw": 469,
+      "same_feature": 0,
+      "sham": 469,
+      "tree": 513
+    },
+    "161009": {
+      "legacy": 473,
+      "projection": 472,
+      "raw": 473,
+      "same_feature": 0,
+      "sham": 473,
+      "tree": 507
+    },
+    "161010": {
+      "legacy": 473,
+      "projection": 485,
+      "raw": 473,
+      "same_feature": 0,
+      "sham": 473,
+      "tree": 523
+    },
+    "161011": {
+      "legacy": 473,
+      "projection": 478,
+      "raw": 473,
+      "same_feature": 0,
+      "sham": 473,
+      "tree": 507
+    },
+    "161012": {
+      "legacy": 473,
+      "projection": 472,
+      "raw": 473,
+      "same_feature": 0,
+      "sham": 473,
+      "tree": 483
+    },
+    "161013": {
+      "legacy": 473,
+      "projection": 472,
+      "raw": 473,
+      "same_feature": 0,
+      "sham": 473,
+      "tree": 505
+    },
+    "161014": {
+      "legacy": 473,
+      "projection": 472,
+      "raw": 473,
+      "same_feature": 0,
+      "sham": 473,
+      "tree": 509
+    },
+    "161015": {
+      "legacy": 473,
+      "projection": 472,
+      "raw": 473,
+      "same_feature": 0,
+      "sham": 473,
+      "tree": 501
+    },
+    "all": {
+      "legacy": 505,
+      "projection": 504,
+      "raw": 505,
+      "same_feature": 0,
+      "sham": 505,
+      "tree": 541
+    }
+  },
+  "passed": true,
+  "profiles": {
+    "corrupt": {
+      "audit_failed": 16,
+      "legacy_paths": 15888,
+      "projections": 896,
+      "proposals": 3456
+    },
+    "familiar": {
+      "existing": 16,
+      "legacy_paths": 5296,
+      "projections": 0,
+      "proposals": 0
+    },
+    "novel": {
+      "accepted": 16,
+      "admitted_uses_port": 31,
+      "extended_checks": 1440,
+      "four_inputs": 16,
+      "legacy_checks": 672,
+      "legacy_paths": 15888,
+      "projection_checks": 1587,
+      "projections": 896,
+      "proposals": 3456,
+      "recovered": 16,
+      "same_feature_checks": 718,
+      "sham_available": 16,
+      "tree_checks": 14337
+    },
+    "unrelated": {
+      "legacy_paths": 15888,
+      "projections": 0,
+      "proposals": 3456,
+      "unsupported": 16
+    }
+  },
+  "results": {
+    "and": {
+      "agreement": {
+        "compiled": {
+          "correct": 7,
+          "held": 249,
+          "loss": 249,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 7,
+          "held": 249,
+          "loss": 249,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 7,
+          "held": 249,
+          "loss": 249,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 7,
+          "held": 249,
+          "loss": 249,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 7,
+          "held": 246,
+          "loss": 264,
+          "wrong": 3
+        }
+      },
+      "combined": {
+        "compiled": {
+          "correct": 237,
+          "held": 19,
+          "loss": 19,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 237,
+          "held": 19,
+          "loss": 19,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 7,
+          "held": 246,
+          "loss": 264,
+          "wrong": 3
+        },
+        "projection": {
+          "correct": 25,
+          "held": 222,
+          "loss": 276,
+          "wrong": 9
+        },
+        "raw": {
+          "correct": 7,
+          "held": 246,
+          "loss": 264,
+          "wrong": 3
+        },
+        "removed": {
+          "correct": 7,
+          "held": 246,
+          "loss": 264,
+          "wrong": 3
+        },
+        "restored": {
+          "correct": 237,
+          "held": 19,
+          "loss": 19,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 237,
+          "held": 19,
+          "loss": 19,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 7,
+          "held": 246,
+          "loss": 264,
+          "wrong": 3
+        },
+        "tree": {
+          "correct": 99,
+          "held": 128,
+          "loss": 302,
+          "wrong": 29
+        }
+      },
+      "vincent": {
+        "compiled": {
+          "correct": 7,
+          "held": 246,
+          "loss": 264,
+          "wrong": 3
+        },
+        "extended": {
+          "correct": 7,
+          "held": 246,
+          "loss": 264,
+          "wrong": 3
+        },
+        "legacy": {
+          "correct": 7,
+          "held": 246,
+          "loss": 264,
+          "wrong": 3
+        },
+        "projection": {
+          "correct": 7,
+          "held": 246,
+          "loss": 264,
+          "wrong": 3
+        },
+        "raw": {
+          "correct": 7,
+          "held": 246,
+          "loss": 264,
+          "wrong": 3
+        },
+        "removed": {
+          "correct": 7,
+          "held": 246,
+          "loss": 264,
+          "wrong": 3
+        },
+        "restored": {
+          "correct": 7,
+          "held": 246,
+          "loss": 264,
+          "wrong": 3
+        },
+        "same_feature": {
+          "correct": 7,
+          "held": 246,
+          "loss": 264,
+          "wrong": 3
+        },
+        "sham": {
+          "correct": 7,
+          "held": 246,
+          "loss": 264,
+          "wrong": 3
+        },
+        "tree": {
+          "correct": 7,
+          "held": 246,
+          "loss": 264,
+          "wrong": 3
+        }
+      },
+      "zero": {
+        "compiled": {
+          "correct": 240,
+          "held": 16,
+          "loss": 16,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 240,
+          "held": 16,
+          "loss": 16,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 18,
+          "held": 232,
+          "loss": 268,
+          "wrong": 6
+        },
+        "raw": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 240,
+          "held": 16,
+          "loss": 16,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 240,
+          "held": 16,
+          "loss": 16,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 99,
+          "held": 128,
+          "loss": 302,
+          "wrong": 29
+        }
+      }
+    },
+    "corrupt": {
+      "agreement": {
+        "compiled": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 19,
+          "held": 488,
+          "loss": 518,
+          "wrong": 5
+        }
+      },
+      "combined": {
+        "compiled": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "extended": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "legacy": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "projection": {
+          "correct": 50,
+          "held": 449,
+          "loss": 527,
+          "wrong": 13
+        },
+        "raw": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "removed": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "restored": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "same_feature": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "sham": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "tree": {
+          "correct": 203,
+          "held": 258,
+          "loss": 564,
+          "wrong": 51
+        }
+      },
+      "vincent": {
+        "compiled": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "extended": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "legacy": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "projection": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "raw": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "removed": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "restored": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "same_feature": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "sham": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "tree": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        }
+      },
+      "zero": {
+        "compiled": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 31,
+          "held": 475,
+          "loss": 511,
+          "wrong": 6
+        },
+        "raw": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 205,
+          "held": 256,
+          "loss": 562,
+          "wrong": 51
+        }
+      }
+    },
+    "corrupt_shift": {
+      "agreement": {
+        "compiled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "compiled": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        }
+      },
+      "vincent": {
+        "compiled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        }
+      },
+      "zero": {
+        "compiled": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        }
+      }
+    },
+    "familiar": {
+      "agreement": {
+        "compiled": {
+          "correct": 27,
+          "held": 485,
+          "loss": 485,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 27,
+          "held": 485,
+          "loss": 485,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 27,
+          "held": 485,
+          "loss": 485,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 27,
+          "held": 485,
+          "loss": 485,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 27,
+          "held": 485,
+          "loss": 485,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 27,
+          "held": 485,
+          "loss": 485,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 24,
+          "held": 488,
+          "loss": 488,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "compiled": {
+          "correct": 512,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 512,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 512,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 149,
+          "held": 356,
+          "loss": 398,
+          "wrong": 7
+        },
+        "raw": {
+          "correct": 27,
+          "held": 485,
+          "loss": 485,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 512,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 512,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 27,
+          "held": 485,
+          "loss": 485,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 512,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 211,
+          "held": 259,
+          "loss": 511,
+          "wrong": 42
+        }
+      },
+      "vincent": {
+        "compiled": {
+          "correct": 27,
+          "held": 485,
+          "loss": 485,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 27,
+          "held": 485,
+          "loss": 485,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 27,
+          "held": 485,
+          "loss": 485,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 27,
+          "held": 485,
+          "loss": 485,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 27,
+          "held": 485,
+          "loss": 485,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 27,
+          "held": 485,
+          "loss": 485,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 27,
+          "held": 485,
+          "loss": 485,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 27,
+          "held": 485,
+          "loss": 485,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 27,
+          "held": 485,
+          "loss": 485,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 27,
+          "held": 485,
+          "loss": 485,
+          "wrong": 0
+        }
+      },
+      "zero": {
+        "compiled": {
+          "correct": 512,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 512,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 512,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 122,
+          "held": 383,
+          "loss": 425,
+          "wrong": 7
+        },
+        "raw": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 512,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 512,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 512,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 211,
+          "held": 256,
+          "loss": 526,
+          "wrong": 45
+        }
+      }
+    },
+    "familiar_shift": {
+      "agreement": {
+        "compiled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "compiled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        }
+      },
+      "vincent": {
+        "compiled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        }
+      },
+      "zero": {
+        "compiled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        }
+      }
+    },
+    "novel": {
+      "agreement": {
+        "compiled": {
+          "correct": 19,
+          "held": 493,
+          "loss": 493,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 19,
+          "held": 493,
+          "loss": 493,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 19,
+          "held": 493,
+          "loss": 493,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 19,
+          "held": 493,
+          "loss": 493,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 19,
+          "held": 488,
+          "loss": 518,
+          "wrong": 5
+        }
+      },
+      "combined": {
+        "compiled": {
+          "correct": 489,
+          "held": 23,
+          "loss": 23,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 489,
+          "held": 23,
+          "loss": 23,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "projection": {
+          "correct": 50,
+          "held": 449,
+          "loss": 527,
+          "wrong": 13
+        },
+        "raw": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "removed": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "restored": {
+          "correct": 489,
+          "held": 23,
+          "loss": 23,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 489,
+          "held": 23,
+          "loss": 23,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "tree": {
+          "correct": 203,
+          "held": 258,
+          "loss": 564,
+          "wrong": 51
+        }
+      },
+      "vincent": {
+        "compiled": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "extended": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "legacy": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "projection": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "raw": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "removed": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "restored": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "same_feature": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "sham": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "tree": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        }
+      },
+      "zero": {
+        "compiled": {
+          "correct": 496,
+          "held": 16,
+          "loss": 16,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 496,
+          "held": 16,
+          "loss": 16,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 31,
+          "held": 475,
+          "loss": 511,
+          "wrong": 6
+        },
+        "raw": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 496,
+          "held": 16,
+          "loss": 16,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 496,
+          "held": 16,
+          "loss": 16,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 205,
+          "held": 256,
+          "loss": 562,
+          "wrong": 51
+        }
+      }
+    },
+    "novel_shift": {
+      "agreement": {
+        "compiled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "compiled": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        }
+      },
+      "vincent": {
+        "compiled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        }
+      },
+      "zero": {
+        "compiled": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        }
+      }
+    },
+    "or": {
+      "agreement": {
+        "compiled": {
+          "correct": 12,
+          "held": 244,
+          "loss": 244,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 12,
+          "held": 244,
+          "loss": 244,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 12,
+          "held": 244,
+          "loss": 244,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 12,
+          "held": 244,
+          "loss": 244,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 12,
+          "held": 242,
+          "loss": 254,
+          "wrong": 2
+        }
+      },
+      "combined": {
+        "compiled": {
+          "correct": 252,
+          "held": 4,
+          "loss": 4,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 252,
+          "held": 4,
+          "loss": 4,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 12,
+          "held": 240,
+          "loss": 264,
+          "wrong": 4
+        },
+        "projection": {
+          "correct": 25,
+          "held": 227,
+          "loss": 251,
+          "wrong": 4
+        },
+        "raw": {
+          "correct": 12,
+          "held": 240,
+          "loss": 264,
+          "wrong": 4
+        },
+        "removed": {
+          "correct": 12,
+          "held": 240,
+          "loss": 264,
+          "wrong": 4
+        },
+        "restored": {
+          "correct": 252,
+          "held": 4,
+          "loss": 4,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 252,
+          "held": 4,
+          "loss": 4,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 12,
+          "held": 240,
+          "loss": 264,
+          "wrong": 4
+        },
+        "tree": {
+          "correct": 104,
+          "held": 130,
+          "loss": 262,
+          "wrong": 22
+        }
+      },
+      "vincent": {
+        "compiled": {
+          "correct": 12,
+          "held": 240,
+          "loss": 264,
+          "wrong": 4
+        },
+        "extended": {
+          "correct": 12,
+          "held": 240,
+          "loss": 264,
+          "wrong": 4
+        },
+        "legacy": {
+          "correct": 12,
+          "held": 240,
+          "loss": 264,
+          "wrong": 4
+        },
+        "projection": {
+          "correct": 12,
+          "held": 240,
+          "loss": 264,
+          "wrong": 4
+        },
+        "raw": {
+          "correct": 12,
+          "held": 240,
+          "loss": 264,
+          "wrong": 4
+        },
+        "removed": {
+          "correct": 12,
+          "held": 240,
+          "loss": 264,
+          "wrong": 4
+        },
+        "restored": {
+          "correct": 12,
+          "held": 240,
+          "loss": 264,
+          "wrong": 4
+        },
+        "same_feature": {
+          "correct": 12,
+          "held": 240,
+          "loss": 264,
+          "wrong": 4
+        },
+        "sham": {
+          "correct": 12,
+          "held": 240,
+          "loss": 264,
+          "wrong": 4
+        },
+        "tree": {
+          "correct": 12,
+          "held": 240,
+          "loss": 264,
+          "wrong": 4
+        }
+      },
+      "zero": {
+        "compiled": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 13,
+          "held": 243,
+          "loss": 243,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 106,
+          "held": 128,
+          "loss": 260,
+          "wrong": 22
+        }
+      }
+    },
+    "unrelated": {
+      "agreement": {
+        "compiled": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 19,
+          "held": 488,
+          "loss": 518,
+          "wrong": 5
+        }
+      },
+      "combined": {
+        "compiled": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "extended": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "legacy": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "projection": {
+          "correct": 50,
+          "held": 449,
+          "loss": 527,
+          "wrong": 13
+        },
+        "raw": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "removed": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "restored": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "same_feature": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "sham": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "tree": {
+          "correct": 203,
+          "held": 258,
+          "loss": 564,
+          "wrong": 51
+        }
+      },
+      "vincent": {
+        "compiled": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "extended": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "legacy": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "projection": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "raw": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "removed": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "restored": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "same_feature": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "sham": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        },
+        "tree": {
+          "correct": 19,
+          "held": 486,
+          "loss": 528,
+          "wrong": 7
+        }
+      },
+      "zero": {
+        "compiled": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 31,
+          "held": 475,
+          "loss": 511,
+          "wrong": 6
+        },
+        "raw": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 512,
+          "loss": 512,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 205,
+          "held": 256,
+          "loss": 562,
+          "wrong": 51
+        }
+      }
+    },
+    "unrelated_shift": {
+      "agreement": {
+        "compiled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        }
+      },
+      "combined": {
+        "compiled": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        }
+      },
+      "vincent": {
+        "compiled": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 0,
+          "held": 256,
+          "loss": 256,
+          "wrong": 0
+        }
+      },
+      "zero": {
+        "compiled": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "extended": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "legacy": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "projection": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "raw": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "removed": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "restored": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "same_feature": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "sham": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        },
+        "tree": {
+          "correct": 256,
+          "held": 0,
+          "loss": 0,
+          "wrong": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+interactive matched
+{'domain': 'numbers', 'gaps': [1, 3, 3], 'index': 0, 'input': [5, 3, -1, 5, 3, 2, 4]}
+exploratory matched
+{'combined': {'correct': 8, 'held': 0, 'loss': 0, 'wrong': 0}, 'julius': {'correct': 8, 'held': 0, 'loss': 0, 'wrong': 0}}
+experimental matched
+consolidation matched
+accelerated matched
+{'accelerated': 2, 'consolidation': 1, 'experimental': 2, 'exploratory': 1, 'interactive': 1}

@@ -1,0 +1,5 @@
+# Transfer check after the primary result
+
+Keep the primary decision final. Run the same frozen selector, prices, controls and native acquisition on seeds 72000 through 72009 across all four geometries. Replace the final XOR with AND or OR of the learned first tool output and the same additional bit. The two families share their input partitions. Each has 40 tasks, 160 worlds and 1,280 target decisions per policy. Use all tasks and report any acquisition failure. Repeat in reverse order on Python 3.13. This is a paired sensitivity check. Geometry alone cannot distinguish these two gates, and the injected changes still toggle the same points, so identical losses are possible. Do not count the two as independent replications or use them to refit.
+
+The first command wrote both raw files but failed during in-memory scoring. Python tuples in the live observations differed from the lists expected by the JSON scorer. The corrected command reads back the saved JSON before scoring, as in the main experiment. The original script and initial hashes are in history/transfer. The scoring rules, raw runs and task generator did not change.

@@ -1,0 +1,12 @@
+{
+  "baseline_version": "6.0.0",
+  "github_archive_commit": "bde09f127c24b1a4387563a9a7a385511b9fc847",
+  "baseline_archive_sha256": "5c9b008630c7069a311c3be2deeb48ac97d6686cbc4785e0f9d84ec189f7ce87",
+  "baseline_manifest_sha256": "98e68d1200c79313ae14cf02443548422f4ce388f876789def40e8b6d454d2cd",
+  "baseline_manifest_count": 553,
+  "equilibrium_archive_commit": "76b42462f6d0948bbab810bea9f83a126e7df5e8",
+  "equilibrium_archive_sha256": "75ec4b62c0937033a7f51a42d6d3416d69f166e1b1f1628e0939f1762365ce5f",
+  "prior_research_archive_sha256": "878db2aaaa8fd481ac36f25a368de3e74358f2d39008e31edf120adfa82f2a03",
+  "execution_python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
+}

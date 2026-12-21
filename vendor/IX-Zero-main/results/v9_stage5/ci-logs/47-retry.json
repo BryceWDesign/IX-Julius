@@ -1,0 +1,1 @@
+{"command": "python tools/verify_v9_evidence.py .ixzero-v9-ci.json", "exit": 0, "seconds": 1.683, "retry": "after producer finished"}

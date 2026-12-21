@@ -1,0 +1,1795 @@
+{
+  "ambiguous_grids": 37,
+  "checks": {
+    "grids": {
+      "resolve": {
+        "margins": {
+          "center": {
+            "all": 254,
+            "worst_drop": 204
+          },
+          "combined": {
+            "all": 0,
+            "worst_drop": 0
+          },
+          "direct": {
+            "all": 0,
+            "worst_drop": 0
+          },
+          "direct_checked": {
+            "all": 30,
+            "worst_drop": 14
+          },
+          "vincent": {
+            "all": 338,
+            "worst_drop": 322
+          },
+          "vincent_checked": {
+            "all": 338,
+            "worst_drop": 322
+          },
+          "zero": {
+            "all": 0,
+            "worst_drop": 0
+          },
+          "zero_checked": {
+            "all": 30,
+            "worst_drop": 14
+          }
+        },
+        "passed": false
+      },
+      "screened": {
+        "margins": {
+          "center": {
+            "all": 224,
+            "worst_drop": 174
+          },
+          "combined": {
+            "all": -30,
+            "worst_drop": -30
+          },
+          "direct": {
+            "all": -30,
+            "worst_drop": -30
+          },
+          "direct_checked": {
+            "all": 0,
+            "worst_drop": 0
+          },
+          "vincent": {
+            "all": 308,
+            "worst_drop": 292
+          },
+          "vincent_checked": {
+            "all": 308,
+            "worst_drop": 292
+          },
+          "zero": {
+            "all": -30,
+            "worst_drop": -30
+          },
+          "zero_checked": {
+            "all": 0,
+            "worst_drop": 0
+          }
+        },
+        "passed": false
+      }
+    },
+    "synthetic": {
+      "resolve": {
+        "margins": {
+          "combined": {
+            "all": 4,
+            "worst_drop": 0
+          },
+          "direct": {
+            "all": 92,
+            "worst_drop": 11
+          },
+          "direct_checked": {
+            "all": -1182,
+            "worst_drop": -1183
+          },
+          "vincent": {
+            "all": 396,
+            "worst_drop": 332
+          },
+          "vincent_checked": {
+            "all": 388,
+            "worst_drop": 324
+          },
+          "zero": {
+            "all": 96,
+            "worst_drop": 15
+          },
+          "zero_checked": {
+            "all": -1182,
+            "worst_drop": -1183
+          }
+        },
+        "passed": false
+      },
+      "screened": {
+        "margins": {
+          "combined": {
+            "all": 1282,
+            "worst_drop": 1192
+          },
+          "direct": {
+            "all": 1370,
+            "worst_drop": 1209
+          },
+          "direct_checked": {
+            "all": 96,
+            "worst_drop": 15
+          },
+          "vincent": {
+            "all": 1674,
+            "worst_drop": 1530
+          },
+          "vincent_checked": {
+            "all": 1666,
+            "worst_drop": 1522
+          },
+          "zero": {
+            "all": 1374,
+            "worst_drop": 1213
+          },
+          "zero_checked": {
+            "all": 96,
+            "worst_drop": 15
+          }
+        },
+        "passed": true
+      }
+    }
+  },
+  "digest": "7ccbe97916b0804dfab6e057b23af5a98b35023580f63539eda58ddb185d0f08",
+  "events": {
+    "alias": {
+      "exact": 16,
+      "learned": 16,
+      "suites": 16,
+      "targets": 512,
+      "zero_only": 512
+    },
+    "count": {
+      "exact": 10,
+      "learned": 10,
+      "neither": 435,
+      "resolved_right": 4,
+      "shared_right": 12,
+      "suites": 16,
+      "targets": 768,
+      "vincent_only": 13,
+      "zero_only": 304,
+      "zero_wins": 4
+    },
+    "gated": {
+      "neither": 692,
+      "suites": 16,
+      "targets": 768,
+      "vincent_only": 44,
+      "zero_only": 32
+    },
+    "grids": {
+      "neither": 400,
+      "suites": 51,
+      "targets": 816,
+      "zero_only": 416
+    },
+    "sparse": {
+      "exact": 10,
+      "learned": 10,
+      "neither": 435,
+      "shared_right": 31,
+      "suites": 16,
+      "targets": 768,
+      "vincent_only": 13,
+      "zero_only": 289
+    },
+    "switch": {
+      "exact": 15,
+      "learned": 15,
+      "neither": 291,
+      "shared_right": 32,
+      "suites": 16,
+      "targets": 768,
+      "vincent_only": 13,
+      "zero_only": 432
+    },
+    "synthetic": {
+      "exact": 66,
+      "learned": 66,
+      "neither": 2160,
+      "resolved_right": 4,
+      "shared_right": 106,
+      "suites": 96,
+      "targets": 4352,
+      "vincent_only": 96,
+      "zero_only": 1986,
+      "zero_wins": 4
+    },
+    "threshold": {
+      "exact": 15,
+      "learned": 15,
+      "neither": 307,
+      "shared_right": 31,
+      "suites": 16,
+      "targets": 768,
+      "vincent_only": 13,
+      "zero_only": 417
+    }
+  },
+  "results": {
+    "alias": {
+      "combined": {
+        "correct": 256,
+        "held": 0,
+        "inverted_loss": 1536,
+        "loss": 1536,
+        "wrong": 256
+      },
+      "direct": {
+        "correct": 256,
+        "held": 0,
+        "inverted_loss": 1536,
+        "loss": 1536,
+        "wrong": 256
+      },
+      "direct_checked": {
+        "correct": 256,
+        "held": 256,
+        "inverted_loss": 1792,
+        "loss": 256,
+        "wrong": 0
+      },
+      "resolve": {
+        "correct": 256,
+        "held": 0,
+        "inverted_loss": 1536,
+        "loss": 1536,
+        "wrong": 256
+      },
+      "screened": {
+        "correct": 256,
+        "held": 256,
+        "inverted_loss": 1792,
+        "loss": 256,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 0,
+        "held": 512,
+        "inverted_loss": 512,
+        "loss": 512,
+        "wrong": 0
+      },
+      "vincent_checked": {
+        "correct": 0,
+        "held": 512,
+        "inverted_loss": 512,
+        "loss": 512,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 256,
+        "held": 0,
+        "inverted_loss": 1536,
+        "loss": 1536,
+        "wrong": 256
+      },
+      "zero": {
+        "correct": 256,
+        "held": 0,
+        "inverted_loss": 1536,
+        "loss": 1536,
+        "wrong": 256
+      },
+      "zero_checked": {
+        "correct": 256,
+        "held": 256,
+        "inverted_loss": 1792,
+        "loss": 256,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 256,
+        "held": 0,
+        "inverted_loss": 1536,
+        "loss": 1536,
+        "wrong": 256
+      }
+    },
+    "count": {
+      "combined": {
+        "correct": 329,
+        "held": 439,
+        "inverted_loss": 2413,
+        "loss": 439,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 320,
+        "held": 448,
+        "inverted_loss": 2368,
+        "loss": 448,
+        "wrong": 0
+      },
+      "direct_checked": {
+        "correct": 320,
+        "held": 448,
+        "inverted_loss": 2368,
+        "loss": 448,
+        "wrong": 0
+      },
+      "resolve": {
+        "correct": 333,
+        "held": 435,
+        "inverted_loss": 2433,
+        "loss": 435,
+        "wrong": 0
+      },
+      "screened": {
+        "correct": 333,
+        "held": 435,
+        "inverted_loss": 2433,
+        "loss": 435,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 25,
+        "held": 739,
+        "inverted_loss": 889,
+        "loss": 763,
+        "wrong": 4
+      },
+      "vincent_checked": {
+        "correct": 13,
+        "held": 755,
+        "inverted_loss": 833,
+        "loss": 755,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 329,
+        "held": 435,
+        "inverted_loss": 2409,
+        "loss": 459,
+        "wrong": 4
+      },
+      "zero": {
+        "correct": 320,
+        "held": 448,
+        "inverted_loss": 2368,
+        "loss": 448,
+        "wrong": 0
+      },
+      "zero_checked": {
+        "correct": 320,
+        "held": 448,
+        "inverted_loss": 2368,
+        "loss": 448,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 333,
+        "held": 435,
+        "inverted_loss": 2433,
+        "loss": 435,
+        "wrong": 0
+      }
+    },
+    "gated": {
+      "combined": {
+        "correct": 71,
+        "held": 692,
+        "inverted_loss": 1118,
+        "loss": 722,
+        "wrong": 5
+      },
+      "direct": {
+        "correct": 27,
+        "held": 736,
+        "inverted_loss": 898,
+        "loss": 766,
+        "wrong": 5
+      },
+      "direct_checked": {
+        "correct": 0,
+        "held": 768,
+        "inverted_loss": 768,
+        "loss": 768,
+        "wrong": 0
+      },
+      "resolve": {
+        "correct": 71,
+        "held": 692,
+        "inverted_loss": 1118,
+        "loss": 722,
+        "wrong": 5
+      },
+      "screened": {
+        "correct": 44,
+        "held": 724,
+        "inverted_loss": 988,
+        "loss": 724,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 44,
+        "held": 724,
+        "inverted_loss": 988,
+        "loss": 724,
+        "wrong": 0
+      },
+      "vincent_checked": {
+        "correct": 44,
+        "held": 724,
+        "inverted_loss": 988,
+        "loss": 724,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 71,
+        "held": 692,
+        "inverted_loss": 1118,
+        "loss": 722,
+        "wrong": 5
+      },
+      "zero": {
+        "correct": 27,
+        "held": 736,
+        "inverted_loss": 898,
+        "loss": 766,
+        "wrong": 5
+      },
+      "zero_checked": {
+        "correct": 0,
+        "held": 768,
+        "inverted_loss": 768,
+        "loss": 768,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 71,
+        "held": 692,
+        "inverted_loss": 1118,
+        "loss": 722,
+        "wrong": 5
+      }
+    },
+    "grids": {
+      "center": {
+        "correct": 694,
+        "held": 0,
+        "inverted_loss": 4164,
+        "loss": 732,
+        "wrong": 122
+      },
+      "combined": {
+        "correct": 403,
+        "held": 400,
+        "inverted_loss": 2818,
+        "loss": 478,
+        "wrong": 13
+      },
+      "direct": {
+        "correct": 403,
+        "held": 400,
+        "inverted_loss": 2818,
+        "loss": 478,
+        "wrong": 13
+      },
+      "direct_checked": {
+        "correct": 358,
+        "held": 448,
+        "inverted_loss": 2596,
+        "loss": 508,
+        "wrong": 10
+      },
+      "resolve": {
+        "correct": 403,
+        "held": 400,
+        "inverted_loss": 2818,
+        "loss": 478,
+        "wrong": 13
+      },
+      "screened": {
+        "correct": 358,
+        "held": 448,
+        "inverted_loss": 2596,
+        "loss": 508,
+        "wrong": 10
+      },
+      "vincent": {
+        "correct": 0,
+        "held": 816,
+        "inverted_loss": 816,
+        "loss": 816,
+        "wrong": 0
+      },
+      "vincent_checked": {
+        "correct": 0,
+        "held": 816,
+        "inverted_loss": 816,
+        "loss": 816,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 403,
+        "held": 400,
+        "inverted_loss": 2818,
+        "loss": 478,
+        "wrong": 13
+      },
+      "zero": {
+        "correct": 403,
+        "held": 400,
+        "inverted_loss": 2818,
+        "loss": 478,
+        "wrong": 13
+      },
+      "zero_checked": {
+        "correct": 358,
+        "held": 448,
+        "inverted_loss": 2596,
+        "loss": 508,
+        "wrong": 10
+      },
+      "zero_first": {
+        "correct": 403,
+        "held": 400,
+        "inverted_loss": 2818,
+        "loss": 478,
+        "wrong": 13
+      }
+    },
+    "sparse": {
+      "combined": {
+        "correct": 330,
+        "held": 435,
+        "inverted_loss": 2415,
+        "loss": 453,
+        "wrong": 3
+      },
+      "direct": {
+        "correct": 331,
+        "held": 432,
+        "inverted_loss": 2418,
+        "loss": 462,
+        "wrong": 5
+      },
+      "direct_checked": {
+        "correct": 304,
+        "held": 464,
+        "inverted_loss": 2288,
+        "loss": 464,
+        "wrong": 0
+      },
+      "resolve": {
+        "correct": 330,
+        "held": 435,
+        "inverted_loss": 2415,
+        "loss": 453,
+        "wrong": 3
+      },
+      "screened": {
+        "correct": 317,
+        "held": 451,
+        "inverted_loss": 2353,
+        "loss": 451,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 44,
+        "held": 724,
+        "inverted_loss": 988,
+        "loss": 724,
+        "wrong": 0
+      },
+      "vincent_checked": {
+        "correct": 44,
+        "held": 724,
+        "inverted_loss": 988,
+        "loss": 724,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 330,
+        "held": 435,
+        "inverted_loss": 2415,
+        "loss": 453,
+        "wrong": 3
+      },
+      "zero": {
+        "correct": 317,
+        "held": 448,
+        "inverted_loss": 2350,
+        "loss": 466,
+        "wrong": 3
+      },
+      "zero_checked": {
+        "correct": 304,
+        "held": 464,
+        "inverted_loss": 2288,
+        "loss": 464,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 330,
+        "held": 435,
+        "inverted_loss": 2415,
+        "loss": 453,
+        "wrong": 3
+      }
+    },
+    "switch": {
+      "combined": {
+        "correct": 477,
+        "held": 291,
+        "inverted_loss": 3153,
+        "loss": 291,
+        "wrong": 0
+      },
+      "direct": {
+        "correct": 464,
+        "held": 304,
+        "inverted_loss": 3088,
+        "loss": 304,
+        "wrong": 0
+      },
+      "direct_checked": {
+        "correct": 464,
+        "held": 304,
+        "inverted_loss": 3088,
+        "loss": 304,
+        "wrong": 0
+      },
+      "resolve": {
+        "correct": 477,
+        "held": 291,
+        "inverted_loss": 3153,
+        "loss": 291,
+        "wrong": 0
+      },
+      "screened": {
+        "correct": 477,
+        "held": 291,
+        "inverted_loss": 3153,
+        "loss": 291,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 45,
+        "held": 723,
+        "inverted_loss": 993,
+        "loss": 723,
+        "wrong": 0
+      },
+      "vincent_checked": {
+        "correct": 45,
+        "held": 723,
+        "inverted_loss": 993,
+        "loss": 723,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 477,
+        "held": 291,
+        "inverted_loss": 3153,
+        "loss": 291,
+        "wrong": 0
+      },
+      "zero": {
+        "correct": 464,
+        "held": 304,
+        "inverted_loss": 3088,
+        "loss": 304,
+        "wrong": 0
+      },
+      "zero_checked": {
+        "correct": 464,
+        "held": 304,
+        "inverted_loss": 3088,
+        "loss": 304,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 477,
+        "held": 291,
+        "inverted_loss": 3153,
+        "loss": 291,
+        "wrong": 0
+      }
+    },
+    "synthetic": {
+      "combined": {
+        "correct": 1919,
+        "held": 2164,
+        "inverted_loss": 13678,
+        "loss": 3778,
+        "wrong": 269
+      },
+      "direct": {
+        "correct": 1841,
+        "held": 2240,
+        "inverted_loss": 13286,
+        "loss": 3866,
+        "wrong": 271
+      },
+      "direct_checked": {
+        "correct": 1760,
+        "held": 2592,
+        "inverted_loss": 13152,
+        "loss": 2592,
+        "wrong": 0
+      },
+      "resolve": {
+        "correct": 1923,
+        "held": 2160,
+        "inverted_loss": 13698,
+        "loss": 3774,
+        "wrong": 269
+      },
+      "screened": {
+        "correct": 1856,
+        "held": 2496,
+        "inverted_loss": 13632,
+        "loss": 2496,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 202,
+        "held": 4146,
+        "inverted_loss": 5358,
+        "loss": 4170,
+        "wrong": 4
+      },
+      "vincent_checked": {
+        "correct": 190,
+        "held": 4162,
+        "inverted_loss": 5302,
+        "loss": 4162,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 1919,
+        "held": 2160,
+        "inverted_loss": 13674,
+        "loss": 3798,
+        "wrong": 273
+      },
+      "zero": {
+        "correct": 1827,
+        "held": 2256,
+        "inverted_loss": 13218,
+        "loss": 3870,
+        "wrong": 269
+      },
+      "zero_checked": {
+        "correct": 1760,
+        "held": 2592,
+        "inverted_loss": 13152,
+        "loss": 2592,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 1923,
+        "held": 2160,
+        "inverted_loss": 13698,
+        "loss": 3774,
+        "wrong": 269
+      }
+    },
+    "threshold": {
+      "combined": {
+        "correct": 456,
+        "held": 307,
+        "inverted_loss": 3043,
+        "loss": 337,
+        "wrong": 5
+      },
+      "direct": {
+        "correct": 443,
+        "held": 320,
+        "inverted_loss": 2978,
+        "loss": 350,
+        "wrong": 5
+      },
+      "direct_checked": {
+        "correct": 416,
+        "held": 352,
+        "inverted_loss": 2848,
+        "loss": 352,
+        "wrong": 0
+      },
+      "resolve": {
+        "correct": 456,
+        "held": 307,
+        "inverted_loss": 3043,
+        "loss": 337,
+        "wrong": 5
+      },
+      "screened": {
+        "correct": 429,
+        "held": 339,
+        "inverted_loss": 2913,
+        "loss": 339,
+        "wrong": 0
+      },
+      "vincent": {
+        "correct": 44,
+        "held": 724,
+        "inverted_loss": 988,
+        "loss": 724,
+        "wrong": 0
+      },
+      "vincent_checked": {
+        "correct": 44,
+        "held": 724,
+        "inverted_loss": 988,
+        "loss": 724,
+        "wrong": 0
+      },
+      "vincent_first": {
+        "correct": 456,
+        "held": 307,
+        "inverted_loss": 3043,
+        "loss": 337,
+        "wrong": 5
+      },
+      "zero": {
+        "correct": 443,
+        "held": 320,
+        "inverted_loss": 2978,
+        "loss": 350,
+        "wrong": 5
+      },
+      "zero_checked": {
+        "correct": 416,
+        "held": 352,
+        "inverted_loss": 2848,
+        "loss": 352,
+        "wrong": 0
+      },
+      "zero_first": {
+        "correct": 456,
+        "held": 307,
+        "inverted_loss": 3043,
+        "loss": 337,
+        "wrong": 5
+      }
+    }
+  },
+  "unit_loss": {
+    "grids": {
+      "009d5c81": {
+        "center": 6,
+        "combined": 16,
+        "direct": 16,
+        "direct_checked": 16,
+        "resolve": 16,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 16,
+        "zero": 16,
+        "zero_checked": 16,
+        "zero_first": 16
+      },
+      "0607ce86": {
+        "center": 24,
+        "combined": 16,
+        "direct": 16,
+        "direct_checked": 16,
+        "resolve": 16,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 16,
+        "zero": 16,
+        "zero_checked": 16,
+        "zero_first": 16
+      },
+      "12eac192": {
+        "center": 0,
+        "combined": 0,
+        "direct": 0,
+        "direct_checked": 0,
+        "resolve": 0,
+        "screened": 0,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 0,
+        "zero": 0,
+        "zero_checked": 0,
+        "zero_first": 0
+      },
+      "14754a24": {
+        "center": 0,
+        "combined": 0,
+        "direct": 0,
+        "direct_checked": 0,
+        "resolve": 0,
+        "screened": 0,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 0,
+        "zero": 0,
+        "zero_checked": 0,
+        "zero_first": 0
+      },
+      "15113be4": {
+        "center": 0,
+        "combined": 0,
+        "direct": 0,
+        "direct_checked": 0,
+        "resolve": 0,
+        "screened": 0,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 0,
+        "zero": 0,
+        "zero_checked": 0,
+        "zero_first": 0
+      },
+      "18419cfa": {
+        "center": 0,
+        "combined": 0,
+        "direct": 0,
+        "direct_checked": 0,
+        "resolve": 0,
+        "screened": 0,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 0,
+        "zero": 0,
+        "zero_checked": 0,
+        "zero_first": 0
+      },
+      "184a9768": {
+        "center": 24,
+        "combined": 16,
+        "direct": 16,
+        "direct_checked": 16,
+        "resolve": 16,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 16,
+        "zero": 16,
+        "zero_checked": 16,
+        "zero_first": 16
+      },
+      "1c0d0a4b": {
+        "center": 66,
+        "combined": 16,
+        "direct": 16,
+        "direct_checked": 16,
+        "resolve": 16,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 16,
+        "zero": 16,
+        "zero_checked": 16,
+        "zero_first": 16
+      },
+      "1da012fc": {
+        "center": 0,
+        "combined": 0,
+        "direct": 0,
+        "direct_checked": 0,
+        "resolve": 0,
+        "screened": 0,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 0,
+        "zero": 0,
+        "zero_checked": 0,
+        "zero_first": 0
+      },
+      "2546ccf6": {
+        "center": 0,
+        "combined": 0,
+        "direct": 0,
+        "direct_checked": 0,
+        "resolve": 0,
+        "screened": 0,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 0,
+        "zero": 0,
+        "zero_checked": 0,
+        "zero_first": 0
+      },
+      "31adaf00": {
+        "center": 48,
+        "combined": 16,
+        "direct": 16,
+        "direct_checked": 16,
+        "resolve": 16,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 16,
+        "zero": 16,
+        "zero_checked": 16,
+        "zero_first": 16
+      },
+      "4acc7107": {
+        "center": 48,
+        "combined": 16,
+        "direct": 16,
+        "direct_checked": 16,
+        "resolve": 16,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 16,
+        "zero": 16,
+        "zero_checked": 16,
+        "zero_first": 16
+      },
+      "4b6b68e5": {
+        "center": 30,
+        "combined": 16,
+        "direct": 16,
+        "direct_checked": 16,
+        "resolve": 16,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 16,
+        "zero": 16,
+        "zero_checked": 16,
+        "zero_first": 16
+      },
+      "50f325b5": {
+        "center": 0,
+        "combined": 0,
+        "direct": 0,
+        "direct_checked": 0,
+        "resolve": 0,
+        "screened": 0,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 0,
+        "zero": 0,
+        "zero_checked": 0,
+        "zero_first": 0
+      },
+      "604001fa": {
+        "center": 12,
+        "combined": 16,
+        "direct": 16,
+        "direct_checked": 16,
+        "resolve": 16,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 16,
+        "zero": 16,
+        "zero_checked": 16,
+        "zero_first": 16
+      },
+      "712bf12e": {
+        "center": 0,
+        "combined": 16,
+        "direct": 16,
+        "direct_checked": 16,
+        "resolve": 16,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 16,
+        "zero": 16,
+        "zero_checked": 16,
+        "zero_first": 16
+      },
+      "782b5218": {
+        "center": 54,
+        "combined": 16,
+        "direct": 16,
+        "direct_checked": 16,
+        "resolve": 16,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 16,
+        "zero": 16,
+        "zero_checked": 16,
+        "zero_first": 16
+      },
+      "79369cc6": {
+        "center": 6,
+        "combined": 6,
+        "direct": 6,
+        "direct_checked": 6,
+        "resolve": 6,
+        "screened": 6,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 6,
+        "zero": 6,
+        "zero_checked": 6,
+        "zero_first": 6
+      },
+      "7d419a02": {
+        "center": 0,
+        "combined": 0,
+        "direct": 0,
+        "direct_checked": 0,
+        "resolve": 0,
+        "screened": 0,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 0,
+        "zero": 0,
+        "zero_checked": 0,
+        "zero_first": 0
+      },
+      "7e02026e": {
+        "center": 24,
+        "combined": 16,
+        "direct": 16,
+        "direct_checked": 16,
+        "resolve": 16,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 16,
+        "zero": 16,
+        "zero_checked": 16,
+        "zero_first": 16
+      },
+      "7ee1c6ea": {
+        "center": 0,
+        "combined": 0,
+        "direct": 0,
+        "direct_checked": 0,
+        "resolve": 0,
+        "screened": 0,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 0,
+        "zero": 0,
+        "zero_checked": 0,
+        "zero_first": 0
+      },
+      "84db8fc4": {
+        "center": 30,
+        "combined": 0,
+        "direct": 0,
+        "direct_checked": 0,
+        "resolve": 0,
+        "screened": 0,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 0,
+        "zero": 0,
+        "zero_checked": 0,
+        "zero_first": 0
+      },
+      "88207623": {
+        "center": 0,
+        "combined": 16,
+        "direct": 16,
+        "direct_checked": 16,
+        "resolve": 16,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 16,
+        "zero": 16,
+        "zero_checked": 16,
+        "zero_first": 16
+      },
+      "896d5239": {
+        "center": 0,
+        "combined": 0,
+        "direct": 0,
+        "direct_checked": 0,
+        "resolve": 0,
+        "screened": 0,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 0,
+        "zero": 0,
+        "zero_checked": 0,
+        "zero_first": 0
+      },
+      "8fbca751": {
+        "center": 54,
+        "combined": 16,
+        "direct": 16,
+        "direct_checked": 16,
+        "resolve": 16,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 16,
+        "zero": 16,
+        "zero_checked": 16,
+        "zero_first": 16
+      },
+      "93c31fbe": {
+        "center": 12,
+        "combined": 12,
+        "direct": 12,
+        "direct_checked": 12,
+        "resolve": 12,
+        "screened": 12,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 12,
+        "zero": 12,
+        "zero_checked": 12,
+        "zero_first": 12
+      },
+      "95a58926": {
+        "center": 12,
+        "combined": 16,
+        "direct": 16,
+        "direct_checked": 16,
+        "resolve": 16,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 16,
+        "zero": 16,
+        "zero_checked": 16,
+        "zero_first": 16
+      },
+      "9bebae7a": {
+        "center": 12,
+        "combined": 16,
+        "direct": 16,
+        "direct_checked": 16,
+        "resolve": 16,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 16,
+        "zero": 16,
+        "zero_checked": 16,
+        "zero_first": 16
+      },
+      "9c56f360": {
+        "center": 12,
+        "combined": 12,
+        "direct": 12,
+        "direct_checked": 16,
+        "resolve": 12,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 12,
+        "zero": 12,
+        "zero_checked": 16,
+        "zero_first": 12
+      },
+      "9caba7c3": {
+        "center": 0,
+        "combined": 0,
+        "direct": 0,
+        "direct_checked": 0,
+        "resolve": 0,
+        "screened": 0,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 0,
+        "zero": 0,
+        "zero_checked": 0,
+        "zero_first": 0
+      },
+      "a57f2f04": {
+        "center": 18,
+        "combined": 16,
+        "direct": 16,
+        "direct_checked": 16,
+        "resolve": 16,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 16,
+        "zero": 16,
+        "zero_checked": 16,
+        "zero_first": 16
+      },
+      "a8610ef7": {
+        "center": 0,
+        "combined": 0,
+        "direct": 0,
+        "direct_checked": 0,
+        "resolve": 0,
+        "screened": 0,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 0,
+        "zero": 0,
+        "zero_checked": 0,
+        "zero_first": 0
+      },
+      "aa300dc3": {
+        "center": 12,
+        "combined": 16,
+        "direct": 16,
+        "direct_checked": 16,
+        "resolve": 16,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 16,
+        "zero": 16,
+        "zero_checked": 16,
+        "zero_first": 16
+      },
+      "bb52a14b": {
+        "center": 0,
+        "combined": 0,
+        "direct": 0,
+        "direct_checked": 16,
+        "resolve": 0,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 0,
+        "zero": 0,
+        "zero_checked": 16,
+        "zero_first": 0
+      },
+      "bcb3040b": {
+        "center": 0,
+        "combined": 16,
+        "direct": 16,
+        "direct_checked": 16,
+        "resolve": 16,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 16,
+        "zero": 16,
+        "zero_checked": 16,
+        "zero_first": 16
+      },
+      "c35c1b4c": {
+        "center": 12,
+        "combined": 16,
+        "direct": 16,
+        "direct_checked": 16,
+        "resolve": 16,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 16,
+        "zero": 16,
+        "zero_checked": 16,
+        "zero_first": 16
+      },
+      "ce039d91": {
+        "center": 0,
+        "combined": 0,
+        "direct": 0,
+        "direct_checked": 0,
+        "resolve": 0,
+        "screened": 0,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 0,
+        "zero": 0,
+        "zero_checked": 0,
+        "zero_first": 0
+      },
+      "d2acf2cb": {
+        "center": 12,
+        "combined": 12,
+        "direct": 12,
+        "direct_checked": 12,
+        "resolve": 12,
+        "screened": 12,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 12,
+        "zero": 12,
+        "zero_checked": 12,
+        "zero_first": 12
+      },
+      "d492a647": {
+        "center": 6,
+        "combined": 16,
+        "direct": 16,
+        "direct_checked": 16,
+        "resolve": 16,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 16,
+        "zero": 16,
+        "zero_checked": 16,
+        "zero_first": 16
+      },
+      "d94c3b52": {
+        "center": 0,
+        "combined": 0,
+        "direct": 0,
+        "direct_checked": 0,
+        "resolve": 0,
+        "screened": 0,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 0,
+        "zero": 0,
+        "zero_checked": 0,
+        "zero_first": 0
+      },
+      "e0fb7511": {
+        "center": 48,
+        "combined": 16,
+        "direct": 16,
+        "direct_checked": 16,
+        "resolve": 16,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 16,
+        "zero": 16,
+        "zero_checked": 16,
+        "zero_first": 16
+      },
+      "e2092e0c": {
+        "center": 6,
+        "combined": 6,
+        "direct": 6,
+        "direct_checked": 16,
+        "resolve": 6,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 6,
+        "zero": 6,
+        "zero_checked": 16,
+        "zero_first": 6
+      },
+      "e21a174a": {
+        "center": 30,
+        "combined": 16,
+        "direct": 16,
+        "direct_checked": 16,
+        "resolve": 16,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 16,
+        "zero": 16,
+        "zero_checked": 16,
+        "zero_first": 16
+      },
+      "e69241bd": {
+        "center": 36,
+        "combined": 16,
+        "direct": 16,
+        "direct_checked": 16,
+        "resolve": 16,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 16,
+        "zero": 16,
+        "zero_checked": 16,
+        "zero_first": 16
+      },
+      "e74e1818": {
+        "center": 30,
+        "combined": 16,
+        "direct": 16,
+        "direct_checked": 16,
+        "resolve": 16,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 16,
+        "zero": 16,
+        "zero_checked": 16,
+        "zero_first": 16
+      },
+      "e88171ec": {
+        "center": 0,
+        "combined": 0,
+        "direct": 0,
+        "direct_checked": 0,
+        "resolve": 0,
+        "screened": 0,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 0,
+        "zero": 0,
+        "zero_checked": 0,
+        "zero_first": 0
+      },
+      "e9bb6954": {
+        "center": 18,
+        "combined": 16,
+        "direct": 16,
+        "direct_checked": 16,
+        "resolve": 16,
+        "screened": 16,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 16,
+        "zero": 16,
+        "zero_checked": 16,
+        "zero_first": 16
+      },
+      "ef26cbf6": {
+        "center": 0,
+        "combined": 0,
+        "direct": 0,
+        "direct_checked": 0,
+        "resolve": 0,
+        "screened": 0,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 0,
+        "zero": 0,
+        "zero_checked": 0,
+        "zero_first": 0
+      },
+      "f0df5ff0": {
+        "center": 12,
+        "combined": 12,
+        "direct": 12,
+        "direct_checked": 12,
+        "resolve": 12,
+        "screened": 12,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 12,
+        "zero": 12,
+        "zero_checked": 12,
+        "zero_first": 12
+      },
+      "f21745ec": {
+        "center": 18,
+        "combined": 18,
+        "direct": 18,
+        "direct_checked": 18,
+        "resolve": 18,
+        "screened": 18,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 18,
+        "zero": 18,
+        "zero_checked": 18,
+        "zero_first": 18
+      },
+      "fea12743": {
+        "center": 0,
+        "combined": 0,
+        "direct": 0,
+        "direct_checked": 0,
+        "resolve": 0,
+        "screened": 0,
+        "vincent": 16,
+        "vincent_checked": 16,
+        "vincent_first": 0,
+        "zero": 0,
+        "zero_checked": 0,
+        "zero_first": 0
+      }
+    },
+    "synthetic": {
+      "171000": {
+        "combined": 193,
+        "direct": 208,
+        "direct_checked": 128,
+        "resolve": 193,
+        "screened": 113,
+        "vincent": 227,
+        "vincent_checked": 227,
+        "vincent_first": 193,
+        "zero": 208,
+        "zero_checked": 128,
+        "zero_first": 193
+      },
+      "171001": {
+        "combined": 208,
+        "direct": 208,
+        "direct_checked": 128,
+        "resolve": 208,
+        "screened": 128,
+        "vincent": 272,
+        "vincent_checked": 272,
+        "vincent_first": 208,
+        "zero": 208,
+        "zero_checked": 128,
+        "zero_first": 208
+      },
+      "171002": {
+        "combined": 288,
+        "direct": 288,
+        "direct_checked": 208,
+        "resolve": 288,
+        "screened": 208,
+        "vincent": 272,
+        "vincent_checked": 272,
+        "vincent_first": 288,
+        "zero": 288,
+        "zero_checked": 208,
+        "zero_first": 288
+      },
+      "171003": {
+        "combined": 240,
+        "direct": 240,
+        "direct_checked": 160,
+        "resolve": 240,
+        "screened": 160,
+        "vincent": 272,
+        "vincent_checked": 272,
+        "vincent_first": 240,
+        "zero": 240,
+        "zero_checked": 160,
+        "zero_first": 240
+      },
+      "171004": {
+        "combined": 240,
+        "direct": 240,
+        "direct_checked": 160,
+        "resolve": 240,
+        "screened": 160,
+        "vincent": 272,
+        "vincent_checked": 272,
+        "vincent_first": 240,
+        "zero": 240,
+        "zero_checked": 160,
+        "zero_first": 240
+      },
+      "171005": {
+        "combined": 208,
+        "direct": 208,
+        "direct_checked": 128,
+        "resolve": 208,
+        "screened": 128,
+        "vincent": 272,
+        "vincent_checked": 272,
+        "vincent_first": 208,
+        "zero": 208,
+        "zero_checked": 128,
+        "zero_first": 208
+      },
+      "171006": {
+        "combined": 250,
+        "direct": 246,
+        "direct_checked": 160,
+        "resolve": 246,
+        "screened": 160,
+        "vincent": 264,
+        "vincent_checked": 256,
+        "vincent_first": 270,
+        "zero": 246,
+        "zero_checked": 160,
+        "zero_first": 246
+      },
+      "171007": {
+        "combined": 208,
+        "direct": 208,
+        "direct_checked": 128,
+        "resolve": 208,
+        "screened": 128,
+        "vincent": 272,
+        "vincent_checked": 272,
+        "vincent_first": 208,
+        "zero": 208,
+        "zero_checked": 128,
+        "zero_first": 208
+      },
+      "171008": {
+        "combined": 248,
+        "direct": 244,
+        "direct_checked": 176,
+        "resolve": 248,
+        "screened": 176,
+        "vincent": 272,
+        "vincent_checked": 272,
+        "vincent_first": 248,
+        "zero": 248,
+        "zero_checked": 176,
+        "zero_first": 248
+      },
+      "171009": {
+        "combined": 240,
+        "direct": 240,
+        "direct_checked": 160,
+        "resolve": 240,
+        "screened": 160,
+        "vincent": 256,
+        "vincent_checked": 256,
+        "vincent_first": 240,
+        "zero": 240,
+        "zero_checked": 160,
+        "zero_first": 240
+      },
+      "171010": {
+        "combined": 159,
+        "direct": 240,
+        "direct_checked": 160,
+        "resolve": 159,
+        "screened": 79,
+        "vincent": 159,
+        "vincent_checked": 159,
+        "vincent_first": 159,
+        "zero": 240,
+        "zero_checked": 160,
+        "zero_first": 159
+      },
+      "171011": {
+        "combined": 208,
+        "direct": 208,
+        "direct_checked": 128,
+        "resolve": 208,
+        "screened": 128,
+        "vincent": 272,
+        "vincent_checked": 272,
+        "vincent_first": 208,
+        "zero": 208,
+        "zero_checked": 128,
+        "zero_first": 208
+      },
+      "171012": {
+        "combined": 240,
+        "direct": 240,
+        "direct_checked": 160,
+        "resolve": 240,
+        "screened": 160,
+        "vincent": 272,
+        "vincent_checked": 272,
+        "vincent_first": 240,
+        "zero": 240,
+        "zero_checked": 160,
+        "zero_first": 240
+      },
+      "171013": {
+        "combined": 272,
+        "direct": 272,
+        "direct_checked": 192,
+        "resolve": 272,
+        "screened": 192,
+        "vincent": 272,
+        "vincent_checked": 272,
+        "vincent_first": 272,
+        "zero": 272,
+        "zero_checked": 192,
+        "zero_first": 272
+      },
+      "171014": {
+        "combined": 240,
+        "direct": 240,
+        "direct_checked": 160,
+        "resolve": 240,
+        "screened": 160,
+        "vincent": 272,
+        "vincent_checked": 272,
+        "vincent_first": 240,
+        "zero": 240,
+        "zero_checked": 160,
+        "zero_first": 240
+      },
+      "171015": {
+        "combined": 336,
+        "direct": 336,
+        "direct_checked": 256,
+        "resolve": 336,
+        "screened": 256,
+        "vincent": 272,
+        "vincent_checked": 272,
+        "vincent_first": 336,
+        "zero": 336,
+        "zero_checked": 256,
+        "zero_first": 336
+      }
+    }
+  }
+}

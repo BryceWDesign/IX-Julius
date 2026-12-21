@@ -1,0 +1,128 @@
+{
+  "single": {
+    "requests": 1,
+    "fixed": {
+      "hits": 0,
+      "misses": 1,
+      "maxsize": 4,
+      "currsize": 1
+    },
+    "adaptive": {
+      "hits": 0,
+      "misses": 1,
+      "admissions": 0,
+      "evictions": 0,
+      "bypasses": 1,
+      "tracked": 1,
+      "entries": 0,
+      "encoded_bytes": 32,
+      "byte_limit": 512,
+      "capacity": 4
+    }
+  },
+  "scan": {
+    "requests": 26,
+    "fixed": {
+      "hits": 0,
+      "misses": 26,
+      "maxsize": 4,
+      "currsize": 4
+    },
+    "adaptive": {
+      "hits": 0,
+      "misses": 26,
+      "admissions": 0,
+      "evictions": 0,
+      "bypasses": 26,
+      "tracked": 8,
+      "entries": 0,
+      "encoded_bytes": 256,
+      "byte_limit": 512,
+      "capacity": 4
+    }
+  },
+  "repeated": {
+    "requests": 32,
+    "fixed": {
+      "hits": 31,
+      "misses": 1,
+      "maxsize": 4,
+      "currsize": 1
+    },
+    "adaptive": {
+      "hits": 30,
+      "misses": 2,
+      "admissions": 1,
+      "evictions": 0,
+      "bypasses": 1,
+      "tracked": 0,
+      "entries": 1,
+      "encoded_bytes": 46,
+      "byte_limit": 512,
+      "capacity": 4
+    }
+  },
+  "mixed": {
+    "requests": 40,
+    "fixed": {
+      "hits": 2,
+      "misses": 38,
+      "maxsize": 4,
+      "currsize": 4
+    },
+    "adaptive": {
+      "hits": 12,
+      "misses": 28,
+      "admissions": 2,
+      "evictions": 0,
+      "bypasses": 26,
+      "tracked": 8,
+      "entries": 2,
+      "encoded_bytes": 347,
+      "byte_limit": 512,
+      "capacity": 4
+    }
+  },
+  "shifting": {
+    "requests": 32,
+    "fixed": {
+      "hits": 24,
+      "misses": 8,
+      "maxsize": 4,
+      "currsize": 4
+    },
+    "adaptive": {
+      "hits": 16,
+      "misses": 16,
+      "admissions": 8,
+      "evictions": 4,
+      "bypasses": 8,
+      "tracked": 0,
+      "entries": 4,
+      "encoded_bytes": 183,
+      "byte_limit": 512,
+      "capacity": 4
+    }
+  },
+  "overflow": {
+    "requests": 30,
+    "fixed": {
+      "hits": 0,
+      "misses": 30,
+      "maxsize": 4,
+      "currsize": 4
+    },
+    "adaptive": {
+      "hits": 8,
+      "misses": 22,
+      "admissions": 10,
+      "evictions": 6,
+      "bypasses": 12,
+      "tracked": 2,
+      "entries": 4,
+      "encoded_bytes": 247,
+      "byte_limit": 512,
+      "capacity": 4
+    }
+  }
+}

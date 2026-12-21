@@ -1,0 +1,16 @@
+{
+  "archive_sha256": "aaec82e9a482d2a946b84c31dd5938df8e5c042ed4f5224be9e84cc011244c7c",
+  "archive_commit": "35dd5249bbaeda67860d735cfdf2422f20be21c2",
+  "manifest_sha256": "486a85de90336cfe37e3d0703119e240ec08583782ecd2fc35494014bc01f847",
+  "changed_paths": [
+    "README.md",
+    "pyproject.toml",
+    "ix_zero/__init__.py",
+    "LICENSE-COMPONENTS.md",
+    ".github/workflows/ci.yml",
+    "docs/RELEASE_VALIDATION.md",
+    "results/README.md"
+  ],
+  "baseline_entries": 828,
+  "checkpoint20_packet_sha256": "6af1f3c7c100d4b169002e2c159d26c7d34e70058fef1507c1c51edab4181b67"
+}

@@ -1,0 +1,26 @@
+{
+  "mismatch": {
+    "correct": 564,
+    "held": 711,
+    "loss": 741,
+    "raw": 78,
+    "recent": 2,
+    "wrong": 5
+  },
+  "ordered": {
+    "correct": 1195,
+    "held": 80,
+    "loss": 110,
+    "raw": 38,
+    "recent": 42,
+    "wrong": 5
+  },
+  "shuffled": {
+    "correct": 891,
+    "held": 384,
+    "loss": 414,
+    "raw": 57,
+    "recent": 23,
+    "wrong": 5
+  }
+}

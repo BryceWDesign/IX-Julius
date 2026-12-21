@@ -1,0 +1,386 @@
+{
+  "continuous": {
+    "correct": 384,
+    "wrong": 0,
+    "abstain": 96,
+    "by_family": {
+      "unchanged": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "difference": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "maximum": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "conditional": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "two_changes": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "rare_change": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "product": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "quadratic": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "nonlocal": {
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 48
+      },
+      "unsupported": {
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 48
+      }
+    },
+    "monitoring": {
+      "revision_started": 8,
+      "consistent_on_monitored_inputs": 1,
+      "representation_gap": 1,
+      "more_evidence_required": 0
+    },
+    "retained_components": 23,
+    "development_queries": 352,
+    "monitoring_queries": 60,
+    "work_proxy": 18835341
+  },
+  "no_polynomial": {
+    "correct": 288,
+    "wrong": 0,
+    "abstain": 192,
+    "by_family": {
+      "unchanged": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "difference": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "maximum": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "conditional": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "two_changes": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "rare_change": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "product": {
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 48
+      },
+      "quadratic": {
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 48
+      },
+      "nonlocal": {
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 48
+      },
+      "unsupported": {
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 48
+      }
+    },
+    "monitoring": {
+      "revision_started": 8,
+      "consistent_on_monitored_inputs": 1,
+      "representation_gap": 1,
+      "more_evidence_required": 0
+    },
+    "retained_components": 23,
+    "development_queries": 352,
+    "monitoring_queries": 60,
+    "work_proxy": 13752100
+  },
+  "no_guarded": {
+    "correct": 336,
+    "wrong": 0,
+    "abstain": 144,
+    "by_family": {
+      "unchanged": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "difference": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "maximum": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "conditional": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "two_changes": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "rare_change": {
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 48
+      },
+      "product": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "quadratic": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "nonlocal": {
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 48
+      },
+      "unsupported": {
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 48
+      }
+    },
+    "monitoring": {
+      "revision_started": 8,
+      "consistent_on_monitored_inputs": 1,
+      "representation_gap": 1,
+      "more_evidence_required": 0
+    },
+    "retained_components": 23,
+    "development_queries": 352,
+    "monitoring_queries": 60,
+    "work_proxy": 16556967
+  },
+  "no_prior_preference": {
+    "correct": 384,
+    "wrong": 0,
+    "abstain": 96,
+    "by_family": {
+      "unchanged": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "difference": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "maximum": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "conditional": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "two_changes": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "rare_change": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "product": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "quadratic": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "nonlocal": {
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 48
+      },
+      "unsupported": {
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 48
+      }
+    },
+    "monitoring": {
+      "revision_started": 8,
+      "consistent_on_monitored_inputs": 1,
+      "representation_gap": 1,
+      "more_evidence_required": 0
+    },
+    "retained_components": 23,
+    "development_queries": 352,
+    "monitoring_queries": 60,
+    "work_proxy": 18831291
+  },
+  "old_refit": {
+    "correct": 233,
+    "wrong": 7,
+    "abstain": 240,
+    "by_family": {
+      "unchanged": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "difference": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "maximum": {
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 48
+      },
+      "conditional": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "two_changes": {
+        "correct": 48,
+        "wrong": 0,
+        "abstain": 0
+      },
+      "rare_change": {
+        "correct": 41,
+        "wrong": 7,
+        "abstain": 0
+      },
+      "product": {
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 48
+      },
+      "quadratic": {
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 48
+      },
+      "nonlocal": {
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 48
+      },
+      "unsupported": {
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 48
+      }
+    },
+    "development_queries": 50
+  },
+  "old_matched_monitor_refit": {
+    "correct": 0,
+    "wrong": 0,
+    "abstain": 480,
+    "by_family": {
+      "unchanged": {
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 48
+      },
+      "difference": {
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 48
+      },
+      "maximum": {
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 48
+      },
+      "conditional": {
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 48
+      },
+      "two_changes": {
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 48
+      },
+      "rare_change": {
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 48
+      },
+      "product": {
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 48
+      },
+      "quadratic": {
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 48
+      },
+      "nonlocal": {
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 48
+      },
+      "unsupported": {
+        "correct": 0,
+        "wrong": 0,
+        "abstain": 48
+      }
+    },
+    "development_queries": 39
+  }
+}

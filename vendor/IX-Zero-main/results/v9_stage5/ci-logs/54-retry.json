@@ -1,0 +1,1 @@
+{"command": "python tools/verify_organization_v9.py .ixzero-stage3-ci.json", "exit": 0, "seconds": 2.486, "retry": "after producer finished"}

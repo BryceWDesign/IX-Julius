@@ -1,0 +1,3 @@
+# Post-primary reuse check
+
+The sparse main trial had no Vincent releases and transfer abstained on every shifted target. Use 10 new seeds 132000–132009. Compare 12 and 32 training points with nested training samples, four common audit points and the same 16 reserved inputs. Keep the primary generator and source training. An experimental selector first uses identity if a two-coordinate table fits perfectly, then the prior edit if it fits, otherwise the best current-task representation. No audit retries. Compute the full current-task scores, so no search savings are claimed. Compare identity, unconditional reuse, target-only search and this selector, with separate reader counts. This follow-up does not change the original decision.

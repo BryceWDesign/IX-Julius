@@ -1,0 +1,412 @@
+{
+  "digest": "aab8e08dde41ce3b5954ca605d281e8a8d4c6037859a2bf42cf187aa207f2933",
+  "margins": {
+    "directed": [
+      88,
+      56
+    ],
+    "fixed": [
+      120,
+      84
+    ],
+    "greedy": [
+      140,
+      108
+    ],
+    "none": [
+      2845,
+      2681
+    ],
+    "split": [
+      570,
+      458
+    ]
+  },
+  "passed": false,
+  "totals": {
+    "four/adaptive": {
+      "correct": 32,
+      "held": 420,
+      "leaves": 239,
+      "loss4": 3127,
+      "questions": 7,
+      "wrong": 60
+    },
+    "four/directed": {
+      "correct": 33,
+      "held": 420,
+      "leaves": 0,
+      "loss4": 3103,
+      "questions": 7,
+      "wrong": 59
+    },
+    "four/fixed": {
+      "correct": 31,
+      "held": 416,
+      "leaves": 216,
+      "loss4": 3231,
+      "questions": 7,
+      "wrong": 65
+    },
+    "four/greedy": {
+      "correct": 33,
+      "held": 420,
+      "leaves": 91,
+      "loss4": 3103,
+      "questions": 7,
+      "wrong": 59
+    },
+    "four/none": {
+      "correct": 22,
+      "held": 442,
+      "leaves": 0,
+      "loss4": 2920,
+      "questions": 0,
+      "wrong": 48
+    },
+    "four/split": {
+      "correct": 28,
+      "held": 426,
+      "leaves": 0,
+      "loss4": 3103,
+      "questions": 7,
+      "wrong": 58
+    },
+    "hidden/adaptive": {
+      "correct": 0,
+      "held": 11,
+      "leaves": 353,
+      "loss4": 12111,
+      "questions": 43,
+      "wrong": 501
+    },
+    "hidden/directed": {
+      "correct": 0,
+      "held": 8,
+      "leaves": 0,
+      "loss4": 12171,
+      "questions": 43,
+      "wrong": 504
+    },
+    "hidden/fixed": {
+      "correct": 0,
+      "held": 9,
+      "leaves": 326,
+      "loss4": 12151,
+      "questions": 43,
+      "wrong": 503
+    },
+    "hidden/greedy": {
+      "correct": 0,
+      "held": 8,
+      "leaves": 217,
+      "loss4": 12171,
+      "questions": 43,
+      "wrong": 504
+    },
+    "hidden/none": {
+      "correct": 0,
+      "held": 151,
+      "leaves": 0,
+      "loss4": 9268,
+      "questions": 0,
+      "wrong": 361
+    },
+    "hidden/split": {
+      "correct": 0,
+      "held": 20,
+      "leaves": 0,
+      "loss4": 11932,
+      "questions": 44,
+      "wrong": 492
+    },
+    "majority/adaptive": {
+      "correct": 467,
+      "held": 45,
+      "leaves": 4009,
+      "loss4": 232,
+      "questions": 52,
+      "wrong": 0
+    },
+    "majority/directed": {
+      "correct": 443,
+      "held": 69,
+      "leaves": 0,
+      "loss4": 327,
+      "questions": 51,
+      "wrong": 0
+    },
+    "majority/fixed": {
+      "correct": 449,
+      "held": 63,
+      "leaves": 3789,
+      "loss4": 306,
+      "questions": 54,
+      "wrong": 0
+    },
+    "majority/greedy": {
+      "correct": 445,
+      "held": 67,
+      "leaves": 949,
+      "loss4": 319,
+      "questions": 51,
+      "wrong": 0
+    },
+    "majority/none": {
+      "correct": 244,
+      "held": 268,
+      "leaves": 0,
+      "loss4": 1072,
+      "questions": 0,
+      "wrong": 0
+    },
+    "majority/split": {
+      "correct": 424,
+      "held": 88,
+      "leaves": 0,
+      "loss4": 405,
+      "questions": 53,
+      "wrong": 0
+    },
+    "noise/adaptive": {
+      "correct": 146,
+      "held": 307,
+      "leaves": 507,
+      "loss4": 2659,
+      "questions": 15,
+      "wrong": 59
+    },
+    "noise/directed": {
+      "correct": 149,
+      "held": 306,
+      "leaves": 0,
+      "loss4": 2607,
+      "questions": 15,
+      "wrong": 57
+    },
+    "noise/fixed": {
+      "correct": 147,
+      "held": 308,
+      "leaves": 478,
+      "loss4": 2615,
+      "questions": 15,
+      "wrong": 57
+    },
+    "noise/greedy": {
+      "correct": 149,
+      "held": 306,
+      "leaves": 109,
+      "loss4": 2607,
+      "questions": 15,
+      "wrong": 57
+    },
+    "noise/none": {
+      "correct": 114,
+      "held": 351,
+      "leaves": 0,
+      "loss4": 2532,
+      "questions": 0,
+      "wrong": 47
+    },
+    "noise/split": {
+      "correct": 142,
+      "held": 315,
+      "leaves": 0,
+      "loss4": 2596,
+      "questions": 16,
+      "wrong": 55
+    },
+    "supported/adaptive": {
+      "correct": 1877,
+      "held": 171,
+      "leaves": 12244,
+      "loss4": 887,
+      "questions": 203,
+      "wrong": 0
+    },
+    "supported/directed": {
+      "correct": 1854,
+      "held": 194,
+      "leaves": 0,
+      "loss4": 975,
+      "questions": 199,
+      "wrong": 0
+    },
+    "supported/fixed": {
+      "correct": 1848,
+      "held": 200,
+      "leaves": 11535,
+      "loss4": 1007,
+      "questions": 207,
+      "wrong": 0
+    },
+    "supported/greedy": {
+      "correct": 1841,
+      "held": 207,
+      "leaves": 2957,
+      "loss4": 1027,
+      "questions": 199,
+      "wrong": 0
+    },
+    "supported/none": {
+      "correct": 1115,
+      "held": 933,
+      "leaves": 0,
+      "loss4": 3732,
+      "questions": 0,
+      "wrong": 0
+    },
+    "supported/split": {
+      "correct": 1735,
+      "held": 313,
+      "leaves": 0,
+      "loss4": 1457,
+      "questions": 205,
+      "wrong": 0
+    },
+    "switch/adaptive": {
+      "correct": 461,
+      "held": 51,
+      "leaves": 4181,
+      "loss4": 258,
+      "questions": 54,
+      "wrong": 0
+    },
+    "switch/directed": {
+      "correct": 455,
+      "held": 57,
+      "leaves": 0,
+      "loss4": 280,
+      "questions": 52,
+      "wrong": 0
+    },
+    "switch/fixed": {
+      "correct": 448,
+      "held": 64,
+      "leaves": 3953,
+      "loss4": 312,
+      "questions": 56,
+      "wrong": 0
+    },
+    "switch/greedy": {
+      "correct": 442,
+      "held": 70,
+      "leaves": 956,
+      "loss4": 332,
+      "questions": 52,
+      "wrong": 0
+    },
+    "switch/none": {
+      "correct": 248,
+      "held": 264,
+      "leaves": 0,
+      "loss4": 1056,
+      "questions": 0,
+      "wrong": 0
+    },
+    "switch/split": {
+      "correct": 401,
+      "held": 111,
+      "leaves": 0,
+      "loss4": 498,
+      "questions": 54,
+      "wrong": 0
+    },
+    "table/adaptive": {
+      "correct": 448,
+      "held": 64,
+      "leaves": 3701,
+      "loss4": 310,
+      "questions": 54,
+      "wrong": 0
+    },
+    "table/directed": {
+      "correct": 452,
+      "held": 60,
+      "leaves": 0,
+      "loss4": 293,
+      "questions": 53,
+      "wrong": 0
+    },
+    "table/fixed": {
+      "correct": 448,
+      "held": 64,
+      "leaves": 3467,
+      "loss4": 310,
+      "questions": 54,
+      "wrong": 0
+    },
+    "table/greedy": {
+      "correct": 450,
+      "held": 62,
+      "leaves": 835,
+      "loss4": 301,
+      "questions": 53,
+      "wrong": 0
+    },
+    "table/none": {
+      "correct": 262,
+      "held": 250,
+      "leaves": 0,
+      "loss4": 1000,
+      "questions": 0,
+      "wrong": 0
+    },
+    "table/split": {
+      "correct": 418,
+      "held": 94,
+      "leaves": 0,
+      "loss4": 430,
+      "questions": 54,
+      "wrong": 0
+    },
+    "xor/adaptive": {
+      "correct": 501,
+      "held": 11,
+      "leaves": 353,
+      "loss4": 87,
+      "questions": 43,
+      "wrong": 0
+    },
+    "xor/directed": {
+      "correct": 504,
+      "held": 8,
+      "leaves": 0,
+      "loss4": 75,
+      "questions": 43,
+      "wrong": 0
+    },
+    "xor/fixed": {
+      "correct": 503,
+      "held": 9,
+      "leaves": 326,
+      "loss4": 79,
+      "questions": 43,
+      "wrong": 0
+    },
+    "xor/greedy": {
+      "correct": 504,
+      "held": 8,
+      "leaves": 217,
+      "loss4": 75,
+      "questions": 43,
+      "wrong": 0
+    },
+    "xor/none": {
+      "correct": 361,
+      "held": 151,
+      "leaves": 0,
+      "loss4": 604,
+      "questions": 0,
+      "wrong": 0
+    },
+    "xor/split": {
+      "correct": 492,
+      "held": 20,
+      "leaves": 0,
+      "loss4": 124,
+      "questions": 44,
+      "wrong": 0
+    }
+  }
+}

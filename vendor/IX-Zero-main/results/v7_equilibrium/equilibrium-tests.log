@@ -1,0 +1,314 @@
+test_bool_timestamp_not_integer (test_boundaries.AuthorityTests.test_bool_timestamp_not_integer) ... ok
+test_exact_command_binding (test_boundaries.AuthorityTests.test_exact_command_binding) ... ok
+test_grant_expiration (test_boundaries.AuthorityTests.test_grant_expiration) ... ok
+test_grant_not_yet_valid (test_boundaries.AuthorityTests.test_grant_not_yet_valid) ... ok
+test_grant_revocation (test_boundaries.AuthorityTests.test_grant_revocation) ... ok
+test_grant_tamper_rejected (test_boundaries.AuthorityTests.test_grant_tamper_rejected) ... ok
+test_host_may_explicitly_disable_review (test_boundaries.AuthorityTests.test_host_may_explicitly_disable_review) ... ok
+test_keys_must_be_distinct_and_long (test_boundaries.AuthorityTests.test_keys_must_be_distinct_and_long) ... ok
+test_review_atomic_single_use_under_contention (test_boundaries.AuthorityTests.test_review_atomic_single_use_under_contention) ... ok
+test_review_expiration (test_boundaries.AuthorityTests.test_review_expiration) ... ok
+test_review_revocation (test_boundaries.AuthorityTests.test_review_revocation) ... ok
+test_review_single_use (test_boundaries.AuthorityTests.test_review_single_use) ... ok
+test_review_tamper_rejected (test_boundaries.AuthorityTests.test_review_tamper_rejected) ... ok
+test_scope_escape (test_boundaries.AuthorityTests.test_scope_escape) ... ok
+test_signed_unknown_fields_rejected (test_boundaries.AuthorityTests.test_signed_unknown_fields_rejected) ... ok
+test_wrong_session_even_with_valid_mac (test_boundaries.AuthorityTests.test_wrong_session_even_with_valid_mac) ... ok
+test_wrong_source_even_with_valid_mac (test_boundaries.AuthorityTests.test_wrong_source_even_with_valid_mac) ... ok
+test_authorization_exact_action_digest_checked (test_boundaries.EvidenceTests.test_authorization_exact_action_digest_checked) ... ok
+test_database_edit_detected_at_startup (test_boundaries.EvidenceTests.test_database_edit_detected_at_startup) ... ok
+test_database_reopen_validates_persistent_chain (test_boundaries.EvidenceTests.test_database_reopen_validates_persistent_chain) ... ok
+test_duplicate_authorization_rejected_after_outcome (test_boundaries.EvidenceTests.test_duplicate_authorization_rejected_after_outcome) ... ok
+test_independent_writers_keep_one_chain (test_boundaries.EvidenceTests.test_independent_writers_keep_one_chain) ... ok
+test_integrity_is_not_authentication (test_boundaries.EvidenceTests.test_integrity_is_not_authentication) ... ok
+test_pinned_head_detects_rehashed_truncation (test_boundaries.EvidenceTests.test_pinned_head_detects_rehashed_truncation) ... ok
+test_receipt_edit_detected (test_boundaries.EvidenceTests.test_receipt_edit_detected) ... ok
+test_receipt_reordering_detected (test_boundaries.EvidenceTests.test_receipt_reordering_detected) ... ok
+test_sequence_gap_not_accepted (test_boundaries.EvidenceTests.test_sequence_gap_not_accepted) ... ok
+test_unlinked_outcome_rejected (test_boundaries.EvidenceTests.test_unlinked_outcome_rejected) ... ok
+test_ast_contains_real_source_tree (test_cli.CLITests.test_ast_contains_real_source_tree) ... ok
+test_campaign_and_explore (test_cli.CLITests.test_campaign_and_explore) ... ok
+test_check (test_cli.CLITests.test_check) ... ok
+test_compile_run_replay_verify (test_cli.CLITests.test_compile_run_replay_verify) ... ok
+test_invalid_source_exit_status (test_cli.CLITests.test_invalid_source_exit_status) ... ok
+test_live_host_demo_admits_and_denies_real_file_effect (test_cli.CLITests.test_live_host_demo_admits_and_denies_real_file_effect) ... ok
+test_malformed_verify_and_replay_fail_cleanly (test_cli.CLITests.test_malformed_verify_and_replay_fail_cleanly) ... ok
+test_nonempty_simulation_database_rejected (test_cli.CLITests.test_nonempty_simulation_database_rejected) ... ok
+test_report_escapes_untrusted_names (test_cli.CLITests.test_report_escapes_untrusted_names) ... /mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5c040>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5c400>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5c5e0>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5c4f0>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5c9a0>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5c7c0>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5c310>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5c220>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5d030>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5ce50>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5cd60>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e12cf970>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e12cfb50>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5c8b0>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5c6d0>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5cc70>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5cb80>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5d120>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5d300>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5d3f0>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5d4e0>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5d210>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5ca90>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5cf40>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_runtime_fault_exit_status_preserves_evidence (test_cli.CLITests.test_runtime_fault_exit_status_preserves_evidence) ... ok
+test_version (test_cli.CLITests.test_version) ... ok
+test_actuator_inverted_range (test_language.LanguageTests.test_actuator_inverted_range) ... ok
+test_actuator_safe_outside_range (test_language.LanguageTests.test_actuator_safe_outside_range) ... ok
+test_actuator_slew_dimension (test_language.LanguageTests.test_actuator_slew_dimension) ... ok
+test_add_wrong_dimensions (test_language.LanguageTests.test_add_wrong_dimensions) ... ok
+test_bool_uncertainty (test_language.LanguageTests.test_bool_uncertainty) ... ok
+test_boolean_order_comparison (test_language.LanguageTests.test_boolean_order_comparison) ... ok
+test_byte_exact_crlf_digest (test_language.LanguageTests.test_byte_exact_crlf_digest) ... ok
+test_command_constant_outside_range (test_language.LanguageTests.test_command_constant_outside_range) ... ok
+test_command_dimension (test_language.LanguageTests.test_command_dimension) ... ok
+test_decimal_context_isolation (test_language.LanguageTests.test_decimal_context_isolation) ... ok
+test_division_by_zero (test_language.LanguageTests.test_division_by_zero) ... ok
+test_duplicate_capability (test_language.LanguageTests.test_duplicate_capability) ... ok
+test_duplicate_command (test_language.LanguageTests.test_duplicate_command) ... ok
+test_duplicate_invariant (test_language.LanguageTests.test_duplicate_invariant) ... ok
+test_duplicate_sensor (test_language.LanguageTests.test_duplicate_sensor) ... ok
+test_duplicate_tick (test_language.LanguageTests.test_duplicate_tick) ... ok
+test_examples_compile_and_have_proven_bounds (test_language.LanguageTests.test_examples_compile_and_have_proven_bounds) ... ok
+test_expression_precedence (test_language.LanguageTests.test_expression_precedence) ... ok
+test_fractional_millisecond_tick (test_language.LanguageTests.test_fractional_millisecond_tick) ... ok
+test_function_wrong_arity (test_language.LanguageTests.test_function_wrong_arity) ... ok
+test_inverted_clamp (test_language.LanguageTests.test_inverted_clamp) ... ok
+test_ir_ast_tamper (test_language.LanguageTests.test_ir_ast_tamper) ... ok
+test_ir_roundtrip (test_language.LanguageTests.test_ir_roundtrip) ... ok
+test_ir_source_tamper (test_language.LanguageTests.test_ir_source_tamper) ... ok
+test_json_duplicate_keys (test_language.LanguageTests.test_json_duplicate_keys) ... ok
+test_json_float_and_nonfinite_rejected (test_language.LanguageTests.test_json_float_and_nonfinite_rejected) ... ok
+test_logical_numeric (test_language.LanguageTests.test_logical_numeric) ... ok
+test_long_binary_expression_fails_cleanly (test_language.LanguageTests.test_long_binary_expression_fails_cleanly) ... ok
+test_mesh_duplicate_member (test_language.LanguageTests.test_mesh_duplicate_member) ... ok
+test_mesh_negative_tolerance (test_language.LanguageTests.test_mesh_negative_tolerance) ... ok
+test_mesh_quorum_exceeds_members (test_language.LanguageTests.test_mesh_quorum_exceeds_members) ... ok
+test_mesh_unknown_member (test_language.LanguageTests.test_mesh_unknown_member) ... ok
+test_mesh_wrong_dimension (test_language.LanguageTests.test_mesh_wrong_dimension) ... ok
+test_missing_declared_capability (test_language.LanguageTests.test_missing_declared_capability) ... ok
+test_missing_numeric_uncertainty (test_language.LanguageTests.test_missing_numeric_uncertainty) ... ok
+test_missing_tick (test_language.LanguageTests.test_missing_tick) ... ok
+test_multiple_initial_states (test_language.LanguageTests.test_multiple_initial_states) ... ok
+test_negative_uncertainty (test_language.LanguageTests.test_negative_uncertainty) ... ok
+test_nesting_limit (test_language.LanguageTests.test_nesting_limit) ... ok
+test_nonterminal_fault_handler (test_language.LanguageTests.test_nonterminal_fault_handler) ... ok
+test_numeric_bool_float_nonfinite_rejected (test_language.LanguageTests.test_numeric_bool_float_nonfinite_rejected) ... ok
+test_numeric_domain_rejects_excessive_precision_and_tiny_values (test_language.LanguageTests.test_numeric_domain_rejects_excessive_precision_and_tiny_values) ... ok
+test_parameter_initial_outside_bounds (test_language.LanguageTests.test_parameter_initial_outside_bounds) ... ok
+test_parameter_wrong_dimension (test_language.LanguageTests.test_parameter_wrong_dimension) ... ok
+test_parameter_zero_rate (test_language.LanguageTests.test_parameter_zero_rate) ... ok
+test_parentheses (test_language.LanguageTests.test_parentheses) ... ok
+test_require_not_bool (test_language.LanguageTests.test_require_not_bool) ... ok
+test_source_positions (test_language.LanguageTests.test_source_positions) ... ok
+test_source_size_limit (test_language.LanguageTests.test_source_size_limit) ... ok
+test_terminal_effect_rejected (test_language.LanguageTests.test_terminal_effect_rejected) ... ok
+test_trailing_source_rejected (test_language.LanguageTests.test_trailing_source_rejected) ... ok
+test_unit_conversion (test_language.LanguageTests.test_unit_conversion) ... ok
+test_unknown_capability (test_language.LanguageTests.test_unknown_capability) ... ok
+test_unknown_function (test_language.LanguageTests.test_unknown_function) ... ok
+test_unknown_transition (test_language.LanguageTests.test_unknown_transition) ... ok
+test_unknown_units (test_language.LanguageTests.test_unknown_units) ... ok
+test_unknown_value (test_language.LanguageTests.test_unknown_value) ... ok
+test_unreachable_state (test_language.LanguageTests.test_unreachable_state) ... ok
+test_wrong_tick_dimension (test_language.LanguageTests.test_wrong_tick_dimension) ... ok
+test_zero_freshness (test_language.LanguageTests.test_zero_freshness) ... ok
+test_adaptation_cannot_break_invariant (test_runtime.RuntimeTests.test_adaptation_cannot_break_invariant) ... ok
+test_adaptation_uses_previous_snapshot_for_command (test_runtime.RuntimeTests.test_adaptation_uses_previous_snapshot_for_command) ... ok
+test_adapter_failure_latches_and_records_unresolved (test_runtime.RuntimeTests.test_adapter_failure_latches_and_records_unresolved) ... ok
+test_all_scenarios_replay_exactly (test_runtime.RuntimeTests.test_all_scenarios_replay_exactly) ... /mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e10f75b0>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e10f76a0>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e12cf3d0>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_authorized_command_moves_virtual_plant (test_runtime.RuntimeTests.test_authorized_command_moves_virtual_plant) ... ok
+test_bad_sample_schema (test_runtime.RuntimeTests.test_bad_sample_schema) ... ok
+test_bad_sample_schema_invalidates_previous_reading (test_runtime.RuntimeTests.test_bad_sample_schema_invalidates_previous_reading) ... ok
+test_compiled_dataclass_forgery_rejected (test_runtime.RuntimeTests.test_compiled_dataclass_forgery_rejected) ... ok
+test_failed_stop_never_claimed_successful (test_runtime.RuntimeTests.test_failed_stop_never_claimed_successful) ... ok
+test_fault_campaign (test_runtime.RuntimeTests.test_fault_campaign) ... ok
+test_finite_exploration_budget (test_runtime.RuntimeTests.test_finite_exploration_budget) ... ok
+test_finite_exploration_includes_safe_and_stop_paths (test_runtime.RuntimeTests.test_finite_exploration_includes_safe_and_stop_paths) ... ok
+test_first_tick_not_zero (test_runtime.RuntimeTests.test_first_tick_not_zero) ... ok
+test_freshness_boundary_inclusive (test_runtime.RuntimeTests.test_freshness_boundary_inclusive) ... ok
+test_host_cannot_receive_out_of_range_command (test_runtime.RuntimeTests.test_host_cannot_receive_out_of_range_command) ... ok
+test_idle_returns_to_safe_setpoint (test_runtime.RuntimeTests.test_idle_returns_to_safe_setpoint) ... ok
+test_independent_connection_witnesses_committed_authorization (test_runtime.RuntimeTests.test_independent_connection_witnesses_committed_authorization) ... ok
+test_invariant_stops_before_dispatch (test_runtime.RuntimeTests.test_invariant_stops_before_dispatch) ... ok
+test_mesh_dissent_is_not_silently_discarded (test_runtime.RuntimeTests.test_mesh_dissent_is_not_silently_discarded) ... ok
+test_mesh_quorum_missing_stops (test_runtime.RuntimeTests.test_mesh_quorum_missing_stops) ... ok
+test_mesh_quorum_tolerates_missing_member (test_runtime.RuntimeTests.test_mesh_quorum_tolerates_missing_member) ... ok
+test_modified_plan_denied (test_runtime.RuntimeTests.test_modified_plan_denied) ... ok
+test_no_grant_no_dispatch (test_runtime.RuntimeTests.test_no_grant_no_dispatch) ... ok
+test_no_review_no_dispatch (test_runtime.RuntimeTests.test_no_review_no_dispatch) ... ok
+test_parameter_adaptation_rate_limited (test_runtime.RuntimeTests.test_parameter_adaptation_rate_limited) ... ok
+test_post_dispatch_evidence_failure_reports_unresolved (test_runtime.RuntimeTests.test_post_dispatch_evidence_failure_reports_unresolved) ... ok
+test_pre_dispatch_evidence_failure_blocks (test_runtime.RuntimeTests.test_pre_dispatch_evidence_failure_blocks) ... ok
+test_replay_tampered_outcome_rejected (test_runtime.RuntimeTests.test_replay_tampered_outcome_rejected) ... /mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/units.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5c130>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/units.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e10f76a0>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/units.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e10f75b0>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/units.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e12cf790>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/units.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e12cfb50>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/units.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e12cf3d0>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/units.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e12cf970>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/units.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e10f7880>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/units.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e10f7790>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/units.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5d5d0>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/units.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5cf40>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/units.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5d210>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/units.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5ca90>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/units.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5d4e0>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/units.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5d3f0>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/units.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5d300>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/units.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5d120>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/units.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5cb80>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/units.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5cc70>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/units.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5c6d0>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/units.py:58: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e0e5c8b0>
+  @classmethod
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_revoke_after_commit_blocks_adapter (test_runtime.RuntimeTests.test_revoke_after_commit_blocks_adapter) ... ok
+test_sample_bool_type_strict (test_runtime.RuntimeTests.test_sample_bool_type_strict) ... ok
+test_sample_future_timestamp (test_runtime.RuntimeTests.test_sample_future_timestamp) ... ok
+test_sample_replay_invalidates_channel (test_runtime.RuntimeTests.test_sample_replay_invalidates_channel) ... ok
+test_sample_timestamp_regression (test_runtime.RuntimeTests.test_sample_timestamp_regression) ... ok
+test_sample_uncertainty_ceiling (test_runtime.RuntimeTests.test_sample_uncertainty_ceiling) ... ok
+test_sample_wrong_units (test_runtime.RuntimeTests.test_sample_wrong_units) ... ok
+test_sensor_change_after_commit_blocks_adapter (test_runtime.RuntimeTests.test_sensor_change_after_commit_blocks_adapter) ... ok
+test_source_declarations_cannot_grant_authority (test_runtime.RuntimeTests.test_source_declarations_cannot_grant_authority) ... ok
+test_stale_sensor_revision_plan_denied (test_runtime.RuntimeTests.test_stale_sensor_revision_plan_denied) ... ok
+test_stale_sensor_stops_running_plant (test_runtime.RuntimeTests.test_stale_sensor_stops_running_plant) ... ok
+test_stop_still_requested_when_all_evidence_fails (test_runtime.RuntimeTests.test_stop_still_requested_when_all_evidence_fails) ... ok
+test_terminal_state_latched (test_runtime.RuntimeTests.test_terminal_state_latched) ... ok
+test_tick_deadline_miss_stops (test_runtime.RuntimeTests.test_tick_deadline_miss_stops) ... ok
+test_transition_conflict_denied (test_runtime.RuntimeTests.test_transition_conflict_denied) ... ok
+test_two_actuator_batch (test_runtime.RuntimeTests.test_two_actuator_batch) ... /mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e12cf790>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e10f7790>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/mnt/data/zero7-equilibrium/IX-Equilibrium-main/equilibrium/codec.py:12: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fe3e10f7880>
+  def normalize(value):
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_uncertainty_crossing_guard_denied (test_runtime.RuntimeTests.test_uncertainty_crossing_guard_denied) ... ok
+test_unknown_sample_channel (test_runtime.RuntimeTests.test_unknown_sample_channel) ... ok
+test_unsafe_adaptation_denied_without_parameter_commit (test_runtime.RuntimeTests.test_unsafe_adaptation_denied_without_parameter_commit) ... ok
+test_datagram_size_limit (test_transport.TransportTests.test_datagram_size_limit) ... ok
+test_malformed_utf8_packet (test_transport.TransportTests.test_malformed_utf8_packet) ... ok
+test_producer_scope_escape (test_transport.TransportTests.test_producer_scope_escape) ... ok
+test_real_loopback_authenticated_sample (test_transport.TransportTests.test_real_loopback_authenticated_sample) ... ok
+test_replayed_datagram_rejected (test_transport.TransportTests.test_replayed_datagram_rejected) ... ok
+test_timeout (test_transport.TransportTests.test_timeout) ... ok
+test_unknown_producer (test_transport.TransportTests.test_unknown_producer) ... ok
+test_wrong_key_rejected (test_transport.TransportTests.test_wrong_key_rejected) ... ok
+test_wrong_session (test_transport.TransportTests.test_wrong_session) ... ok
+test_wrong_source (test_transport.TransportTests.test_wrong_source) ... ok
+
+----------------------------------------------------------------------
+Ran 156 tests in 14.752s
+
+OK

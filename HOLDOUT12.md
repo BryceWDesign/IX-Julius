@@ -1,0 +1,3 @@
+# Fresh publication test
+
+Freeze after the timing study. Use eight new seeds 122000 through 122007 and all four layouts. Repeat all eight primary profiles, no stress profiles. Use the actual publication adapter for every guarded read and check against the earlier trace-based timing calculation. Keep the same loss. Compare uniform weights and a sensitivity mixture. In the latter weight each of the five profiles without corrupt calibration at 19 and each of the three corruption profiles at 1, giving a total corruption weight of 3/98. These illustrative weights are not frequency estimates. No retuning.

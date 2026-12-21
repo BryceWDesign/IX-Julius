@@ -1,0 +1,62 @@
+[
+  {
+    "pair": [
+      "bits/nested/202000",
+      "numbers/ends/202000"
+    ],
+    "seconds": {
+      "accelerated": 0.446261,
+      "interactive": 0.560727
+    }
+  },
+  {
+    "pair": [
+      "bits/nested/202000",
+      "grids/mirror/202000"
+    ],
+    "seconds": {
+      "accelerated": 0.30799,
+      "interactive": 0.405756
+    }
+  },
+  {
+    "pair": [
+      "numbers/ends/202000",
+      "grids/mirror/202000"
+    ],
+    "seconds": {
+      "accelerated": 0.31425,
+      "interactive": 0.430861
+    }
+  },
+  {
+    "pair": [
+      "bits/nested/202000",
+      "numbers/ends/202000"
+    ],
+    "seconds": {
+      "accelerated": 0.460469,
+      "interactive": 0.578448
+    }
+  },
+  {
+    "pair": [
+      "bits/nested/202000",
+      "grids/mirror/202000"
+    ],
+    "seconds": {
+      "accelerated": 0.322054,
+      "interactive": 0.420743
+    }
+  },
+  {
+    "pair": [
+      "numbers/ends/202000",
+      "grids/mirror/202000"
+    ],
+    "seconds": {
+      "accelerated": 0.317343,
+      "interactive": 0.432585
+    }
+  }
+]

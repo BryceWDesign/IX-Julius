@@ -1,0 +1,82 @@
+{
+  "gated": {
+    "expanded": {
+      "admitted": 0,
+      "correct": 14,
+      "exception_errors": 14,
+      "held": 304,
+      "projections": 784,
+      "recovered": 0,
+      "wrong": 2
+    },
+    "original": {
+      "admitted": 0,
+      "correct": 14,
+      "exception_errors": 14,
+      "held": 304,
+      "projections": 0,
+      "recovered": 0,
+      "wrong": 2
+    }
+  },
+  "mixed": {
+    "expanded": {
+      "admitted": 3,
+      "correct": 110,
+      "exception_errors": 110,
+      "held": 208,
+      "projections": 728,
+      "recovered": 3,
+      "wrong": 2
+    },
+    "original": {
+      "admitted": 0,
+      "correct": 14,
+      "exception_errors": 14,
+      "held": 304,
+      "projections": 0,
+      "recovered": 0,
+      "wrong": 2
+    }
+  },
+  "sparse": {
+    "expanded": {
+      "admitted": 0,
+      "correct": 14,
+      "exception_errors": 14,
+      "held": 304,
+      "projections": 9464,
+      "recovered": 0,
+      "wrong": 2
+    },
+    "original": {
+      "admitted": 0,
+      "correct": 44,
+      "exception_errors": 44,
+      "held": 272,
+      "projections": 168,
+      "recovered": 0,
+      "wrong": 4
+    }
+  },
+  "xor": {
+    "expanded": {
+      "admitted": 8,
+      "correct": 267,
+      "exception_errors": 267,
+      "held": 48,
+      "projections": 672,
+      "recovered": 8,
+      "wrong": 5
+    },
+    "original": {
+      "admitted": 9,
+      "correct": 283,
+      "exception_errors": 283,
+      "held": 32,
+      "projections": 504,
+      "recovered": 9,
+      "wrong": 5
+    }
+  }
+}

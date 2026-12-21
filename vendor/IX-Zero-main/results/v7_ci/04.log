@@ -1,0 +1,14 @@
+{
+  "trials": 12,
+  "unstructured_raw_correct": 0,
+  "unstructured_raw_wrong": 8,
+  "unstructured_gated_wrong": 0,
+  "unstructured_gated_abstentions": 96,
+  "old_fit": 12,
+  "shift_blocked": 12,
+  "fresh_fit": 12,
+  "fresh_exhaustive_correct": 300,
+  "fresh_total": 300,
+  "plans_attempted": 120,
+  "plans_successful": 120
+}

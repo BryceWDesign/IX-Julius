@@ -1,0 +1,120 @@
+{
+  "seeds": [
+    100,
+    101
+  ],
+  "symbolic": {
+    "local": {
+      "local": {
+        "correct": 48,
+        "incorrect": 0,
+        "abstained": 0,
+        "audit_passes": 12,
+        "audits": 12
+      },
+      "counter": {
+        "correct": 24,
+        "incorrect": 0,
+        "abstained": 24,
+        "audit_passes": 12,
+        "audits": 12
+      },
+      "combined": {
+        "correct": 48,
+        "incorrect": 0,
+        "abstained": 0,
+        "audit_passes": 12,
+        "audits": 12
+      }
+    },
+    "nonlocal": {
+      "local": {
+        "correct": 0,
+        "incorrect": 0,
+        "abstained": 48,
+        "audit_passes": 0,
+        "audits": 12
+      },
+      "counter": {
+        "correct": 48,
+        "incorrect": 0,
+        "abstained": 0,
+        "audit_passes": 12,
+        "audits": 12
+      },
+      "combined": {
+        "correct": 48,
+        "incorrect": 0,
+        "abstained": 0,
+        "audit_passes": 12,
+        "audits": 12
+      }
+    }
+  },
+  "joint": {
+    "cases": 16,
+    "arms": {
+      "joint": {
+        "success": 16,
+        "wrong": 0,
+        "abstained": 0,
+        "expansions": 420
+      },
+      "joint_no_macros": {
+        "success": 16,
+        "wrong": 0,
+        "abstained": 0,
+        "expansions": 452
+      },
+      "relational_only": {
+        "success": 0,
+        "wrong": 16,
+        "abstained": 0,
+        "expansions": 32
+      },
+      "numeric_only": {
+        "success": 10,
+        "wrong": 6,
+        "abstained": 0,
+        "expansions": 0
+      }
+    },
+    "generated_goals": {
+      "generated": 16,
+      "replayed_success": 16,
+      "wrong": 0,
+      "abstained": 0
+    }
+  },
+  "analogy": {
+    "cases": 2,
+    "correct_role": 2,
+    "replayed_goal": 2,
+    "ambiguous_rejected": 2
+  },
+  "falsification": {
+    "hidden_symbolic_context": {
+      "cases": 2,
+      "wrong_before_feedback": 2,
+      "abstained_before_feedback": 0,
+      "quarantined_after_feedback": 2,
+      "abstained_after_feedback": 2
+    },
+    "cross_modal_interaction": {
+      "cases": 2,
+      "wrong_before_feedback": 2,
+      "abstained_before_feedback": 0,
+      "quarantined_after_feedback": 2,
+      "abstained_after_feedback": 2
+    }
+  },
+  "recovery": {
+    "epochs": 2,
+    "recovered": 2,
+    "correct": 16,
+    "incorrect": 0,
+    "abstained": 0,
+    "heldout": 16,
+    "fresh_audit_passes": 8
+  }
+}

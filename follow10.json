@@ -1,0 +1,80 @@
+{
+  "honest": {
+    "fixed": {
+      "cases": 544,
+      "correct": 1116,
+      "held": 3236,
+      "loss": 3474.0,
+      "probes": 952,
+      "wrong": 0
+    },
+    "trust": {
+      "cases": 544,
+      "correct": 3158,
+      "held": 1194,
+      "loss": 1426.25,
+      "probes": 929,
+      "wrong": 0
+    },
+    "uncertain": {
+      "cases": 544,
+      "correct": 1116,
+      "held": 3236,
+      "loss": 3474.0,
+      "probes": 952,
+      "wrong": 0
+    }
+  },
+  "inverted": {
+    "fixed": {
+      "cases": 544,
+      "correct": 1116,
+      "held": 3236,
+      "loss": 3474.0,
+      "probes": 952,
+      "wrong": 0
+    },
+    "trust": {
+      "cases": 544,
+      "correct": 585,
+      "held": 1091,
+      "loss": 17378.0,
+      "probes": 924,
+      "wrong": 2676
+    },
+    "uncertain": {
+      "cases": 544,
+      "correct": 1116,
+      "held": 3236,
+      "loss": 3474.0,
+      "probes": 952,
+      "wrong": 0
+    }
+  },
+  "switch": {
+    "fixed": {
+      "cases": 544,
+      "correct": 749,
+      "held": 2702,
+      "loss": 8346.0,
+      "probes": 952,
+      "wrong": 901
+    },
+    "trust": {
+      "cases": 544,
+      "correct": 2338,
+      "held": 1093,
+      "loss": 6851.25,
+      "probes": 929,
+      "wrong": 921
+    },
+    "uncertain": {
+      "cases": 544,
+      "correct": 749,
+      "held": 2702,
+      "loss": 8346.0,
+      "probes": 952,
+      "wrong": 901
+    }
+  }
+}
