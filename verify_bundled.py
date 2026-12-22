@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parent
 
 
 def native():
-    subprocess.run([sys.executable,'-B','-m','unittest','-v','bundled_tests'],
+    subprocess.run([sys.executable,'-B','-m','unittest','-v','bundled_tests','neural_tests','stream_tests','discovery_tests','plastic_tests','selection_tests','routing_tests'],
                    cwd=ROOT,check=True)
     with parents() as roots:
         main = study(roots)

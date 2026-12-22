@@ -1,1 +1,0 @@
-{"command": "python -m ix_zero.semantic_transfer_experiment --trials 2 --seed 361100 --check", "exit": 0, "seconds": 2.336}

@@ -1,9 +1,0 @@
-Verified relational arm cold_neural_prefix 32 tasks
-Verified relational arm fixed_prefix 32 tasks
-Verified relational arm geometry_prefix 32 tasks
-Verified relational arm native 32 tasks
-Verified relational arm random_prefix 32 tasks
-Verified relational arm trained_macro_prefix 32 tasks
-Verified relational arm trained_prefix 32 tasks
-Verified relational arm trained_sham_prefix 32 tasks
-Verified 1752 actual relational calls and 272 target forecasts across 8 arms.

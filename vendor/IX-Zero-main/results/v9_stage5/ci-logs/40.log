@@ -1,2 +1,0 @@
-{"audited_models": 60, "cases": 60, "learner": {"abstention": 0, "correct_no_plan": 22, "optimal": 38, "outside_menu_success": 27, "verified_goal": 38, "wrong_proposal": 0}, "menu_only_success": 11, "oracle_model": {"abstention": 0, "correct_no_plan": 22, "optimal": 38, "outside_menu_success": 27, "verified_goal": 38, "wrong_proposal": 0}, "reachable_under_constraints": 38}
-Exact initiative campaign replay passed.

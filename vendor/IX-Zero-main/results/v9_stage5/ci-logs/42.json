@@ -1,1 +1,0 @@
-{"command": "python tools/transfer_confirmation.py --check --workers 2", "exit": "timeout", "seconds": 180.146}

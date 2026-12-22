@@ -1,1 +1,0 @@
-{"command": "python -m ix_zero.revision_experiment --trials 2 --seed 291100 --check", "exit": 0, "seconds": 1.675}

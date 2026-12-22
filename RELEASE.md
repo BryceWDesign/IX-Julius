@@ -1,6 +1,12 @@
-# IX-Julius 1.0.0 | standalone public distribution
+# IX-Julius 1.1.0 | standalone distribution
 
-This distribution corrects the deployment gap in the earlier public package. Both originally pinned engine distributions are present as ordinary source trees in vendor/. They are byte-for-byte the file contents of the original input archives, including their tests, tools, reports, data and license notices. Julius uses those native engines directly. The integrated runtime requires no other project download.
+This release adds optional hybrid learning, observation checkpoints, feature discovery, strategy selection and bounded routing. See the [command guides](README.md#hybrid-neural-experiments) for examples. The default neural population is 999. The original live coordinator remains the baseline. Transfer requires an explicit hint and still passes through local validation and evidence checks.
+
+The CLI reports the distribution version with `python -B -m julius --version`. The pinned core package and historical demo retain their 1.0.0 version for replay compatibility.
+
+## Bundled engines
+
+Both originally pinned engine distributions are present as ordinary source trees in vendor/. They are byte-for-byte the file contents of the original input archives, including their tests, tools, reports, data and license notices. Julius uses those native engines directly. The integrated runtime requires no other project download.
 
 ## Reproducibility
 

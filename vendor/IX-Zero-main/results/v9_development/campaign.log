@@ -1,1 +1,0 @@
-{"forecasts": {"correct": 167, "withheld": 97, "wrong": 0}, "learned_preference": {"method_invention": false, "policy": "disagreement", "training_episodes": 4, "training_observations": 16, "training_work": 1510}, "runs": 44}

@@ -1,1 +1,0 @@
-{"command": "python -m ix_zero.challenges --out .ixzero-ci-challenges.json", "exit": 0, "seconds": 3.495}

@@ -2,7 +2,7 @@
 
 **Experimental reasoning runtime for comparing predictions, asking questions and replaying evidence.**
 
-Bryce Lovell · 1.0.0 · Python 3.12 and 3.13
+Bryce Lovell · Distribution 1.1.0 · Python 3.12 and 3.13
 
 Julius coordinates IX-Zero and IX-Vincent on bounded binary, numeric and grid tasks. It checks predictions against selected observations, records disagreements and can withhold an answer. On six-bit tasks it can also simulate follow-up questions and transfer observations between inquiries.
 
@@ -19,6 +19,26 @@ python -B -m julius demo
 The demo creates a temporary SQLite store and uses a synthetic majority rule. Julius starts with 12 labeled examples, asks two questions and correctly answers 12 of 16 protected targets. It transfers all 14 observations into a second inquiry and asks two more questions. It then answers all 16 correctly and returns to rest. The temporary store is deleted on exit. See [expected output](demo30.json).
 
 This is a deterministic demonstration of inquiry and transfer. It uses the same source and targets throughout. A different source can invalidate what Julius learned.
+
+## Hybrid neural experiments
+
+The neural commands start with 999 units in 27 groups of 37. Each unit combines leaky integrate-and-fire dynamics, scalar attention, a SiLU gate and trainable spline connections. The live coordinator keeps its original decision policy. Neural predictions and cross-domain transfer are opt-in experiments.
+
+```powershell
+python -B -m julius neural example-bits.json --adapt
+python -B -m julius route example-route-numbers.json --source lab-v1
+```
+
+| Guide | What to try |
+|---|---|
+| [Neural model](NEURAL.md) | Fit the readout and splines, specialize projections or evaluate sparse connections |
+| [Continual learning](CONTINUAL.md) | Resume from a checkpoint of training observations |
+| [Feature discovery](DISCOVERY.md) | Learn paired coordinate response curves |
+| [Spline fitting](PLASTIC.md) | Compare trainable and frozen connections |
+| [Strategy selection](SELECTION.md) | Compare six local strategies using training folds |
+| [Routing and transfer](ROUTING.md) | Skip validation work that cannot affect the winner or import signed directions from another domain |
+
+The router can choose a symbolic method and skip neural fitting. A transfer hint assumes six matching coordinate positions across bit and integer inputs. It cannot discover an arbitrary mapping between domains. Run `python -B routing_audit.py` to compare both paths on synthetic examples.
 
 ## Run the checks
 

@@ -1,1 +1,0 @@
-{"command": "python -m ix_zero.structural_probes_experiment --seed 683000 --trials 1 --check", "exit": 0, "seconds": 6.097}

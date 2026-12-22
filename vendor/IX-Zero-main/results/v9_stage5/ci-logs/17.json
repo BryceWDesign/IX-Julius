@@ -1,1 +1,0 @@
-{"command": "python -m ix_zero.representation_experiment --trials 2 --seed 185000 --novel --check", "exit": 0, "seconds": 3.031}

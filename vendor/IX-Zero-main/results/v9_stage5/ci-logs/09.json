@@ -1,1 +1,0 @@
-{"command": "python -m ix_zero.strategy_experiment --trials 1 --seed 67000 --mode exact --check", "exit": 0, "seconds": 4.23}

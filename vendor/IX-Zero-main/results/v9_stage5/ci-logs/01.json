@@ -1,1 +1,0 @@
-{"command": "python -m ix_zero.validation --trials 2 --out .ixzero-ci-validation.json", "exit": 0, "seconds": 3.246}

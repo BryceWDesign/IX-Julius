@@ -1,6 +1,0 @@
-Pre-grounding v7: 652 prior entries preserved (five exact originals retained).
-primary: exact deterministic replay; 16 worlds
-confirmation: exact deterministic replay; 16 worlds
-refinement: exact deterministic replay; 20 worlds
-Grounding evidence: 52 unique family/seed fixtures; 23200 trajectory-arm predictions and 1856 lexical predictions reproduced.
-Replay checks recorded authored evidence, not general intelligence or real observer independence.

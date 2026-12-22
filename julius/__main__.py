@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 from . import __version__ as VERSION
 TOOLS = {'runtime': 'run_bundled', 'inquiry': 'run24', 'simulate': 'run25',
          'transfer': 'run26', 'fixed': 'run27', 'adaptive': 'run28',
-         'verify': 'verify_bundled'}
+         'route': 'run_route', 'select': 'run_select', 'plastic': 'run_plastic', 'discover': 'run_discover', 'continual': 'run_continual', 'neural': 'run_neural', 'verify': 'verify_bundled'}
 
 
 def demo():
@@ -56,7 +56,7 @@ def demo():
 
 def main():
     parser = argparse.ArgumentParser(prog='python -m julius', description=__doc__)
-    parser.add_argument('--version', action='version', version=VERSION)
+    parser.add_argument('--version', action='version', version='1.1.0')
     parser.add_argument('command', choices=['demo','live','engine',*TOOLS])
     parser.add_argument('args', nargs=argparse.REMAINDER)
     ns = parser.parse_args()

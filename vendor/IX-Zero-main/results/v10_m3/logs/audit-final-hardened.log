@@ -1,3 +1,0 @@
-{"acquisitions": 104, "anchor_receipts": 960, "anchor_tools": 4, "calls": 221920, "denied_receipts": 1568, "episodes": 91392, "raw_receipts": 409376, "replay_acquisitions": 16, "source_cases": 24448, "target_cases": 37888, "validation_cases": 29056}
-Independent M3 audit passed. canonical digest cb13cf09d224f628a51f83ad893444bd341c18e4d1e1a3d944642ff44a0fee17
-Fresh canonical replay byte-identical.

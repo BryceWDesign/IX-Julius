@@ -1,4 +1,0 @@
-    PID STAT     ELAPSED     TIME COMMAND
-   5521 Rl         03:29 00:03:05 /opt/pyvenv/bin/python -m ix_zero.representation_growth_experiment --mode other --seed 660900 --trials 6 --output /mnt/data/v6extended/IX-Zero-v6.0.0/results/v6_growth/other.json
-
-Supplemental mixed allocation campaign stopped at resource budget; no complete result emitted. No score asserted.

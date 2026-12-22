@@ -1,1 +1,0 @@
-{"command": "python tools/verify_transfer_evidence.py --replay-initial --workers 2", "exit": "timeout", "seconds": 180.018}

@@ -1,1 +1,0 @@
-{"command": "python -m ix_zero.embodiment_experiment --trials 1 --check --out .ixzero-stage2-ci.json", "exit": 0, "seconds": 2.229}

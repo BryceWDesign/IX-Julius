@@ -1,8 +1,0 @@
-test_host_measures_one_requested_input (test_structural_probes.StructuralProbeTests.test_host_measures_one_requested_input) ... ok
-test_probe_generation_is_bounded_and_unique (test_structural_probes.StructuralProbeTests.test_probe_generation_is_bounded_and_unique) ... ok
-test_workspace_proposes_without_oracle_or_state_change (test_structural_probes.StructuralProbeTests.test_workspace_proposes_without_oracle_or_state_change) ... ok
-
-----------------------------------------------------------------------
-Ran 3 tests in 3.332s
-
-OK
