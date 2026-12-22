@@ -1,0 +1,1 @@
+{"command": "python tools/conditional_campaign.py --check --workers 2", "exit": "timeout", "seconds": 180.068}

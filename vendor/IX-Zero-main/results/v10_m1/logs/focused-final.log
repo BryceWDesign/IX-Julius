@@ -1,0 +1,28 @@
+test_actual_relational_bridge (test_capability_v10.CapabilityTests.test_actual_relational_bridge) ... ok
+test_bridge_conflict_abstains (test_capability_v10.CapabilityTests.test_bridge_conflict_abstains) ... ok
+test_contradiction_does_not_certify (test_capability_v10.CapabilityTests.test_contradiction_does_not_certify) ... ok
+test_depth_and_macro_dedup (test_capability_v10.CapabilityTests.test_depth_and_macro_dedup) ... ok
+test_empty_intermediate_and_failed_work_count (test_capability_v10.CapabilityTests.test_empty_intermediate_and_failed_work_count) ... ok
+test_exact_support_vs_generated_grammar (test_capability_v10.CapabilityTests.test_exact_support_vs_generated_grammar) ... ok
+test_failed_source_validation_cannot_add_macro (test_capability_v10.CapabilityTests.test_failed_source_validation_cannot_add_macro) ... ok
+test_fixed_controls_are_permutations (test_capability_v10.CapabilityTests.test_fixed_controls_are_permutations) ... ok
+test_identity_mapping_generalizes_color (test_capability_v10.CapabilityTests.test_identity_mapping_generalizes_color) ... ok
+test_macro_source_validation_and_removal (test_capability_v10.CapabilityTests.test_macro_source_validation_and_removal) ... ok
+test_mapping_novel_color_abstains (test_capability_v10.CapabilityTests.test_mapping_novel_color_abstains) ... ok
+test_no_exec_or_unknown_macro (test_capability_v10.CapabilityTests.test_no_exec_or_unknown_macro) ... ok
+test_no_promotion_from_incomplete_search (test_capability_v10.CapabilityTests.test_no_promotion_from_incomplete_search) ... ok
+test_observed_fact_survives_search_failure (test_capability_v10.CapabilityTests.test_observed_fact_survives_search_failure) ... ok
+test_prefix_total_budget_and_invalid_transform (test_capability_v10.CapabilityTests.test_prefix_total_budget_and_invalid_transform) ... ok
+test_prefixes_are_executed_inside_relational_solver (test_capability_v10.CapabilityTests.test_prefixes_are_executed_inside_relational_solver) ... ok
+test_ranker_cannot_delete_rivals (test_capability_v10.CapabilityTests.test_ranker_cannot_delete_rivals) ... ok
+test_resource_bounds (test_capability_v10.CapabilityTests.test_resource_bounds) ... ok
+test_validated_grid_and_pure_program (test_capability_v10.CapabilityTests.test_validated_grid_and_pure_program) ... ok
+test_custom_torch_parameter_interchange (test_capability_v10.NeuralTests.test_custom_torch_parameter_interchange) ... ok
+test_network_state_and_binary_labels (test_capability_v10.NeuralTests.test_network_state_and_binary_labels) ... ok
+test_ranking_retains_all_programs (test_capability_v10.NeuralTests.test_ranking_retains_all_programs) ... ok
+test_training_actually_changes_model_and_reduces_loss (test_capability_v10.NeuralTests.test_training_actually_changes_model_and_reduces_loss) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 2.525s
+
+OK

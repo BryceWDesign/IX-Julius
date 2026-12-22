@@ -1,0 +1,38 @@
+{
+  "fixed_local": {
+    "correct": 32,
+    "wrong": 8,
+    "withheld": 56,
+    "candidates": 144,
+    "constraint_checks": 267
+  },
+  "fixed_full": {
+    "correct": 48,
+    "wrong": 8,
+    "withheld": 40,
+    "candidates": 3072,
+    "constraint_checks": 5099
+  },
+  "untrained": {
+    "correct": 48,
+    "wrong": 8,
+    "withheld": 40,
+    "candidates": 3072,
+    "constraint_checks": 5099
+  },
+  "custom": {
+    "correct": 32,
+    "wrong": 8,
+    "withheld": 56,
+    "candidates": 144,
+    "constraint_checks": 267
+  },
+  "hybrid": {
+    "correct": 32,
+    "wrong": 8,
+    "withheld": 56,
+    "candidates": 144,
+    "constraint_checks": 267
+  }
+}
+digest a4746546d29abd02666b85dd24d6b0f72f6e526e6e90fe4703fc3234d9c49890

@@ -1,0 +1,14 @@
+# IX-Zero v7.0.0 grounded adaptive candidate validation
+
+The corrected public v6 baseline is preserved in `results/v7_baseline`, and the exact previous unpublished v7 manifest plus original copies of changed files are preserved in `results/v7_grounding_baseline`. No prior CI test or evidence check was removed or relaxed. The current candidate adds 20 grounding unit tests, one new deterministic evidence-replay CI command, and a host-mediated CLI entry point. The previous v7 release validation remains byte-identical in `results/v7_grounding_baseline/originals/docs/RELEASE_VALIDATION.md`. All previous 652 manifest entries can be reconstructed exactly, as verified by the new evidence checker.
+
+Executed locally on Linux x86_64, Python 3.13.5:
+
+- 436/436 unit tests passed (416 previous, 20 added), in 110.710 seconds in the integrated workflow run.
+- All 41 executable workflow commands preceding the release-manifest check passed with exit code zero, including the full test suite and both evidence verifiers. The exact commands, exit codes, durations and unedited logs are in `results/v7_grounding_ci/summary.json` and the associated numbered log files. The manifest check is executed separately after generating the final byte inventory.
+- The prior evidence verifier again checked 570 ARC solver-task rows, 4,992 paired authored arm predictions, source hashes and historical research integrity. No new external ARC run is represented as completed by this grounding extension.
+- The new read-only verifier checked the pre-grounding 652-entry inventory, frozen source hashes and exactly reproduced the three new scored authored reports: 52 unique family/seed environments, 23,200 trajectory-arm predictions (including repeated comparisons across arms), 1,856 lexical predictions. The replay checks evidence integrity, not a benchmark accuracy threshold; failures and abstentions remain in the records. An additional replay under `PYTHONHASHSEED=941` also matched.
+- Built the wheel without adding runtime dependencies, installed into an isolated target and exercised the installed grounding learner, scoped audit, 100-action prediction, planning and CLI help. Existing adaptive CLI help also passed. The build/install logs are retained.
+- Parsed 177 Python source/test/tool files using Python 3.11 grammar. This is syntax checking, not Python 3.11 runtime testing.
+
+The GitHub workflow still targets Ubuntu and Windows with Python 3.11 and 3.13. The original Windows integrity fix and `.gitattributes` byte-preservation policy are retained. Only Linux/Python 3.13.5 execution was available for this integration. Hosted CI results cannot be claimed before the actual GitHub run. See [grounding research](RESEARCH_V7_GROUNDING.md) and [earlier adaptive research](RESEARCH_V7.md) for scientific findings, unfavorable results, and outstanding requirements.

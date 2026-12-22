@@ -1,0 +1,97 @@
+{
+  "incumbent": {
+    "metric": "distinct",
+    "weighting": "all",
+    "tie": "high",
+    "kernel": "checked"
+  },
+  "selected": {
+    "metric": "distinct",
+    "weighting": "all",
+    "tie": "high",
+    "kernel": "packed"
+  },
+  "challenger": {
+    "metric": "distinct",
+    "weighting": "all",
+    "tie": "high",
+    "kernel": "packed"
+  },
+  "decision": "adopt",
+  "confirmation_verdict": {
+    "eligible": true,
+    "nonregression": true,
+    "pareto": true,
+    "efficiency_tradeoff": false,
+    "candidate": {
+      "correct": 1160,
+      "incorrect": 0,
+      "abstained": 290,
+      "labels": 81,
+      "query_work": 588116,
+      "redundant_validation_work": 0
+    },
+    "incumbent": {
+      "correct": 1160,
+      "incorrect": 0,
+      "abstained": 290,
+      "labels": 81,
+      "query_work": 588116,
+      "redundant_validation_work": 588116
+    }
+  },
+  "challenge_verdict": {
+    "eligible": true,
+    "nonregression": true,
+    "pareto": true,
+    "efficiency_tradeoff": false,
+    "candidate": {
+      "correct": 290,
+      "incorrect": 0,
+      "abstained": 1160,
+      "labels": 59,
+      "query_work": 572179,
+      "redundant_validation_work": 0
+    },
+    "incumbent": {
+      "correct": 290,
+      "incorrect": 0,
+      "abstained": 1160,
+      "labels": 59,
+      "query_work": 572179,
+      "redundant_validation_work": 572179
+    }
+  }
+}
+[
+  {
+    "strategy": {
+      "metric": "distinct",
+      "weighting": "all",
+      "tie": "high",
+      "kernel": "packed"
+    },
+    "verdict": {
+      "eligible": true,
+      "nonregression": true,
+      "pareto": true,
+      "efficiency_tradeoff": false,
+      "candidate": {
+        "correct": 1209,
+        "incorrect": 0,
+        "abstained": 241,
+        "labels": 94,
+        "query_work": 573590,
+        "redundant_validation_work": 0
+      },
+      "incumbent": {
+        "correct": 1209,
+        "incorrect": 0,
+        "abstained": 241,
+        "labels": 94,
+        "query_work": 573590,
+        "redundant_validation_work": 573590
+      }
+    }
+  }
+]

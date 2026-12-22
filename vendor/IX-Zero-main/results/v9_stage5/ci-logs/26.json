@@ -1,0 +1,1 @@
+{"command": "python -m ix_zero.continual_experiment --trials 1 --episodes 8 --check", "exit": 0, "seconds": 10.166}

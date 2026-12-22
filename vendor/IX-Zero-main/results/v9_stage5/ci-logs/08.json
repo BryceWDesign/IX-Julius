@@ -1,0 +1,1 @@
+{"command": "python -m ix_zero.operator_experiment --trials 2 --seed 9400 --check", "exit": 0, "seconds": 2.348}

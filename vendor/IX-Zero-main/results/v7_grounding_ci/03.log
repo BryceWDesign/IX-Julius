@@ -1,0 +1,64 @@
+{
+  "protocol": "paired-calibration-v1",
+  "seeds": [
+    20261201,
+    20261202
+  ],
+  "arms": {
+    "reuse_active": {
+      "raw": {
+        "total": 24,
+        "correct": 24,
+        "wrong": 0,
+        "abstained": 0
+      },
+      "guarded": {
+        "total": 24,
+        "correct": 24,
+        "wrong": 0,
+        "abstained": 0
+      },
+      "training_labels": 5,
+      "calibration_labels": 6,
+      "source_labels_available": 33,
+      "initial_candidates_total": 3811
+    },
+    "cold_active": {
+      "raw": {
+        "total": 24,
+        "correct": 12,
+        "wrong": 0,
+        "abstained": 12
+      },
+      "guarded": {
+        "total": 24,
+        "correct": 12,
+        "wrong": 0,
+        "abstained": 12
+      },
+      "training_labels": 5,
+      "calibration_labels": 3,
+      "source_labels_available": 0,
+      "initial_candidates_total": 2222
+    },
+    "reuse_passive": {
+      "raw": {
+        "total": 24,
+        "correct": 24,
+        "wrong": 0,
+        "abstained": 0
+      },
+      "guarded": {
+        "total": 24,
+        "correct": 24,
+        "wrong": 0,
+        "abstained": 0
+      },
+      "training_labels": 10,
+      "calibration_labels": 6,
+      "source_labels_available": 33,
+      "initial_candidates_total": 3811
+    }
+  },
+  "seconds": 0.7593113180000728
+}

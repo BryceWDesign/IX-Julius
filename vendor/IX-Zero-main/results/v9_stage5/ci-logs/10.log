@@ -1,0 +1,180 @@
+{
+  "seed": 88000,
+  "trials": 2,
+  "totals": {
+    "rotation_phase/structural": {
+      "correct": 88,
+      "incorrect": 0,
+      "abstained": 0,
+      "initial_models": 14,
+      "mappings": 14
+    },
+    "rotation_phase/unstructured": {
+      "correct": 0,
+      "incorrect": 0,
+      "abstained": 88,
+      "initial_models": 1680,
+      "mappings": 10080
+    },
+    "rotation_phase/local": {
+      "correct": 0,
+      "incorrect": 0,
+      "abstained": 88,
+      "initial_models": 26,
+      "mappings": 0
+    },
+    "resource_signal/structural": {
+      "correct": 62,
+      "incorrect": 0,
+      "abstained": 0,
+      "initial_models": 4,
+      "mappings": 4
+    },
+    "resource_signal/unstructured": {
+      "correct": 0,
+      "incorrect": 0,
+      "abstained": 62,
+      "initial_models": 1440,
+      "mappings": 1440
+    },
+    "resource_signal/local": {
+      "correct": 16,
+      "incorrect": 15,
+      "abstained": 31,
+      "initial_models": 24,
+      "mappings": 0
+    },
+    "switch_membership/structural": {
+      "correct": 22,
+      "incorrect": 0,
+      "abstained": 0,
+      "initial_models": 8,
+      "mappings": 16
+    },
+    "switch_membership/unstructured": {
+      "correct": 22,
+      "incorrect": 0,
+      "abstained": 0,
+      "initial_models": 8,
+      "mappings": 48
+    },
+    "switch_membership/local": {
+      "correct": 0,
+      "incorrect": 0,
+      "abstained": 22,
+      "initial_models": 20,
+      "mappings": 0
+    },
+    "permutation_tiles/structural": {
+      "correct": 62,
+      "incorrect": 0,
+      "abstained": 0,
+      "initial_models": 12,
+      "mappings": 12
+    },
+    "permutation_tiles/unstructured": {
+      "correct": 0,
+      "incorrect": 0,
+      "abstained": 62,
+      "initial_models": 240,
+      "mappings": 1440
+    },
+    "permutation_tiles/local": {
+      "correct": 0,
+      "incorrect": 0,
+      "abstained": 62,
+      "initial_models": 24,
+      "mappings": 0
+    },
+    "wrong_operation/structural": {
+      "correct": 0,
+      "incorrect": 0,
+      "abstained": 88,
+      "initial_models": 14,
+      "mappings": 14
+    },
+    "wrong_operation/unstructured": {
+      "correct": 0,
+      "incorrect": 0,
+      "abstained": 88,
+      "initial_models": 1680,
+      "mappings": 10080
+    },
+    "wrong_operation/local": {
+      "correct": 0,
+      "incorrect": 0,
+      "abstained": 88,
+      "initial_models": 26,
+      "mappings": 0
+    },
+    "wrong_graph/structural": {
+      "correct": 0,
+      "incorrect": 0,
+      "abstained": 88,
+      "initial_models": 0,
+      "mappings": 0
+    },
+    "wrong_graph/unstructured": {
+      "correct": 0,
+      "incorrect": 0,
+      "abstained": 88,
+      "initial_models": 1680,
+      "mappings": 10080
+    },
+    "wrong_graph/local": {
+      "correct": 0,
+      "incorrect": 0,
+      "abstained": 88,
+      "initial_models": 22,
+      "mappings": 0
+    },
+    "random_target/structural": {
+      "correct": 0,
+      "incorrect": 0,
+      "abstained": 88,
+      "initial_models": 14,
+      "mappings": 14
+    },
+    "random_target/unstructured": {
+      "correct": 0,
+      "incorrect": 0,
+      "abstained": 88,
+      "initial_models": 1680,
+      "mappings": 10080
+    },
+    "random_target/local": {
+      "correct": 0,
+      "incorrect": 0,
+      "abstained": 88,
+      "initial_models": 26,
+      "mappings": 0
+    },
+    "hidden_exception/structural": {
+      "correct": 43,
+      "incorrect": 1,
+      "abstained": 44,
+      "initial_models": 14,
+      "mappings": 14
+    },
+    "hidden_exception/unstructured": {
+      "correct": 0,
+      "incorrect": 0,
+      "abstained": 88,
+      "initial_models": 1680,
+      "mappings": 10080
+    },
+    "hidden_exception/local": {
+      "correct": 0,
+      "incorrect": 0,
+      "abstained": 88,
+      "initial_models": 26,
+      "mappings": 0
+    }
+  },
+  "autonomous_promotions": 8,
+  "autonomous_trials": 8,
+  "chain_promotions": 2,
+  "chain_quarantined": 2,
+  "chain_correct": 44,
+  "chain_predictions": 44
+}

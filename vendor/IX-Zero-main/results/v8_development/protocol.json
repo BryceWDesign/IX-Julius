@@ -1,0 +1,19 @@
+{
+  "protocol": "development-v8-initial-1",
+  "source_sha256": {
+    "tools/development_campaign.py": "e01a419c0ebb566fa14b59eca69dfa6d93318c10f52fbeeac4933f53436c1fcd",
+    "ix_zero/developmental_inquiry.py": "667cbe89e062ea0a063f6640ad2abba624acd80af0d321f35da971d8f4cee94f",
+    "ix_zero/semantic_bridge.py": "c64bff9392062791a748be3f2adf8cacaa7474d591c5f62178048e3fb24131cf",
+    "ix_zero/numeric_bridge.py": "583da21129d3e7245c029b818eaf7b9469508f408974893d13c22b0f292b3225",
+    "ix_zero/development_workspace.py": "cc667d8090d4ab78e5b177e9daf1c26df5f85a659458ee7dc692eff046ea1d5e"
+  },
+  "language_worlds": 6,
+  "numeric_worlds": 4,
+  "held_per_world": 48,
+  "acquisition_training_spaces": 16,
+  "acquisition_test_spaces": 24,
+  "planning_worlds": 8,
+  "evaluation_scope": "authored diagnostics; simulated common-source audit roots; not independent; frozen before scoring",
+  "acceptance": "report all outcomes, costs and failure modes; no AGI or full 8.0 completion claim from these tests",
+  "result_sha256": "06d617d9d520e6a227b79740fbbe40e80f1e0504329d94f4c92eac5ebd9d88c6"
+}

@@ -1,0 +1,9044 @@
+{
+  "mode": "transfer",
+  "seed": 87,
+  "trials": 2,
+  "summary": {
+    "True": {
+      "correct": 128,
+      "wrong": 0,
+      "abstained": 0,
+      "queries": 4,
+      "promoted": 2,
+      "trials": 2,
+      "expression_attempts": 4000,
+      "predicate_attempts": 4000
+    },
+    "False": {
+      "correct": 0,
+      "wrong": 0,
+      "abstained": 128,
+      "queries": 4,
+      "promoted": 0,
+      "trials": 2,
+      "expression_attempts": 4000,
+      "predicate_attempts": 4000
+    }
+  },
+  "rows": [
+    {
+      "seed": 87,
+      "reuse": true,
+      "source": {
+        "key": "source",
+        "promoted": true,
+        "reason": "validated",
+        "candidate": {
+          "input_types": [
+            "int",
+            "int"
+          ],
+          "output_types": [
+            "int"
+          ],
+          "tree": [
+            "if",
+            [
+              "le",
+              [
+                "arg",
+                1
+              ],
+              [
+                "arg",
+                0
+              ]
+            ],
+            [
+              "leaf",
+              [
+                [
+                  "add",
+                  [
+                    "arg",
+                    0
+                  ],
+                  [
+                    "arg",
+                    1
+                  ]
+                ]
+              ]
+            ],
+            [
+              "leaf",
+              [
+                [
+                  "mul",
+                  [
+                    "arg",
+                    0
+                  ],
+                  [
+                    "arg",
+                    1
+                  ]
+                ]
+              ]
+            ]
+          ],
+          "cost": 11,
+          "dependencies": [],
+          "generation": 1
+        },
+        "alternatives": 36,
+        "search": {
+          "expression_attempts": 6000,
+          "predicate_attempts": 3159,
+          "distinct_expressions": 2091,
+          "distinct_predicates": 402,
+          "call_productions": 0,
+          "binding_attempts": 0,
+          "max_nodes": 5,
+          "bank_rounds": [
+            {
+              "expression_attempts": 6000,
+              "predicate_attempts": 3159,
+              "distinct_expressions": 2091,
+              "distinct_predicates": 402,
+              "call_productions": 0,
+              "binding_attempts": 0,
+              "max_nodes": 5
+            }
+          ],
+          "total_expression_attempts": 6000,
+          "total_predicate_attempts": 3159,
+          "tree_subproblems": 759,
+          "depth": 2,
+          "beam": 12
+        },
+        "queries": [
+          {
+            "input": [
+              -3,
+              -2
+            ],
+            "score": [
+              972,
+              1
+            ],
+            "hypotheses": 36,
+            "candidate_set_digest": "0dbc199d0182a1161324d0ee2f03cc71808efe9a4dcba49b707419e72a020210",
+            "label": [
+              6
+            ]
+          },
+          {
+            "input": [
+              3,
+              5
+            ],
+            "score": [
+              640,
+              1
+            ],
+            "hypotheses": 36,
+            "candidate_set_digest": "04bee73b3bfa77c4a1270615ce7ca6facf9a178a39eecabfe109320caa330611",
+            "label": [
+              15
+            ]
+          },
+          {
+            "input": [
+              -2,
+              -4
+            ],
+            "score": [
+              198,
+              1
+            ],
+            "hypotheses": 36,
+            "candidate_set_digest": "ec1fc1fed95456c2f1fa33b10c287ad60340e1704f796d40c83398fb1846206c",
+            "label": [
+              -6
+            ]
+          }
+        ],
+        "audits": [
+          {
+            "input": [
+              -3,
+              2
+            ],
+            "prediction": [
+              -6
+            ],
+            "votes": {
+              "a": [
+                -6
+              ],
+              "b": [
+                -6
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              2,
+              -4
+            ],
+            "prediction": [
+              -2
+            ],
+            "votes": {
+              "a": [
+                -2
+              ],
+              "b": [
+                -2
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              0,
+              -4
+            ],
+            "prediction": [
+              -4
+            ],
+            "votes": {
+              "a": [
+                -4
+              ],
+              "b": [
+                -4
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              4,
+              2
+            ],
+            "prediction": [
+              6
+            ],
+            "votes": {
+              "a": [
+                6
+              ],
+              "b": [
+                6
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              0,
+              4
+            ],
+            "prediction": [
+              0
+            ],
+            "votes": {
+              "a": [
+                0
+              ],
+              "b": [
+                0
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              -2,
+              -3
+            ],
+            "prediction": [
+              -5
+            ],
+            "votes": {
+              "a": [
+                -5
+              ],
+              "b": [
+                -5
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              3,
+              -4
+            ],
+            "prediction": [
+              -1
+            ],
+            "votes": {
+              "a": [
+                -1
+              ],
+              "b": [
+                -1
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              1,
+              5
+            ],
+            "prediction": [
+              5
+            ],
+            "votes": {
+              "a": [
+                5
+              ],
+              "b": [
+                5
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              -4,
+              2
+            ],
+            "prediction": [
+              -8
+            ],
+            "votes": {
+              "a": [
+                -8
+              ],
+              "b": [
+                -8
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              -3,
+              5
+            ],
+            "prediction": [
+              -15
+            ],
+            "votes": {
+              "a": [
+                -15
+              ],
+              "b": [
+                -15
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              -4,
+              -2
+            ],
+            "prediction": [
+              8
+            ],
+            "votes": {
+              "a": [
+                8
+              ],
+              "b": [
+                8
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              5,
+              5
+            ],
+            "prediction": [
+              10
+            ],
+            "votes": {
+              "a": [
+                10
+              ],
+              "b": [
+                10
+              ]
+            },
+            "accepted": true
+          }
+        ],
+        "actual_independence_verified": false,
+        "request": null,
+        "representation_id": "6c1e04790af9d4befea11c367882bd3d626c7e67fa82f973549b1a1451797c9c"
+      },
+      "source_held": {
+        "correct": 72,
+        "wrong": 0,
+        "abstained": 0,
+        "held": [
+          {
+            "input": [
+              -12,
+              8
+            ],
+            "expected": [
+              -96
+            ],
+            "prediction": [
+              -96
+            ]
+          },
+          {
+            "input": [
+              -12,
+              9
+            ],
+            "expected": [
+              -108
+            ],
+            "prediction": [
+              -108
+            ]
+          },
+          {
+            "input": [
+              -12,
+              10
+            ],
+            "expected": [
+              -120
+            ],
+            "prediction": [
+              -120
+            ]
+          },
+          {
+            "input": [
+              -12,
+              11
+            ],
+            "expected": [
+              -132
+            ],
+            "prediction": [
+              -132
+            ]
+          },
+          {
+            "input": [
+              -12,
+              12
+            ],
+            "expected": [
+              -144
+            ],
+            "prediction": [
+              -144
+            ]
+          },
+          {
+            "input": [
+              -12,
+              13
+            ],
+            "expected": [
+              -156
+            ],
+            "prediction": [
+              -156
+            ]
+          },
+          {
+            "input": [
+              -11,
+              8
+            ],
+            "expected": [
+              -88
+            ],
+            "prediction": [
+              -88
+            ]
+          },
+          {
+            "input": [
+              -11,
+              9
+            ],
+            "expected": [
+              -99
+            ],
+            "prediction": [
+              -99
+            ]
+          },
+          {
+            "input": [
+              -11,
+              10
+            ],
+            "expected": [
+              -110
+            ],
+            "prediction": [
+              -110
+            ]
+          },
+          {
+            "input": [
+              -11,
+              11
+            ],
+            "expected": [
+              -121
+            ],
+            "prediction": [
+              -121
+            ]
+          },
+          {
+            "input": [
+              -11,
+              12
+            ],
+            "expected": [
+              -132
+            ],
+            "prediction": [
+              -132
+            ]
+          },
+          {
+            "input": [
+              -11,
+              13
+            ],
+            "expected": [
+              -143
+            ],
+            "prediction": [
+              -143
+            ]
+          },
+          {
+            "input": [
+              -10,
+              8
+            ],
+            "expected": [
+              -80
+            ],
+            "prediction": [
+              -80
+            ]
+          },
+          {
+            "input": [
+              -10,
+              9
+            ],
+            "expected": [
+              -90
+            ],
+            "prediction": [
+              -90
+            ]
+          },
+          {
+            "input": [
+              -10,
+              10
+            ],
+            "expected": [
+              -100
+            ],
+            "prediction": [
+              -100
+            ]
+          },
+          {
+            "input": [
+              -10,
+              11
+            ],
+            "expected": [
+              -110
+            ],
+            "prediction": [
+              -110
+            ]
+          },
+          {
+            "input": [
+              -10,
+              12
+            ],
+            "expected": [
+              -120
+            ],
+            "prediction": [
+              -120
+            ]
+          },
+          {
+            "input": [
+              -10,
+              13
+            ],
+            "expected": [
+              -130
+            ],
+            "prediction": [
+              -130
+            ]
+          },
+          {
+            "input": [
+              -9,
+              8
+            ],
+            "expected": [
+              -72
+            ],
+            "prediction": [
+              -72
+            ]
+          },
+          {
+            "input": [
+              -9,
+              9
+            ],
+            "expected": [
+              -81
+            ],
+            "prediction": [
+              -81
+            ]
+          },
+          {
+            "input": [
+              -9,
+              10
+            ],
+            "expected": [
+              -90
+            ],
+            "prediction": [
+              -90
+            ]
+          },
+          {
+            "input": [
+              -9,
+              11
+            ],
+            "expected": [
+              -99
+            ],
+            "prediction": [
+              -99
+            ]
+          },
+          {
+            "input": [
+              -9,
+              12
+            ],
+            "expected": [
+              -108
+            ],
+            "prediction": [
+              -108
+            ]
+          },
+          {
+            "input": [
+              -9,
+              13
+            ],
+            "expected": [
+              -117
+            ],
+            "prediction": [
+              -117
+            ]
+          },
+          {
+            "input": [
+              -8,
+              8
+            ],
+            "expected": [
+              -64
+            ],
+            "prediction": [
+              -64
+            ]
+          },
+          {
+            "input": [
+              -8,
+              9
+            ],
+            "expected": [
+              -72
+            ],
+            "prediction": [
+              -72
+            ]
+          },
+          {
+            "input": [
+              -8,
+              10
+            ],
+            "expected": [
+              -80
+            ],
+            "prediction": [
+              -80
+            ]
+          },
+          {
+            "input": [
+              -8,
+              11
+            ],
+            "expected": [
+              -88
+            ],
+            "prediction": [
+              -88
+            ]
+          },
+          {
+            "input": [
+              -8,
+              12
+            ],
+            "expected": [
+              -96
+            ],
+            "prediction": [
+              -96
+            ]
+          },
+          {
+            "input": [
+              -8,
+              13
+            ],
+            "expected": [
+              -104
+            ],
+            "prediction": [
+              -104
+            ]
+          },
+          {
+            "input": [
+              -7,
+              8
+            ],
+            "expected": [
+              -56
+            ],
+            "prediction": [
+              -56
+            ]
+          },
+          {
+            "input": [
+              -7,
+              9
+            ],
+            "expected": [
+              -63
+            ],
+            "prediction": [
+              -63
+            ]
+          },
+          {
+            "input": [
+              -7,
+              10
+            ],
+            "expected": [
+              -70
+            ],
+            "prediction": [
+              -70
+            ]
+          },
+          {
+            "input": [
+              -7,
+              11
+            ],
+            "expected": [
+              -77
+            ],
+            "prediction": [
+              -77
+            ]
+          },
+          {
+            "input": [
+              -7,
+              12
+            ],
+            "expected": [
+              -84
+            ],
+            "prediction": [
+              -84
+            ]
+          },
+          {
+            "input": [
+              -7,
+              13
+            ],
+            "expected": [
+              -91
+            ],
+            "prediction": [
+              -91
+            ]
+          },
+          {
+            "input": [
+              8,
+              -12
+            ],
+            "expected": [
+              -4
+            ],
+            "prediction": [
+              -4
+            ]
+          },
+          {
+            "input": [
+              8,
+              -11
+            ],
+            "expected": [
+              -3
+            ],
+            "prediction": [
+              -3
+            ]
+          },
+          {
+            "input": [
+              8,
+              -10
+            ],
+            "expected": [
+              -2
+            ],
+            "prediction": [
+              -2
+            ]
+          },
+          {
+            "input": [
+              8,
+              -9
+            ],
+            "expected": [
+              -1
+            ],
+            "prediction": [
+              -1
+            ]
+          },
+          {
+            "input": [
+              8,
+              -8
+            ],
+            "expected": [
+              0
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "input": [
+              8,
+              -7
+            ],
+            "expected": [
+              1
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "input": [
+              9,
+              -12
+            ],
+            "expected": [
+              -3
+            ],
+            "prediction": [
+              -3
+            ]
+          },
+          {
+            "input": [
+              9,
+              -11
+            ],
+            "expected": [
+              -2
+            ],
+            "prediction": [
+              -2
+            ]
+          },
+          {
+            "input": [
+              9,
+              -10
+            ],
+            "expected": [
+              -1
+            ],
+            "prediction": [
+              -1
+            ]
+          },
+          {
+            "input": [
+              9,
+              -9
+            ],
+            "expected": [
+              0
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "input": [
+              9,
+              -8
+            ],
+            "expected": [
+              1
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "input": [
+              9,
+              -7
+            ],
+            "expected": [
+              2
+            ],
+            "prediction": [
+              2
+            ]
+          },
+          {
+            "input": [
+              10,
+              -12
+            ],
+            "expected": [
+              -2
+            ],
+            "prediction": [
+              -2
+            ]
+          },
+          {
+            "input": [
+              10,
+              -11
+            ],
+            "expected": [
+              -1
+            ],
+            "prediction": [
+              -1
+            ]
+          },
+          {
+            "input": [
+              10,
+              -10
+            ],
+            "expected": [
+              0
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "input": [
+              10,
+              -9
+            ],
+            "expected": [
+              1
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "input": [
+              10,
+              -8
+            ],
+            "expected": [
+              2
+            ],
+            "prediction": [
+              2
+            ]
+          },
+          {
+            "input": [
+              10,
+              -7
+            ],
+            "expected": [
+              3
+            ],
+            "prediction": [
+              3
+            ]
+          },
+          {
+            "input": [
+              11,
+              -12
+            ],
+            "expected": [
+              -1
+            ],
+            "prediction": [
+              -1
+            ]
+          },
+          {
+            "input": [
+              11,
+              -11
+            ],
+            "expected": [
+              0
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "input": [
+              11,
+              -10
+            ],
+            "expected": [
+              1
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "input": [
+              11,
+              -9
+            ],
+            "expected": [
+              2
+            ],
+            "prediction": [
+              2
+            ]
+          },
+          {
+            "input": [
+              11,
+              -8
+            ],
+            "expected": [
+              3
+            ],
+            "prediction": [
+              3
+            ]
+          },
+          {
+            "input": [
+              11,
+              -7
+            ],
+            "expected": [
+              4
+            ],
+            "prediction": [
+              4
+            ]
+          },
+          {
+            "input": [
+              12,
+              -12
+            ],
+            "expected": [
+              0
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "input": [
+              12,
+              -11
+            ],
+            "expected": [
+              1
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "input": [
+              12,
+              -10
+            ],
+            "expected": [
+              2
+            ],
+            "prediction": [
+              2
+            ]
+          },
+          {
+            "input": [
+              12,
+              -9
+            ],
+            "expected": [
+              3
+            ],
+            "prediction": [
+              3
+            ]
+          },
+          {
+            "input": [
+              12,
+              -8
+            ],
+            "expected": [
+              4
+            ],
+            "prediction": [
+              4
+            ]
+          },
+          {
+            "input": [
+              12,
+              -7
+            ],
+            "expected": [
+              5
+            ],
+            "prediction": [
+              5
+            ]
+          },
+          {
+            "input": [
+              13,
+              -12
+            ],
+            "expected": [
+              1
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "input": [
+              13,
+              -11
+            ],
+            "expected": [
+              2
+            ],
+            "prediction": [
+              2
+            ]
+          },
+          {
+            "input": [
+              13,
+              -10
+            ],
+            "expected": [
+              3
+            ],
+            "prediction": [
+              3
+            ]
+          },
+          {
+            "input": [
+              13,
+              -9
+            ],
+            "expected": [
+              4
+            ],
+            "prediction": [
+              4
+            ]
+          },
+          {
+            "input": [
+              13,
+              -8
+            ],
+            "expected": [
+              5
+            ],
+            "prediction": [
+              5
+            ]
+          },
+          {
+            "input": [
+              13,
+              -7
+            ],
+            "expected": [
+              6
+            ],
+            "prediction": [
+              6
+            ]
+          }
+        ]
+      },
+      "report": {
+        "key": "target",
+        "promoted": true,
+        "reason": "validated",
+        "candidate": {
+          "input_types": [
+            "int",
+            "int",
+            "int"
+          ],
+          "output_types": [
+            "int"
+          ],
+          "tree": [
+            "leaf",
+            [
+              [
+                "add",
+                [
+                  "arg",
+                  1
+                ],
+                [
+                  "call",
+                  "source",
+                  0,
+                  [
+                    2,
+                    0
+                  ]
+                ]
+              ]
+            ]
+          ],
+          "cost": 3,
+          "dependencies": [
+            "source"
+          ],
+          "generation": 2
+        },
+        "alternatives": 36,
+        "search": {
+          "expression_attempts": 2000,
+          "predicate_attempts": 2000,
+          "distinct_expressions": 842,
+          "distinct_predicates": 1097,
+          "call_productions": 6,
+          "binding_attempts": 6,
+          "max_nodes": 5,
+          "bank_rounds": [
+            {
+              "expression_attempts": 2000,
+              "predicate_attempts": 2000,
+              "distinct_expressions": 842,
+              "distinct_predicates": 1097,
+              "call_productions": 6,
+              "binding_attempts": 6,
+              "max_nodes": 5
+            }
+          ],
+          "total_expression_attempts": 2000,
+          "total_predicate_attempts": 2000,
+          "tree_subproblems": 205,
+          "depth": 2,
+          "beam": 12
+        },
+        "queries": [
+          {
+            "input": [
+              -5,
+              1,
+              -5
+            ],
+            "score": [
+              594,
+              1
+            ],
+            "hypotheses": 36,
+            "candidate_set_digest": "ee386551a2a5e6eb4f5f3b990fcdfc1169f04586c3fb765809affe3d38c6d9f5",
+            "label": [
+              -9
+            ]
+          },
+          {
+            "input": [
+              1,
+              3,
+              -3
+            ],
+            "score": [
+              818,
+              1
+            ],
+            "hypotheses": 36,
+            "candidate_set_digest": "1b4cbdd372a581275b0ccdd37065df89faade941b8464397080c96f804c33370",
+            "label": [
+              0
+            ]
+          }
+        ],
+        "audits": [
+          {
+            "input": [
+              -5,
+              -1,
+              -5
+            ],
+            "prediction": [
+              -11
+            ],
+            "votes": {
+              "a": [
+                -11
+              ],
+              "b": [
+                -11
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              -5,
+              4,
+              1
+            ],
+            "prediction": [
+              0
+            ],
+            "votes": {
+              "a": [
+                0
+              ],
+              "b": [
+                0
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              5,
+              1,
+              -2
+            ],
+            "prediction": [
+              -9
+            ],
+            "votes": {
+              "a": [
+                -9
+              ],
+              "b": [
+                -9
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              3,
+              -5,
+              -1
+            ],
+            "prediction": [
+              -8
+            ],
+            "votes": {
+              "a": [
+                -8
+              ],
+              "b": [
+                -8
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              3,
+              -5,
+              4
+            ],
+            "prediction": [
+              2
+            ],
+            "votes": {
+              "a": [
+                2
+              ],
+              "b": [
+                2
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              -5,
+              0,
+              -4
+            ],
+            "prediction": [
+              -9
+            ],
+            "votes": {
+              "a": [
+                -9
+              ],
+              "b": [
+                -9
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              3,
+              -4,
+              1
+            ],
+            "prediction": [
+              -1
+            ],
+            "votes": {
+              "a": [
+                -1
+              ],
+              "b": [
+                -1
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              3,
+              -4,
+              -4
+            ],
+            "prediction": [
+              -16
+            ],
+            "votes": {
+              "a": [
+                -16
+              ],
+              "b": [
+                -16
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              5,
+              2,
+              5
+            ],
+            "prediction": [
+              12
+            ],
+            "votes": {
+              "a": [
+                12
+              ],
+              "b": [
+                12
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              3,
+              3,
+              5
+            ],
+            "prediction": [
+              11
+            ],
+            "votes": {
+              "a": [
+                11
+              ],
+              "b": [
+                11
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              -1,
+              4,
+              -1
+            ],
+            "prediction": [
+              2
+            ],
+            "votes": {
+              "a": [
+                2
+              ],
+              "b": [
+                2
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              0,
+              -2,
+              -1
+            ],
+            "prediction": [
+              -2
+            ],
+            "votes": {
+              "a": [
+                -2
+              ],
+              "b": [
+                -2
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              -5,
+              0,
+              -1
+            ],
+            "prediction": [
+              -6
+            ],
+            "votes": {
+              "a": [
+                -6
+              ],
+              "b": [
+                -6
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              -2,
+              -5,
+              4
+            ],
+            "prediction": [
+              -3
+            ],
+            "votes": {
+              "a": [
+                -3
+              ],
+              "b": [
+                -3
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              2,
+              -1,
+              -2
+            ],
+            "prediction": [
+              -5
+            ],
+            "votes": {
+              "a": [
+                -5
+              ],
+              "b": [
+                -5
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              0,
+              -1,
+              0
+            ],
+            "prediction": [
+              -1
+            ],
+            "votes": {
+              "a": [
+                -1
+              ],
+              "b": [
+                -1
+              ]
+            },
+            "accepted": true
+          }
+        ],
+        "actual_independence_verified": false,
+        "request": null,
+        "representation_id": "899fe5f07375db0451ba1d83879fdb82bebe483a57f10920933735f57cbc3f5d"
+      },
+      "correct": 64,
+      "wrong": 0,
+      "abstained": 0,
+      "held": [
+        {
+          "input": [
+            -9,
+            7,
+            8
+          ],
+          "expected": [
+            6
+          ],
+          "prediction": [
+            6
+          ]
+        },
+        {
+          "input": [
+            -9,
+            7,
+            9
+          ],
+          "expected": [
+            7
+          ],
+          "prediction": [
+            7
+          ]
+        },
+        {
+          "input": [
+            -9,
+            7,
+            10
+          ],
+          "expected": [
+            8
+          ],
+          "prediction": [
+            8
+          ]
+        },
+        {
+          "input": [
+            -9,
+            7,
+            11
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": [
+            9
+          ]
+        },
+        {
+          "input": [
+            -9,
+            8,
+            8
+          ],
+          "expected": [
+            7
+          ],
+          "prediction": [
+            7
+          ]
+        },
+        {
+          "input": [
+            -9,
+            8,
+            9
+          ],
+          "expected": [
+            8
+          ],
+          "prediction": [
+            8
+          ]
+        },
+        {
+          "input": [
+            -9,
+            8,
+            10
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": [
+            9
+          ]
+        },
+        {
+          "input": [
+            -9,
+            8,
+            11
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": [
+            10
+          ]
+        },
+        {
+          "input": [
+            -9,
+            9,
+            8
+          ],
+          "expected": [
+            8
+          ],
+          "prediction": [
+            8
+          ]
+        },
+        {
+          "input": [
+            -9,
+            9,
+            9
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": [
+            9
+          ]
+        },
+        {
+          "input": [
+            -9,
+            9,
+            10
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": [
+            10
+          ]
+        },
+        {
+          "input": [
+            -9,
+            9,
+            11
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": [
+            11
+          ]
+        },
+        {
+          "input": [
+            -9,
+            10,
+            8
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": [
+            9
+          ]
+        },
+        {
+          "input": [
+            -9,
+            10,
+            9
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": [
+            10
+          ]
+        },
+        {
+          "input": [
+            -9,
+            10,
+            10
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": [
+            11
+          ]
+        },
+        {
+          "input": [
+            -9,
+            10,
+            11
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": [
+            12
+          ]
+        },
+        {
+          "input": [
+            -8,
+            7,
+            8
+          ],
+          "expected": [
+            7
+          ],
+          "prediction": [
+            7
+          ]
+        },
+        {
+          "input": [
+            -8,
+            7,
+            9
+          ],
+          "expected": [
+            8
+          ],
+          "prediction": [
+            8
+          ]
+        },
+        {
+          "input": [
+            -8,
+            7,
+            10
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": [
+            9
+          ]
+        },
+        {
+          "input": [
+            -8,
+            7,
+            11
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": [
+            10
+          ]
+        },
+        {
+          "input": [
+            -8,
+            8,
+            8
+          ],
+          "expected": [
+            8
+          ],
+          "prediction": [
+            8
+          ]
+        },
+        {
+          "input": [
+            -8,
+            8,
+            9
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": [
+            9
+          ]
+        },
+        {
+          "input": [
+            -8,
+            8,
+            10
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": [
+            10
+          ]
+        },
+        {
+          "input": [
+            -8,
+            8,
+            11
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": [
+            11
+          ]
+        },
+        {
+          "input": [
+            -8,
+            9,
+            8
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": [
+            9
+          ]
+        },
+        {
+          "input": [
+            -8,
+            9,
+            9
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": [
+            10
+          ]
+        },
+        {
+          "input": [
+            -8,
+            9,
+            10
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": [
+            11
+          ]
+        },
+        {
+          "input": [
+            -8,
+            9,
+            11
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": [
+            12
+          ]
+        },
+        {
+          "input": [
+            -8,
+            10,
+            8
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": [
+            10
+          ]
+        },
+        {
+          "input": [
+            -8,
+            10,
+            9
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": [
+            11
+          ]
+        },
+        {
+          "input": [
+            -8,
+            10,
+            10
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": [
+            12
+          ]
+        },
+        {
+          "input": [
+            -8,
+            10,
+            11
+          ],
+          "expected": [
+            13
+          ],
+          "prediction": [
+            13
+          ]
+        },
+        {
+          "input": [
+            -7,
+            7,
+            8
+          ],
+          "expected": [
+            8
+          ],
+          "prediction": [
+            8
+          ]
+        },
+        {
+          "input": [
+            -7,
+            7,
+            9
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": [
+            9
+          ]
+        },
+        {
+          "input": [
+            -7,
+            7,
+            10
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": [
+            10
+          ]
+        },
+        {
+          "input": [
+            -7,
+            7,
+            11
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": [
+            11
+          ]
+        },
+        {
+          "input": [
+            -7,
+            8,
+            8
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": [
+            9
+          ]
+        },
+        {
+          "input": [
+            -7,
+            8,
+            9
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": [
+            10
+          ]
+        },
+        {
+          "input": [
+            -7,
+            8,
+            10
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": [
+            11
+          ]
+        },
+        {
+          "input": [
+            -7,
+            8,
+            11
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": [
+            12
+          ]
+        },
+        {
+          "input": [
+            -7,
+            9,
+            8
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": [
+            10
+          ]
+        },
+        {
+          "input": [
+            -7,
+            9,
+            9
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": [
+            11
+          ]
+        },
+        {
+          "input": [
+            -7,
+            9,
+            10
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": [
+            12
+          ]
+        },
+        {
+          "input": [
+            -7,
+            9,
+            11
+          ],
+          "expected": [
+            13
+          ],
+          "prediction": [
+            13
+          ]
+        },
+        {
+          "input": [
+            -7,
+            10,
+            8
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": [
+            11
+          ]
+        },
+        {
+          "input": [
+            -7,
+            10,
+            9
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": [
+            12
+          ]
+        },
+        {
+          "input": [
+            -7,
+            10,
+            10
+          ],
+          "expected": [
+            13
+          ],
+          "prediction": [
+            13
+          ]
+        },
+        {
+          "input": [
+            -7,
+            10,
+            11
+          ],
+          "expected": [
+            14
+          ],
+          "prediction": [
+            14
+          ]
+        },
+        {
+          "input": [
+            -6,
+            7,
+            8
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": [
+            9
+          ]
+        },
+        {
+          "input": [
+            -6,
+            7,
+            9
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": [
+            10
+          ]
+        },
+        {
+          "input": [
+            -6,
+            7,
+            10
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": [
+            11
+          ]
+        },
+        {
+          "input": [
+            -6,
+            7,
+            11
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": [
+            12
+          ]
+        },
+        {
+          "input": [
+            -6,
+            8,
+            8
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": [
+            10
+          ]
+        },
+        {
+          "input": [
+            -6,
+            8,
+            9
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": [
+            11
+          ]
+        },
+        {
+          "input": [
+            -6,
+            8,
+            10
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": [
+            12
+          ]
+        },
+        {
+          "input": [
+            -6,
+            8,
+            11
+          ],
+          "expected": [
+            13
+          ],
+          "prediction": [
+            13
+          ]
+        },
+        {
+          "input": [
+            -6,
+            9,
+            8
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": [
+            11
+          ]
+        },
+        {
+          "input": [
+            -6,
+            9,
+            9
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": [
+            12
+          ]
+        },
+        {
+          "input": [
+            -6,
+            9,
+            10
+          ],
+          "expected": [
+            13
+          ],
+          "prediction": [
+            13
+          ]
+        },
+        {
+          "input": [
+            -6,
+            9,
+            11
+          ],
+          "expected": [
+            14
+          ],
+          "prediction": [
+            14
+          ]
+        },
+        {
+          "input": [
+            -6,
+            10,
+            8
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": [
+            12
+          ]
+        },
+        {
+          "input": [
+            -6,
+            10,
+            9
+          ],
+          "expected": [
+            13
+          ],
+          "prediction": [
+            13
+          ]
+        },
+        {
+          "input": [
+            -6,
+            10,
+            10
+          ],
+          "expected": [
+            14
+          ],
+          "prediction": [
+            14
+          ]
+        },
+        {
+          "input": [
+            -6,
+            10,
+            11
+          ],
+          "expected": [
+            15
+          ],
+          "prediction": [
+            15
+          ]
+        }
+      ],
+      "contradiction_control": {
+        "key": "source",
+        "prediction": [
+          6
+        ],
+        "observed": [
+          999
+        ],
+        "consistent": false,
+        "withdrawn": [
+          "source",
+          "target"
+        ]
+      },
+      "after_withdrawal": null
+    },
+    {
+      "seed": 87,
+      "reuse": false,
+      "source": {
+        "key": "source",
+        "promoted": true,
+        "reason": "validated",
+        "candidate": {
+          "input_types": [
+            "int",
+            "int"
+          ],
+          "output_types": [
+            "int"
+          ],
+          "tree": [
+            "if",
+            [
+              "le",
+              [
+                "arg",
+                1
+              ],
+              [
+                "arg",
+                0
+              ]
+            ],
+            [
+              "leaf",
+              [
+                [
+                  "add",
+                  [
+                    "arg",
+                    0
+                  ],
+                  [
+                    "arg",
+                    1
+                  ]
+                ]
+              ]
+            ],
+            [
+              "leaf",
+              [
+                [
+                  "mul",
+                  [
+                    "arg",
+                    0
+                  ],
+                  [
+                    "arg",
+                    1
+                  ]
+                ]
+              ]
+            ]
+          ],
+          "cost": 11,
+          "dependencies": [],
+          "generation": 1
+        },
+        "alternatives": 36,
+        "search": {
+          "expression_attempts": 6000,
+          "predicate_attempts": 3159,
+          "distinct_expressions": 2091,
+          "distinct_predicates": 402,
+          "call_productions": 0,
+          "binding_attempts": 0,
+          "max_nodes": 5,
+          "bank_rounds": [
+            {
+              "expression_attempts": 6000,
+              "predicate_attempts": 3159,
+              "distinct_expressions": 2091,
+              "distinct_predicates": 402,
+              "call_productions": 0,
+              "binding_attempts": 0,
+              "max_nodes": 5
+            }
+          ],
+          "total_expression_attempts": 6000,
+          "total_predicate_attempts": 3159,
+          "tree_subproblems": 759,
+          "depth": 2,
+          "beam": 12
+        },
+        "queries": [
+          {
+            "input": [
+              -3,
+              -2
+            ],
+            "score": [
+              972,
+              1
+            ],
+            "hypotheses": 36,
+            "candidate_set_digest": "0dbc199d0182a1161324d0ee2f03cc71808efe9a4dcba49b707419e72a020210",
+            "label": [
+              6
+            ]
+          },
+          {
+            "input": [
+              3,
+              5
+            ],
+            "score": [
+              640,
+              1
+            ],
+            "hypotheses": 36,
+            "candidate_set_digest": "04bee73b3bfa77c4a1270615ce7ca6facf9a178a39eecabfe109320caa330611",
+            "label": [
+              15
+            ]
+          },
+          {
+            "input": [
+              -2,
+              -4
+            ],
+            "score": [
+              198,
+              1
+            ],
+            "hypotheses": 36,
+            "candidate_set_digest": "ec1fc1fed95456c2f1fa33b10c287ad60340e1704f796d40c83398fb1846206c",
+            "label": [
+              -6
+            ]
+          }
+        ],
+        "audits": [
+          {
+            "input": [
+              -3,
+              2
+            ],
+            "prediction": [
+              -6
+            ],
+            "votes": {
+              "a": [
+                -6
+              ],
+              "b": [
+                -6
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              2,
+              -4
+            ],
+            "prediction": [
+              -2
+            ],
+            "votes": {
+              "a": [
+                -2
+              ],
+              "b": [
+                -2
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              0,
+              -4
+            ],
+            "prediction": [
+              -4
+            ],
+            "votes": {
+              "a": [
+                -4
+              ],
+              "b": [
+                -4
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              4,
+              2
+            ],
+            "prediction": [
+              6
+            ],
+            "votes": {
+              "a": [
+                6
+              ],
+              "b": [
+                6
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              0,
+              4
+            ],
+            "prediction": [
+              0
+            ],
+            "votes": {
+              "a": [
+                0
+              ],
+              "b": [
+                0
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              -2,
+              -3
+            ],
+            "prediction": [
+              -5
+            ],
+            "votes": {
+              "a": [
+                -5
+              ],
+              "b": [
+                -5
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              3,
+              -4
+            ],
+            "prediction": [
+              -1
+            ],
+            "votes": {
+              "a": [
+                -1
+              ],
+              "b": [
+                -1
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              1,
+              5
+            ],
+            "prediction": [
+              5
+            ],
+            "votes": {
+              "a": [
+                5
+              ],
+              "b": [
+                5
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              -4,
+              2
+            ],
+            "prediction": [
+              -8
+            ],
+            "votes": {
+              "a": [
+                -8
+              ],
+              "b": [
+                -8
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              -3,
+              5
+            ],
+            "prediction": [
+              -15
+            ],
+            "votes": {
+              "a": [
+                -15
+              ],
+              "b": [
+                -15
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              -4,
+              -2
+            ],
+            "prediction": [
+              8
+            ],
+            "votes": {
+              "a": [
+                8
+              ],
+              "b": [
+                8
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              5,
+              5
+            ],
+            "prediction": [
+              10
+            ],
+            "votes": {
+              "a": [
+                10
+              ],
+              "b": [
+                10
+              ]
+            },
+            "accepted": true
+          }
+        ],
+        "actual_independence_verified": false,
+        "request": null,
+        "representation_id": "6c1e04790af9d4befea11c367882bd3d626c7e67fa82f973549b1a1451797c9c"
+      },
+      "source_held": {
+        "correct": 72,
+        "wrong": 0,
+        "abstained": 0,
+        "held": [
+          {
+            "input": [
+              -12,
+              8
+            ],
+            "expected": [
+              -96
+            ],
+            "prediction": [
+              -96
+            ]
+          },
+          {
+            "input": [
+              -12,
+              9
+            ],
+            "expected": [
+              -108
+            ],
+            "prediction": [
+              -108
+            ]
+          },
+          {
+            "input": [
+              -12,
+              10
+            ],
+            "expected": [
+              -120
+            ],
+            "prediction": [
+              -120
+            ]
+          },
+          {
+            "input": [
+              -12,
+              11
+            ],
+            "expected": [
+              -132
+            ],
+            "prediction": [
+              -132
+            ]
+          },
+          {
+            "input": [
+              -12,
+              12
+            ],
+            "expected": [
+              -144
+            ],
+            "prediction": [
+              -144
+            ]
+          },
+          {
+            "input": [
+              -12,
+              13
+            ],
+            "expected": [
+              -156
+            ],
+            "prediction": [
+              -156
+            ]
+          },
+          {
+            "input": [
+              -11,
+              8
+            ],
+            "expected": [
+              -88
+            ],
+            "prediction": [
+              -88
+            ]
+          },
+          {
+            "input": [
+              -11,
+              9
+            ],
+            "expected": [
+              -99
+            ],
+            "prediction": [
+              -99
+            ]
+          },
+          {
+            "input": [
+              -11,
+              10
+            ],
+            "expected": [
+              -110
+            ],
+            "prediction": [
+              -110
+            ]
+          },
+          {
+            "input": [
+              -11,
+              11
+            ],
+            "expected": [
+              -121
+            ],
+            "prediction": [
+              -121
+            ]
+          },
+          {
+            "input": [
+              -11,
+              12
+            ],
+            "expected": [
+              -132
+            ],
+            "prediction": [
+              -132
+            ]
+          },
+          {
+            "input": [
+              -11,
+              13
+            ],
+            "expected": [
+              -143
+            ],
+            "prediction": [
+              -143
+            ]
+          },
+          {
+            "input": [
+              -10,
+              8
+            ],
+            "expected": [
+              -80
+            ],
+            "prediction": [
+              -80
+            ]
+          },
+          {
+            "input": [
+              -10,
+              9
+            ],
+            "expected": [
+              -90
+            ],
+            "prediction": [
+              -90
+            ]
+          },
+          {
+            "input": [
+              -10,
+              10
+            ],
+            "expected": [
+              -100
+            ],
+            "prediction": [
+              -100
+            ]
+          },
+          {
+            "input": [
+              -10,
+              11
+            ],
+            "expected": [
+              -110
+            ],
+            "prediction": [
+              -110
+            ]
+          },
+          {
+            "input": [
+              -10,
+              12
+            ],
+            "expected": [
+              -120
+            ],
+            "prediction": [
+              -120
+            ]
+          },
+          {
+            "input": [
+              -10,
+              13
+            ],
+            "expected": [
+              -130
+            ],
+            "prediction": [
+              -130
+            ]
+          },
+          {
+            "input": [
+              -9,
+              8
+            ],
+            "expected": [
+              -72
+            ],
+            "prediction": [
+              -72
+            ]
+          },
+          {
+            "input": [
+              -9,
+              9
+            ],
+            "expected": [
+              -81
+            ],
+            "prediction": [
+              -81
+            ]
+          },
+          {
+            "input": [
+              -9,
+              10
+            ],
+            "expected": [
+              -90
+            ],
+            "prediction": [
+              -90
+            ]
+          },
+          {
+            "input": [
+              -9,
+              11
+            ],
+            "expected": [
+              -99
+            ],
+            "prediction": [
+              -99
+            ]
+          },
+          {
+            "input": [
+              -9,
+              12
+            ],
+            "expected": [
+              -108
+            ],
+            "prediction": [
+              -108
+            ]
+          },
+          {
+            "input": [
+              -9,
+              13
+            ],
+            "expected": [
+              -117
+            ],
+            "prediction": [
+              -117
+            ]
+          },
+          {
+            "input": [
+              -8,
+              8
+            ],
+            "expected": [
+              -64
+            ],
+            "prediction": [
+              -64
+            ]
+          },
+          {
+            "input": [
+              -8,
+              9
+            ],
+            "expected": [
+              -72
+            ],
+            "prediction": [
+              -72
+            ]
+          },
+          {
+            "input": [
+              -8,
+              10
+            ],
+            "expected": [
+              -80
+            ],
+            "prediction": [
+              -80
+            ]
+          },
+          {
+            "input": [
+              -8,
+              11
+            ],
+            "expected": [
+              -88
+            ],
+            "prediction": [
+              -88
+            ]
+          },
+          {
+            "input": [
+              -8,
+              12
+            ],
+            "expected": [
+              -96
+            ],
+            "prediction": [
+              -96
+            ]
+          },
+          {
+            "input": [
+              -8,
+              13
+            ],
+            "expected": [
+              -104
+            ],
+            "prediction": [
+              -104
+            ]
+          },
+          {
+            "input": [
+              -7,
+              8
+            ],
+            "expected": [
+              -56
+            ],
+            "prediction": [
+              -56
+            ]
+          },
+          {
+            "input": [
+              -7,
+              9
+            ],
+            "expected": [
+              -63
+            ],
+            "prediction": [
+              -63
+            ]
+          },
+          {
+            "input": [
+              -7,
+              10
+            ],
+            "expected": [
+              -70
+            ],
+            "prediction": [
+              -70
+            ]
+          },
+          {
+            "input": [
+              -7,
+              11
+            ],
+            "expected": [
+              -77
+            ],
+            "prediction": [
+              -77
+            ]
+          },
+          {
+            "input": [
+              -7,
+              12
+            ],
+            "expected": [
+              -84
+            ],
+            "prediction": [
+              -84
+            ]
+          },
+          {
+            "input": [
+              -7,
+              13
+            ],
+            "expected": [
+              -91
+            ],
+            "prediction": [
+              -91
+            ]
+          },
+          {
+            "input": [
+              8,
+              -12
+            ],
+            "expected": [
+              -4
+            ],
+            "prediction": [
+              -4
+            ]
+          },
+          {
+            "input": [
+              8,
+              -11
+            ],
+            "expected": [
+              -3
+            ],
+            "prediction": [
+              -3
+            ]
+          },
+          {
+            "input": [
+              8,
+              -10
+            ],
+            "expected": [
+              -2
+            ],
+            "prediction": [
+              -2
+            ]
+          },
+          {
+            "input": [
+              8,
+              -9
+            ],
+            "expected": [
+              -1
+            ],
+            "prediction": [
+              -1
+            ]
+          },
+          {
+            "input": [
+              8,
+              -8
+            ],
+            "expected": [
+              0
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "input": [
+              8,
+              -7
+            ],
+            "expected": [
+              1
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "input": [
+              9,
+              -12
+            ],
+            "expected": [
+              -3
+            ],
+            "prediction": [
+              -3
+            ]
+          },
+          {
+            "input": [
+              9,
+              -11
+            ],
+            "expected": [
+              -2
+            ],
+            "prediction": [
+              -2
+            ]
+          },
+          {
+            "input": [
+              9,
+              -10
+            ],
+            "expected": [
+              -1
+            ],
+            "prediction": [
+              -1
+            ]
+          },
+          {
+            "input": [
+              9,
+              -9
+            ],
+            "expected": [
+              0
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "input": [
+              9,
+              -8
+            ],
+            "expected": [
+              1
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "input": [
+              9,
+              -7
+            ],
+            "expected": [
+              2
+            ],
+            "prediction": [
+              2
+            ]
+          },
+          {
+            "input": [
+              10,
+              -12
+            ],
+            "expected": [
+              -2
+            ],
+            "prediction": [
+              -2
+            ]
+          },
+          {
+            "input": [
+              10,
+              -11
+            ],
+            "expected": [
+              -1
+            ],
+            "prediction": [
+              -1
+            ]
+          },
+          {
+            "input": [
+              10,
+              -10
+            ],
+            "expected": [
+              0
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "input": [
+              10,
+              -9
+            ],
+            "expected": [
+              1
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "input": [
+              10,
+              -8
+            ],
+            "expected": [
+              2
+            ],
+            "prediction": [
+              2
+            ]
+          },
+          {
+            "input": [
+              10,
+              -7
+            ],
+            "expected": [
+              3
+            ],
+            "prediction": [
+              3
+            ]
+          },
+          {
+            "input": [
+              11,
+              -12
+            ],
+            "expected": [
+              -1
+            ],
+            "prediction": [
+              -1
+            ]
+          },
+          {
+            "input": [
+              11,
+              -11
+            ],
+            "expected": [
+              0
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "input": [
+              11,
+              -10
+            ],
+            "expected": [
+              1
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "input": [
+              11,
+              -9
+            ],
+            "expected": [
+              2
+            ],
+            "prediction": [
+              2
+            ]
+          },
+          {
+            "input": [
+              11,
+              -8
+            ],
+            "expected": [
+              3
+            ],
+            "prediction": [
+              3
+            ]
+          },
+          {
+            "input": [
+              11,
+              -7
+            ],
+            "expected": [
+              4
+            ],
+            "prediction": [
+              4
+            ]
+          },
+          {
+            "input": [
+              12,
+              -12
+            ],
+            "expected": [
+              0
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "input": [
+              12,
+              -11
+            ],
+            "expected": [
+              1
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "input": [
+              12,
+              -10
+            ],
+            "expected": [
+              2
+            ],
+            "prediction": [
+              2
+            ]
+          },
+          {
+            "input": [
+              12,
+              -9
+            ],
+            "expected": [
+              3
+            ],
+            "prediction": [
+              3
+            ]
+          },
+          {
+            "input": [
+              12,
+              -8
+            ],
+            "expected": [
+              4
+            ],
+            "prediction": [
+              4
+            ]
+          },
+          {
+            "input": [
+              12,
+              -7
+            ],
+            "expected": [
+              5
+            ],
+            "prediction": [
+              5
+            ]
+          },
+          {
+            "input": [
+              13,
+              -12
+            ],
+            "expected": [
+              1
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "input": [
+              13,
+              -11
+            ],
+            "expected": [
+              2
+            ],
+            "prediction": [
+              2
+            ]
+          },
+          {
+            "input": [
+              13,
+              -10
+            ],
+            "expected": [
+              3
+            ],
+            "prediction": [
+              3
+            ]
+          },
+          {
+            "input": [
+              13,
+              -9
+            ],
+            "expected": [
+              4
+            ],
+            "prediction": [
+              4
+            ]
+          },
+          {
+            "input": [
+              13,
+              -8
+            ],
+            "expected": [
+              5
+            ],
+            "prediction": [
+              5
+            ]
+          },
+          {
+            "input": [
+              13,
+              -7
+            ],
+            "expected": [
+              6
+            ],
+            "prediction": [
+              6
+            ]
+          }
+        ]
+      },
+      "report": {
+        "key": "target",
+        "promoted": false,
+        "reason": "representation_search_gap",
+        "candidate": null,
+        "alternatives": 0,
+        "search": {
+          "expression_attempts": 2000,
+          "predicate_attempts": 2000,
+          "distinct_expressions": 761,
+          "distinct_predicates": 648,
+          "call_productions": 0,
+          "binding_attempts": 0,
+          "max_nodes": 5,
+          "bank_rounds": [
+            {
+              "expression_attempts": 2000,
+              "predicate_attempts": 2000,
+              "distinct_expressions": 761,
+              "distinct_predicates": 648,
+              "call_productions": 0,
+              "binding_attempts": 0,
+              "max_nodes": 5
+            }
+          ],
+          "total_expression_attempts": 2000,
+          "total_predicate_attempts": 2000,
+          "tree_subproblems": 765,
+          "depth": 2,
+          "beam": 12
+        },
+        "queries": [
+          {
+            "input": [
+              2,
+              -4,
+              5
+            ],
+            "score": [
+              0,
+              2
+            ],
+            "hypotheses": 0,
+            "candidate_set_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "label": [
+              3
+            ]
+          },
+          {
+            "input": [
+              -3,
+              -3,
+              -2
+            ],
+            "score": [
+              0,
+              2
+            ],
+            "hypotheses": 0,
+            "candidate_set_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "label": [
+              -8
+            ]
+          }
+        ],
+        "audits": [],
+        "actual_independence_verified": false,
+        "request": {
+          "kind": "fresh_evidence_or_larger_representation_search"
+        },
+        "representation_id": null
+      },
+      "correct": 0,
+      "wrong": 0,
+      "abstained": 64,
+      "held": [
+        {
+          "input": [
+            -9,
+            7,
+            8
+          ],
+          "expected": [
+            6
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            7,
+            9
+          ],
+          "expected": [
+            7
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            7,
+            10
+          ],
+          "expected": [
+            8
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            7,
+            11
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            8,
+            8
+          ],
+          "expected": [
+            7
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            8,
+            9
+          ],
+          "expected": [
+            8
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            8,
+            10
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            8,
+            11
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            9,
+            8
+          ],
+          "expected": [
+            8
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            9,
+            9
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            9,
+            10
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            9,
+            11
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            10,
+            8
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            10,
+            9
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            10,
+            10
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            10,
+            11
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            7,
+            8
+          ],
+          "expected": [
+            7
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            7,
+            9
+          ],
+          "expected": [
+            8
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            7,
+            10
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            7,
+            11
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            8,
+            8
+          ],
+          "expected": [
+            8
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            8,
+            9
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            8,
+            10
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            8,
+            11
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            9,
+            8
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            9,
+            9
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            9,
+            10
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            9,
+            11
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            10,
+            8
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            10,
+            9
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            10,
+            10
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            10,
+            11
+          ],
+          "expected": [
+            13
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            7,
+            8
+          ],
+          "expected": [
+            8
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            7,
+            9
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            7,
+            10
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            7,
+            11
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            8,
+            8
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            8,
+            9
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            8,
+            10
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            8,
+            11
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            9,
+            8
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            9,
+            9
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            9,
+            10
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            9,
+            11
+          ],
+          "expected": [
+            13
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            10,
+            8
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            10,
+            9
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            10,
+            10
+          ],
+          "expected": [
+            13
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            10,
+            11
+          ],
+          "expected": [
+            14
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            7,
+            8
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            7,
+            9
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            7,
+            10
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            7,
+            11
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            8,
+            8
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            8,
+            9
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            8,
+            10
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            8,
+            11
+          ],
+          "expected": [
+            13
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            9,
+            8
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            9,
+            9
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            9,
+            10
+          ],
+          "expected": [
+            13
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            9,
+            11
+          ],
+          "expected": [
+            14
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            10,
+            8
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            10,
+            9
+          ],
+          "expected": [
+            13
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            10,
+            10
+          ],
+          "expected": [
+            14
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            10,
+            11
+          ],
+          "expected": [
+            15
+          ],
+          "prediction": null
+        }
+      ]
+    },
+    {
+      "seed": 88,
+      "reuse": true,
+      "source": {
+        "key": "source",
+        "promoted": true,
+        "reason": "validated",
+        "candidate": {
+          "input_types": [
+            "int",
+            "int"
+          ],
+          "output_types": [
+            "int"
+          ],
+          "tree": [
+            "if",
+            [
+              "le",
+              [
+                "arg",
+                1
+              ],
+              [
+                "arg",
+                0
+              ]
+            ],
+            [
+              "leaf",
+              [
+                [
+                  "add",
+                  [
+                    "arg",
+                    0
+                  ],
+                  [
+                    "arg",
+                    1
+                  ]
+                ]
+              ]
+            ],
+            [
+              "leaf",
+              [
+                [
+                  "mul",
+                  [
+                    "arg",
+                    0
+                  ],
+                  [
+                    "arg",
+                    1
+                  ]
+                ]
+              ]
+            ]
+          ],
+          "cost": 11,
+          "dependencies": [],
+          "generation": 1
+        },
+        "alternatives": 36,
+        "search": {
+          "expression_attempts": 6000,
+          "predicate_attempts": 3159,
+          "distinct_expressions": 2091,
+          "distinct_predicates": 405,
+          "call_productions": 0,
+          "binding_attempts": 0,
+          "max_nodes": 5,
+          "bank_rounds": [
+            {
+              "expression_attempts": 6000,
+              "predicate_attempts": 3159,
+              "distinct_expressions": 2091,
+              "distinct_predicates": 405,
+              "call_productions": 0,
+              "binding_attempts": 0,
+              "max_nodes": 5
+            }
+          ],
+          "total_expression_attempts": 6000,
+          "total_predicate_attempts": 3159,
+          "tree_subproblems": 590,
+          "depth": 2,
+          "beam": 12
+        },
+        "queries": [
+          {
+            "input": [
+              3,
+              4
+            ],
+            "score": [
+              832,
+              1
+            ],
+            "hypotheses": 36,
+            "candidate_set_digest": "a18eca2ffe85787ecb746ef07cf21a717df8c4acf056a06b4030e5fcfee4202d",
+            "label": [
+              12
+            ]
+          },
+          {
+            "input": [
+              -3,
+              -3
+            ],
+            "score": [
+              640,
+              1
+            ],
+            "hypotheses": 36,
+            "candidate_set_digest": "f61b87c9baf035ea66e26964cb20bf112817592997ebf0236b1273d13aef187c",
+            "label": [
+              -6
+            ]
+          },
+          {
+            "input": [
+              5,
+              3
+            ],
+            "score": [
+              700,
+              1
+            ],
+            "hypotheses": 36,
+            "candidate_set_digest": "521b720241fbd60c075c3f0bc4e3a2d0cfde7ef5f77f8e00b70900a587b56d4f",
+            "label": [
+              8
+            ]
+          }
+        ],
+        "audits": [
+          {
+            "input": [
+              2,
+              -1
+            ],
+            "prediction": [
+              1
+            ],
+            "votes": {
+              "a": [
+                1
+              ],
+              "b": [
+                1
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              1,
+              -3
+            ],
+            "prediction": [
+              -2
+            ],
+            "votes": {
+              "a": [
+                -2
+              ],
+              "b": [
+                -2
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              -1,
+              -2
+            ],
+            "prediction": [
+              -3
+            ],
+            "votes": {
+              "a": [
+                -3
+              ],
+              "b": [
+                -3
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              5,
+              4
+            ],
+            "prediction": [
+              9
+            ],
+            "votes": {
+              "a": [
+                9
+              ],
+              "b": [
+                9
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              0,
+              1
+            ],
+            "prediction": [
+              0
+            ],
+            "votes": {
+              "a": [
+                0
+              ],
+              "b": [
+                0
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              2,
+              5
+            ],
+            "prediction": [
+              10
+            ],
+            "votes": {
+              "a": [
+                10
+              ],
+              "b": [
+                10
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              5,
+              1
+            ],
+            "prediction": [
+              6
+            ],
+            "votes": {
+              "a": [
+                6
+              ],
+              "b": [
+                6
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              2,
+              0
+            ],
+            "prediction": [
+              2
+            ],
+            "votes": {
+              "a": [
+                2
+              ],
+              "b": [
+                2
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              3,
+              -1
+            ],
+            "prediction": [
+              2
+            ],
+            "votes": {
+              "a": [
+                2
+              ],
+              "b": [
+                2
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              5,
+              5
+            ],
+            "prediction": [
+              10
+            ],
+            "votes": {
+              "a": [
+                10
+              ],
+              "b": [
+                10
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              -2,
+              5
+            ],
+            "prediction": [
+              -10
+            ],
+            "votes": {
+              "a": [
+                -10
+              ],
+              "b": [
+                -10
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              -1,
+              -1
+            ],
+            "prediction": [
+              -2
+            ],
+            "votes": {
+              "a": [
+                -2
+              ],
+              "b": [
+                -2
+              ]
+            },
+            "accepted": true
+          }
+        ],
+        "actual_independence_verified": false,
+        "request": null,
+        "representation_id": "6c1e04790af9d4befea11c367882bd3d626c7e67fa82f973549b1a1451797c9c"
+      },
+      "source_held": {
+        "correct": 72,
+        "wrong": 0,
+        "abstained": 0,
+        "held": [
+          {
+            "input": [
+              -12,
+              8
+            ],
+            "expected": [
+              -96
+            ],
+            "prediction": [
+              -96
+            ]
+          },
+          {
+            "input": [
+              -12,
+              9
+            ],
+            "expected": [
+              -108
+            ],
+            "prediction": [
+              -108
+            ]
+          },
+          {
+            "input": [
+              -12,
+              10
+            ],
+            "expected": [
+              -120
+            ],
+            "prediction": [
+              -120
+            ]
+          },
+          {
+            "input": [
+              -12,
+              11
+            ],
+            "expected": [
+              -132
+            ],
+            "prediction": [
+              -132
+            ]
+          },
+          {
+            "input": [
+              -12,
+              12
+            ],
+            "expected": [
+              -144
+            ],
+            "prediction": [
+              -144
+            ]
+          },
+          {
+            "input": [
+              -12,
+              13
+            ],
+            "expected": [
+              -156
+            ],
+            "prediction": [
+              -156
+            ]
+          },
+          {
+            "input": [
+              -11,
+              8
+            ],
+            "expected": [
+              -88
+            ],
+            "prediction": [
+              -88
+            ]
+          },
+          {
+            "input": [
+              -11,
+              9
+            ],
+            "expected": [
+              -99
+            ],
+            "prediction": [
+              -99
+            ]
+          },
+          {
+            "input": [
+              -11,
+              10
+            ],
+            "expected": [
+              -110
+            ],
+            "prediction": [
+              -110
+            ]
+          },
+          {
+            "input": [
+              -11,
+              11
+            ],
+            "expected": [
+              -121
+            ],
+            "prediction": [
+              -121
+            ]
+          },
+          {
+            "input": [
+              -11,
+              12
+            ],
+            "expected": [
+              -132
+            ],
+            "prediction": [
+              -132
+            ]
+          },
+          {
+            "input": [
+              -11,
+              13
+            ],
+            "expected": [
+              -143
+            ],
+            "prediction": [
+              -143
+            ]
+          },
+          {
+            "input": [
+              -10,
+              8
+            ],
+            "expected": [
+              -80
+            ],
+            "prediction": [
+              -80
+            ]
+          },
+          {
+            "input": [
+              -10,
+              9
+            ],
+            "expected": [
+              -90
+            ],
+            "prediction": [
+              -90
+            ]
+          },
+          {
+            "input": [
+              -10,
+              10
+            ],
+            "expected": [
+              -100
+            ],
+            "prediction": [
+              -100
+            ]
+          },
+          {
+            "input": [
+              -10,
+              11
+            ],
+            "expected": [
+              -110
+            ],
+            "prediction": [
+              -110
+            ]
+          },
+          {
+            "input": [
+              -10,
+              12
+            ],
+            "expected": [
+              -120
+            ],
+            "prediction": [
+              -120
+            ]
+          },
+          {
+            "input": [
+              -10,
+              13
+            ],
+            "expected": [
+              -130
+            ],
+            "prediction": [
+              -130
+            ]
+          },
+          {
+            "input": [
+              -9,
+              8
+            ],
+            "expected": [
+              -72
+            ],
+            "prediction": [
+              -72
+            ]
+          },
+          {
+            "input": [
+              -9,
+              9
+            ],
+            "expected": [
+              -81
+            ],
+            "prediction": [
+              -81
+            ]
+          },
+          {
+            "input": [
+              -9,
+              10
+            ],
+            "expected": [
+              -90
+            ],
+            "prediction": [
+              -90
+            ]
+          },
+          {
+            "input": [
+              -9,
+              11
+            ],
+            "expected": [
+              -99
+            ],
+            "prediction": [
+              -99
+            ]
+          },
+          {
+            "input": [
+              -9,
+              12
+            ],
+            "expected": [
+              -108
+            ],
+            "prediction": [
+              -108
+            ]
+          },
+          {
+            "input": [
+              -9,
+              13
+            ],
+            "expected": [
+              -117
+            ],
+            "prediction": [
+              -117
+            ]
+          },
+          {
+            "input": [
+              -8,
+              8
+            ],
+            "expected": [
+              -64
+            ],
+            "prediction": [
+              -64
+            ]
+          },
+          {
+            "input": [
+              -8,
+              9
+            ],
+            "expected": [
+              -72
+            ],
+            "prediction": [
+              -72
+            ]
+          },
+          {
+            "input": [
+              -8,
+              10
+            ],
+            "expected": [
+              -80
+            ],
+            "prediction": [
+              -80
+            ]
+          },
+          {
+            "input": [
+              -8,
+              11
+            ],
+            "expected": [
+              -88
+            ],
+            "prediction": [
+              -88
+            ]
+          },
+          {
+            "input": [
+              -8,
+              12
+            ],
+            "expected": [
+              -96
+            ],
+            "prediction": [
+              -96
+            ]
+          },
+          {
+            "input": [
+              -8,
+              13
+            ],
+            "expected": [
+              -104
+            ],
+            "prediction": [
+              -104
+            ]
+          },
+          {
+            "input": [
+              -7,
+              8
+            ],
+            "expected": [
+              -56
+            ],
+            "prediction": [
+              -56
+            ]
+          },
+          {
+            "input": [
+              -7,
+              9
+            ],
+            "expected": [
+              -63
+            ],
+            "prediction": [
+              -63
+            ]
+          },
+          {
+            "input": [
+              -7,
+              10
+            ],
+            "expected": [
+              -70
+            ],
+            "prediction": [
+              -70
+            ]
+          },
+          {
+            "input": [
+              -7,
+              11
+            ],
+            "expected": [
+              -77
+            ],
+            "prediction": [
+              -77
+            ]
+          },
+          {
+            "input": [
+              -7,
+              12
+            ],
+            "expected": [
+              -84
+            ],
+            "prediction": [
+              -84
+            ]
+          },
+          {
+            "input": [
+              -7,
+              13
+            ],
+            "expected": [
+              -91
+            ],
+            "prediction": [
+              -91
+            ]
+          },
+          {
+            "input": [
+              8,
+              -12
+            ],
+            "expected": [
+              -4
+            ],
+            "prediction": [
+              -4
+            ]
+          },
+          {
+            "input": [
+              8,
+              -11
+            ],
+            "expected": [
+              -3
+            ],
+            "prediction": [
+              -3
+            ]
+          },
+          {
+            "input": [
+              8,
+              -10
+            ],
+            "expected": [
+              -2
+            ],
+            "prediction": [
+              -2
+            ]
+          },
+          {
+            "input": [
+              8,
+              -9
+            ],
+            "expected": [
+              -1
+            ],
+            "prediction": [
+              -1
+            ]
+          },
+          {
+            "input": [
+              8,
+              -8
+            ],
+            "expected": [
+              0
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "input": [
+              8,
+              -7
+            ],
+            "expected": [
+              1
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "input": [
+              9,
+              -12
+            ],
+            "expected": [
+              -3
+            ],
+            "prediction": [
+              -3
+            ]
+          },
+          {
+            "input": [
+              9,
+              -11
+            ],
+            "expected": [
+              -2
+            ],
+            "prediction": [
+              -2
+            ]
+          },
+          {
+            "input": [
+              9,
+              -10
+            ],
+            "expected": [
+              -1
+            ],
+            "prediction": [
+              -1
+            ]
+          },
+          {
+            "input": [
+              9,
+              -9
+            ],
+            "expected": [
+              0
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "input": [
+              9,
+              -8
+            ],
+            "expected": [
+              1
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "input": [
+              9,
+              -7
+            ],
+            "expected": [
+              2
+            ],
+            "prediction": [
+              2
+            ]
+          },
+          {
+            "input": [
+              10,
+              -12
+            ],
+            "expected": [
+              -2
+            ],
+            "prediction": [
+              -2
+            ]
+          },
+          {
+            "input": [
+              10,
+              -11
+            ],
+            "expected": [
+              -1
+            ],
+            "prediction": [
+              -1
+            ]
+          },
+          {
+            "input": [
+              10,
+              -10
+            ],
+            "expected": [
+              0
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "input": [
+              10,
+              -9
+            ],
+            "expected": [
+              1
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "input": [
+              10,
+              -8
+            ],
+            "expected": [
+              2
+            ],
+            "prediction": [
+              2
+            ]
+          },
+          {
+            "input": [
+              10,
+              -7
+            ],
+            "expected": [
+              3
+            ],
+            "prediction": [
+              3
+            ]
+          },
+          {
+            "input": [
+              11,
+              -12
+            ],
+            "expected": [
+              -1
+            ],
+            "prediction": [
+              -1
+            ]
+          },
+          {
+            "input": [
+              11,
+              -11
+            ],
+            "expected": [
+              0
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "input": [
+              11,
+              -10
+            ],
+            "expected": [
+              1
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "input": [
+              11,
+              -9
+            ],
+            "expected": [
+              2
+            ],
+            "prediction": [
+              2
+            ]
+          },
+          {
+            "input": [
+              11,
+              -8
+            ],
+            "expected": [
+              3
+            ],
+            "prediction": [
+              3
+            ]
+          },
+          {
+            "input": [
+              11,
+              -7
+            ],
+            "expected": [
+              4
+            ],
+            "prediction": [
+              4
+            ]
+          },
+          {
+            "input": [
+              12,
+              -12
+            ],
+            "expected": [
+              0
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "input": [
+              12,
+              -11
+            ],
+            "expected": [
+              1
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "input": [
+              12,
+              -10
+            ],
+            "expected": [
+              2
+            ],
+            "prediction": [
+              2
+            ]
+          },
+          {
+            "input": [
+              12,
+              -9
+            ],
+            "expected": [
+              3
+            ],
+            "prediction": [
+              3
+            ]
+          },
+          {
+            "input": [
+              12,
+              -8
+            ],
+            "expected": [
+              4
+            ],
+            "prediction": [
+              4
+            ]
+          },
+          {
+            "input": [
+              12,
+              -7
+            ],
+            "expected": [
+              5
+            ],
+            "prediction": [
+              5
+            ]
+          },
+          {
+            "input": [
+              13,
+              -12
+            ],
+            "expected": [
+              1
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "input": [
+              13,
+              -11
+            ],
+            "expected": [
+              2
+            ],
+            "prediction": [
+              2
+            ]
+          },
+          {
+            "input": [
+              13,
+              -10
+            ],
+            "expected": [
+              3
+            ],
+            "prediction": [
+              3
+            ]
+          },
+          {
+            "input": [
+              13,
+              -9
+            ],
+            "expected": [
+              4
+            ],
+            "prediction": [
+              4
+            ]
+          },
+          {
+            "input": [
+              13,
+              -8
+            ],
+            "expected": [
+              5
+            ],
+            "prediction": [
+              5
+            ]
+          },
+          {
+            "input": [
+              13,
+              -7
+            ],
+            "expected": [
+              6
+            ],
+            "prediction": [
+              6
+            ]
+          }
+        ]
+      },
+      "report": {
+        "key": "target",
+        "promoted": true,
+        "reason": "validated",
+        "candidate": {
+          "input_types": [
+            "int",
+            "int",
+            "int"
+          ],
+          "output_types": [
+            "int"
+          ],
+          "tree": [
+            "leaf",
+            [
+              [
+                "add",
+                [
+                  "arg",
+                  1
+                ],
+                [
+                  "call",
+                  "source",
+                  0,
+                  [
+                    2,
+                    0
+                  ]
+                ]
+              ]
+            ]
+          ],
+          "cost": 3,
+          "dependencies": [
+            "source"
+          ],
+          "generation": 2
+        },
+        "alternatives": 36,
+        "search": {
+          "expression_attempts": 2000,
+          "predicate_attempts": 2000,
+          "distinct_expressions": 841,
+          "distinct_predicates": 1091,
+          "call_productions": 6,
+          "binding_attempts": 6,
+          "max_nodes": 5,
+          "bank_rounds": [
+            {
+              "expression_attempts": 2000,
+              "predicate_attempts": 2000,
+              "distinct_expressions": 841,
+              "distinct_predicates": 1091,
+              "call_productions": 6,
+              "binding_attempts": 6,
+              "max_nodes": 5
+            }
+          ],
+          "total_expression_attempts": 2000,
+          "total_predicate_attempts": 2000,
+          "tree_subproblems": 295,
+          "depth": 2,
+          "beam": 12
+        },
+        "queries": [
+          {
+            "input": [
+              -4,
+              -4,
+              -4
+            ],
+            "score": [
+              770,
+              1
+            ],
+            "hypotheses": 36,
+            "candidate_set_digest": "8ba04ec7a0f3ac5bf01c2c5c79d62098c312f3736cd002a7219cf3a3ea411501",
+            "label": [
+              -12
+            ]
+          },
+          {
+            "input": [
+              -4,
+              5,
+              3
+            ],
+            "score": [
+              266,
+              2
+            ],
+            "hypotheses": 36,
+            "candidate_set_digest": "307f2ffdeea73343362324ee7164ff46a5ac992d94f4d4737213988f0d2cb4ee",
+            "label": [
+              4
+            ]
+          }
+        ],
+        "audits": [
+          {
+            "input": [
+              -5,
+              5,
+              1
+            ],
+            "prediction": [
+              1
+            ],
+            "votes": {
+              "a": [
+                1
+              ],
+              "b": [
+                1
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              5,
+              -1,
+              0
+            ],
+            "prediction": [
+              -1
+            ],
+            "votes": {
+              "a": [
+                -1
+              ],
+              "b": [
+                -1
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              -5,
+              0,
+              1
+            ],
+            "prediction": [
+              -4
+            ],
+            "votes": {
+              "a": [
+                -4
+              ],
+              "b": [
+                -4
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              5,
+              4,
+              -5
+            ],
+            "prediction": [
+              -21
+            ],
+            "votes": {
+              "a": [
+                -21
+              ],
+              "b": [
+                -21
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              -1,
+              3,
+              2
+            ],
+            "prediction": [
+              4
+            ],
+            "votes": {
+              "a": [
+                4
+              ],
+              "b": [
+                4
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              -5,
+              2,
+              -5
+            ],
+            "prediction": [
+              -8
+            ],
+            "votes": {
+              "a": [
+                -8
+              ],
+              "b": [
+                -8
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              4,
+              -2,
+              3
+            ],
+            "prediction": [
+              10
+            ],
+            "votes": {
+              "a": [
+                10
+              ],
+              "b": [
+                10
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              -2,
+              1,
+              2
+            ],
+            "prediction": [
+              1
+            ],
+            "votes": {
+              "a": [
+                1
+              ],
+              "b": [
+                1
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              -2,
+              3,
+              -5
+            ],
+            "prediction": [
+              13
+            ],
+            "votes": {
+              "a": [
+                13
+              ],
+              "b": [
+                13
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              -1,
+              -3,
+              -3
+            ],
+            "prediction": [
+              0
+            ],
+            "votes": {
+              "a": [
+                0
+              ],
+              "b": [
+                0
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              1,
+              2,
+              1
+            ],
+            "prediction": [
+              4
+            ],
+            "votes": {
+              "a": [
+                4
+              ],
+              "b": [
+                4
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              -3,
+              -4,
+              -4
+            ],
+            "prediction": [
+              8
+            ],
+            "votes": {
+              "a": [
+                8
+              ],
+              "b": [
+                8
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              3,
+              -1,
+              2
+            ],
+            "prediction": [
+              5
+            ],
+            "votes": {
+              "a": [
+                5
+              ],
+              "b": [
+                5
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              4,
+              -1,
+              4
+            ],
+            "prediction": [
+              7
+            ],
+            "votes": {
+              "a": [
+                7
+              ],
+              "b": [
+                7
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              4,
+              3,
+              1
+            ],
+            "prediction": [
+              7
+            ],
+            "votes": {
+              "a": [
+                7
+              ],
+              "b": [
+                7
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              -2,
+              -2,
+              -1
+            ],
+            "prediction": [
+              -5
+            ],
+            "votes": {
+              "a": [
+                -5
+              ],
+              "b": [
+                -5
+              ]
+            },
+            "accepted": true
+          }
+        ],
+        "actual_independence_verified": false,
+        "request": null,
+        "representation_id": "899fe5f07375db0451ba1d83879fdb82bebe483a57f10920933735f57cbc3f5d"
+      },
+      "correct": 64,
+      "wrong": 0,
+      "abstained": 0,
+      "held": [
+        {
+          "input": [
+            -9,
+            7,
+            8
+          ],
+          "expected": [
+            6
+          ],
+          "prediction": [
+            6
+          ]
+        },
+        {
+          "input": [
+            -9,
+            7,
+            9
+          ],
+          "expected": [
+            7
+          ],
+          "prediction": [
+            7
+          ]
+        },
+        {
+          "input": [
+            -9,
+            7,
+            10
+          ],
+          "expected": [
+            8
+          ],
+          "prediction": [
+            8
+          ]
+        },
+        {
+          "input": [
+            -9,
+            7,
+            11
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": [
+            9
+          ]
+        },
+        {
+          "input": [
+            -9,
+            8,
+            8
+          ],
+          "expected": [
+            7
+          ],
+          "prediction": [
+            7
+          ]
+        },
+        {
+          "input": [
+            -9,
+            8,
+            9
+          ],
+          "expected": [
+            8
+          ],
+          "prediction": [
+            8
+          ]
+        },
+        {
+          "input": [
+            -9,
+            8,
+            10
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": [
+            9
+          ]
+        },
+        {
+          "input": [
+            -9,
+            8,
+            11
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": [
+            10
+          ]
+        },
+        {
+          "input": [
+            -9,
+            9,
+            8
+          ],
+          "expected": [
+            8
+          ],
+          "prediction": [
+            8
+          ]
+        },
+        {
+          "input": [
+            -9,
+            9,
+            9
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": [
+            9
+          ]
+        },
+        {
+          "input": [
+            -9,
+            9,
+            10
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": [
+            10
+          ]
+        },
+        {
+          "input": [
+            -9,
+            9,
+            11
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": [
+            11
+          ]
+        },
+        {
+          "input": [
+            -9,
+            10,
+            8
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": [
+            9
+          ]
+        },
+        {
+          "input": [
+            -9,
+            10,
+            9
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": [
+            10
+          ]
+        },
+        {
+          "input": [
+            -9,
+            10,
+            10
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": [
+            11
+          ]
+        },
+        {
+          "input": [
+            -9,
+            10,
+            11
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": [
+            12
+          ]
+        },
+        {
+          "input": [
+            -8,
+            7,
+            8
+          ],
+          "expected": [
+            7
+          ],
+          "prediction": [
+            7
+          ]
+        },
+        {
+          "input": [
+            -8,
+            7,
+            9
+          ],
+          "expected": [
+            8
+          ],
+          "prediction": [
+            8
+          ]
+        },
+        {
+          "input": [
+            -8,
+            7,
+            10
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": [
+            9
+          ]
+        },
+        {
+          "input": [
+            -8,
+            7,
+            11
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": [
+            10
+          ]
+        },
+        {
+          "input": [
+            -8,
+            8,
+            8
+          ],
+          "expected": [
+            8
+          ],
+          "prediction": [
+            8
+          ]
+        },
+        {
+          "input": [
+            -8,
+            8,
+            9
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": [
+            9
+          ]
+        },
+        {
+          "input": [
+            -8,
+            8,
+            10
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": [
+            10
+          ]
+        },
+        {
+          "input": [
+            -8,
+            8,
+            11
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": [
+            11
+          ]
+        },
+        {
+          "input": [
+            -8,
+            9,
+            8
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": [
+            9
+          ]
+        },
+        {
+          "input": [
+            -8,
+            9,
+            9
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": [
+            10
+          ]
+        },
+        {
+          "input": [
+            -8,
+            9,
+            10
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": [
+            11
+          ]
+        },
+        {
+          "input": [
+            -8,
+            9,
+            11
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": [
+            12
+          ]
+        },
+        {
+          "input": [
+            -8,
+            10,
+            8
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": [
+            10
+          ]
+        },
+        {
+          "input": [
+            -8,
+            10,
+            9
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": [
+            11
+          ]
+        },
+        {
+          "input": [
+            -8,
+            10,
+            10
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": [
+            12
+          ]
+        },
+        {
+          "input": [
+            -8,
+            10,
+            11
+          ],
+          "expected": [
+            13
+          ],
+          "prediction": [
+            13
+          ]
+        },
+        {
+          "input": [
+            -7,
+            7,
+            8
+          ],
+          "expected": [
+            8
+          ],
+          "prediction": [
+            8
+          ]
+        },
+        {
+          "input": [
+            -7,
+            7,
+            9
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": [
+            9
+          ]
+        },
+        {
+          "input": [
+            -7,
+            7,
+            10
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": [
+            10
+          ]
+        },
+        {
+          "input": [
+            -7,
+            7,
+            11
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": [
+            11
+          ]
+        },
+        {
+          "input": [
+            -7,
+            8,
+            8
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": [
+            9
+          ]
+        },
+        {
+          "input": [
+            -7,
+            8,
+            9
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": [
+            10
+          ]
+        },
+        {
+          "input": [
+            -7,
+            8,
+            10
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": [
+            11
+          ]
+        },
+        {
+          "input": [
+            -7,
+            8,
+            11
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": [
+            12
+          ]
+        },
+        {
+          "input": [
+            -7,
+            9,
+            8
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": [
+            10
+          ]
+        },
+        {
+          "input": [
+            -7,
+            9,
+            9
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": [
+            11
+          ]
+        },
+        {
+          "input": [
+            -7,
+            9,
+            10
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": [
+            12
+          ]
+        },
+        {
+          "input": [
+            -7,
+            9,
+            11
+          ],
+          "expected": [
+            13
+          ],
+          "prediction": [
+            13
+          ]
+        },
+        {
+          "input": [
+            -7,
+            10,
+            8
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": [
+            11
+          ]
+        },
+        {
+          "input": [
+            -7,
+            10,
+            9
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": [
+            12
+          ]
+        },
+        {
+          "input": [
+            -7,
+            10,
+            10
+          ],
+          "expected": [
+            13
+          ],
+          "prediction": [
+            13
+          ]
+        },
+        {
+          "input": [
+            -7,
+            10,
+            11
+          ],
+          "expected": [
+            14
+          ],
+          "prediction": [
+            14
+          ]
+        },
+        {
+          "input": [
+            -6,
+            7,
+            8
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": [
+            9
+          ]
+        },
+        {
+          "input": [
+            -6,
+            7,
+            9
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": [
+            10
+          ]
+        },
+        {
+          "input": [
+            -6,
+            7,
+            10
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": [
+            11
+          ]
+        },
+        {
+          "input": [
+            -6,
+            7,
+            11
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": [
+            12
+          ]
+        },
+        {
+          "input": [
+            -6,
+            8,
+            8
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": [
+            10
+          ]
+        },
+        {
+          "input": [
+            -6,
+            8,
+            9
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": [
+            11
+          ]
+        },
+        {
+          "input": [
+            -6,
+            8,
+            10
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": [
+            12
+          ]
+        },
+        {
+          "input": [
+            -6,
+            8,
+            11
+          ],
+          "expected": [
+            13
+          ],
+          "prediction": [
+            13
+          ]
+        },
+        {
+          "input": [
+            -6,
+            9,
+            8
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": [
+            11
+          ]
+        },
+        {
+          "input": [
+            -6,
+            9,
+            9
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": [
+            12
+          ]
+        },
+        {
+          "input": [
+            -6,
+            9,
+            10
+          ],
+          "expected": [
+            13
+          ],
+          "prediction": [
+            13
+          ]
+        },
+        {
+          "input": [
+            -6,
+            9,
+            11
+          ],
+          "expected": [
+            14
+          ],
+          "prediction": [
+            14
+          ]
+        },
+        {
+          "input": [
+            -6,
+            10,
+            8
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": [
+            12
+          ]
+        },
+        {
+          "input": [
+            -6,
+            10,
+            9
+          ],
+          "expected": [
+            13
+          ],
+          "prediction": [
+            13
+          ]
+        },
+        {
+          "input": [
+            -6,
+            10,
+            10
+          ],
+          "expected": [
+            14
+          ],
+          "prediction": [
+            14
+          ]
+        },
+        {
+          "input": [
+            -6,
+            10,
+            11
+          ],
+          "expected": [
+            15
+          ],
+          "prediction": [
+            15
+          ]
+        }
+      ],
+      "contradiction_control": {
+        "key": "source",
+        "prediction": [
+          6
+        ],
+        "observed": [
+          999
+        ],
+        "consistent": false,
+        "withdrawn": [
+          "source",
+          "target"
+        ]
+      },
+      "after_withdrawal": null
+    },
+    {
+      "seed": 88,
+      "reuse": false,
+      "source": {
+        "key": "source",
+        "promoted": true,
+        "reason": "validated",
+        "candidate": {
+          "input_types": [
+            "int",
+            "int"
+          ],
+          "output_types": [
+            "int"
+          ],
+          "tree": [
+            "if",
+            [
+              "le",
+              [
+                "arg",
+                1
+              ],
+              [
+                "arg",
+                0
+              ]
+            ],
+            [
+              "leaf",
+              [
+                [
+                  "add",
+                  [
+                    "arg",
+                    0
+                  ],
+                  [
+                    "arg",
+                    1
+                  ]
+                ]
+              ]
+            ],
+            [
+              "leaf",
+              [
+                [
+                  "mul",
+                  [
+                    "arg",
+                    0
+                  ],
+                  [
+                    "arg",
+                    1
+                  ]
+                ]
+              ]
+            ]
+          ],
+          "cost": 11,
+          "dependencies": [],
+          "generation": 1
+        },
+        "alternatives": 36,
+        "search": {
+          "expression_attempts": 6000,
+          "predicate_attempts": 3159,
+          "distinct_expressions": 2091,
+          "distinct_predicates": 405,
+          "call_productions": 0,
+          "binding_attempts": 0,
+          "max_nodes": 5,
+          "bank_rounds": [
+            {
+              "expression_attempts": 6000,
+              "predicate_attempts": 3159,
+              "distinct_expressions": 2091,
+              "distinct_predicates": 405,
+              "call_productions": 0,
+              "binding_attempts": 0,
+              "max_nodes": 5
+            }
+          ],
+          "total_expression_attempts": 6000,
+          "total_predicate_attempts": 3159,
+          "tree_subproblems": 590,
+          "depth": 2,
+          "beam": 12
+        },
+        "queries": [
+          {
+            "input": [
+              3,
+              4
+            ],
+            "score": [
+              832,
+              1
+            ],
+            "hypotheses": 36,
+            "candidate_set_digest": "a18eca2ffe85787ecb746ef07cf21a717df8c4acf056a06b4030e5fcfee4202d",
+            "label": [
+              12
+            ]
+          },
+          {
+            "input": [
+              -3,
+              -3
+            ],
+            "score": [
+              640,
+              1
+            ],
+            "hypotheses": 36,
+            "candidate_set_digest": "f61b87c9baf035ea66e26964cb20bf112817592997ebf0236b1273d13aef187c",
+            "label": [
+              -6
+            ]
+          },
+          {
+            "input": [
+              5,
+              3
+            ],
+            "score": [
+              700,
+              1
+            ],
+            "hypotheses": 36,
+            "candidate_set_digest": "521b720241fbd60c075c3f0bc4e3a2d0cfde7ef5f77f8e00b70900a587b56d4f",
+            "label": [
+              8
+            ]
+          }
+        ],
+        "audits": [
+          {
+            "input": [
+              2,
+              -1
+            ],
+            "prediction": [
+              1
+            ],
+            "votes": {
+              "a": [
+                1
+              ],
+              "b": [
+                1
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              1,
+              -3
+            ],
+            "prediction": [
+              -2
+            ],
+            "votes": {
+              "a": [
+                -2
+              ],
+              "b": [
+                -2
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              -1,
+              -2
+            ],
+            "prediction": [
+              -3
+            ],
+            "votes": {
+              "a": [
+                -3
+              ],
+              "b": [
+                -3
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              5,
+              4
+            ],
+            "prediction": [
+              9
+            ],
+            "votes": {
+              "a": [
+                9
+              ],
+              "b": [
+                9
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              0,
+              1
+            ],
+            "prediction": [
+              0
+            ],
+            "votes": {
+              "a": [
+                0
+              ],
+              "b": [
+                0
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              2,
+              5
+            ],
+            "prediction": [
+              10
+            ],
+            "votes": {
+              "a": [
+                10
+              ],
+              "b": [
+                10
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              5,
+              1
+            ],
+            "prediction": [
+              6
+            ],
+            "votes": {
+              "a": [
+                6
+              ],
+              "b": [
+                6
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              2,
+              0
+            ],
+            "prediction": [
+              2
+            ],
+            "votes": {
+              "a": [
+                2
+              ],
+              "b": [
+                2
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              3,
+              -1
+            ],
+            "prediction": [
+              2
+            ],
+            "votes": {
+              "a": [
+                2
+              ],
+              "b": [
+                2
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              5,
+              5
+            ],
+            "prediction": [
+              10
+            ],
+            "votes": {
+              "a": [
+                10
+              ],
+              "b": [
+                10
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              -2,
+              5
+            ],
+            "prediction": [
+              -10
+            ],
+            "votes": {
+              "a": [
+                -10
+              ],
+              "b": [
+                -10
+              ]
+            },
+            "accepted": true
+          },
+          {
+            "input": [
+              -1,
+              -1
+            ],
+            "prediction": [
+              -2
+            ],
+            "votes": {
+              "a": [
+                -2
+              ],
+              "b": [
+                -2
+              ]
+            },
+            "accepted": true
+          }
+        ],
+        "actual_independence_verified": false,
+        "request": null,
+        "representation_id": "6c1e04790af9d4befea11c367882bd3d626c7e67fa82f973549b1a1451797c9c"
+      },
+      "source_held": {
+        "correct": 72,
+        "wrong": 0,
+        "abstained": 0,
+        "held": [
+          {
+            "input": [
+              -12,
+              8
+            ],
+            "expected": [
+              -96
+            ],
+            "prediction": [
+              -96
+            ]
+          },
+          {
+            "input": [
+              -12,
+              9
+            ],
+            "expected": [
+              -108
+            ],
+            "prediction": [
+              -108
+            ]
+          },
+          {
+            "input": [
+              -12,
+              10
+            ],
+            "expected": [
+              -120
+            ],
+            "prediction": [
+              -120
+            ]
+          },
+          {
+            "input": [
+              -12,
+              11
+            ],
+            "expected": [
+              -132
+            ],
+            "prediction": [
+              -132
+            ]
+          },
+          {
+            "input": [
+              -12,
+              12
+            ],
+            "expected": [
+              -144
+            ],
+            "prediction": [
+              -144
+            ]
+          },
+          {
+            "input": [
+              -12,
+              13
+            ],
+            "expected": [
+              -156
+            ],
+            "prediction": [
+              -156
+            ]
+          },
+          {
+            "input": [
+              -11,
+              8
+            ],
+            "expected": [
+              -88
+            ],
+            "prediction": [
+              -88
+            ]
+          },
+          {
+            "input": [
+              -11,
+              9
+            ],
+            "expected": [
+              -99
+            ],
+            "prediction": [
+              -99
+            ]
+          },
+          {
+            "input": [
+              -11,
+              10
+            ],
+            "expected": [
+              -110
+            ],
+            "prediction": [
+              -110
+            ]
+          },
+          {
+            "input": [
+              -11,
+              11
+            ],
+            "expected": [
+              -121
+            ],
+            "prediction": [
+              -121
+            ]
+          },
+          {
+            "input": [
+              -11,
+              12
+            ],
+            "expected": [
+              -132
+            ],
+            "prediction": [
+              -132
+            ]
+          },
+          {
+            "input": [
+              -11,
+              13
+            ],
+            "expected": [
+              -143
+            ],
+            "prediction": [
+              -143
+            ]
+          },
+          {
+            "input": [
+              -10,
+              8
+            ],
+            "expected": [
+              -80
+            ],
+            "prediction": [
+              -80
+            ]
+          },
+          {
+            "input": [
+              -10,
+              9
+            ],
+            "expected": [
+              -90
+            ],
+            "prediction": [
+              -90
+            ]
+          },
+          {
+            "input": [
+              -10,
+              10
+            ],
+            "expected": [
+              -100
+            ],
+            "prediction": [
+              -100
+            ]
+          },
+          {
+            "input": [
+              -10,
+              11
+            ],
+            "expected": [
+              -110
+            ],
+            "prediction": [
+              -110
+            ]
+          },
+          {
+            "input": [
+              -10,
+              12
+            ],
+            "expected": [
+              -120
+            ],
+            "prediction": [
+              -120
+            ]
+          },
+          {
+            "input": [
+              -10,
+              13
+            ],
+            "expected": [
+              -130
+            ],
+            "prediction": [
+              -130
+            ]
+          },
+          {
+            "input": [
+              -9,
+              8
+            ],
+            "expected": [
+              -72
+            ],
+            "prediction": [
+              -72
+            ]
+          },
+          {
+            "input": [
+              -9,
+              9
+            ],
+            "expected": [
+              -81
+            ],
+            "prediction": [
+              -81
+            ]
+          },
+          {
+            "input": [
+              -9,
+              10
+            ],
+            "expected": [
+              -90
+            ],
+            "prediction": [
+              -90
+            ]
+          },
+          {
+            "input": [
+              -9,
+              11
+            ],
+            "expected": [
+              -99
+            ],
+            "prediction": [
+              -99
+            ]
+          },
+          {
+            "input": [
+              -9,
+              12
+            ],
+            "expected": [
+              -108
+            ],
+            "prediction": [
+              -108
+            ]
+          },
+          {
+            "input": [
+              -9,
+              13
+            ],
+            "expected": [
+              -117
+            ],
+            "prediction": [
+              -117
+            ]
+          },
+          {
+            "input": [
+              -8,
+              8
+            ],
+            "expected": [
+              -64
+            ],
+            "prediction": [
+              -64
+            ]
+          },
+          {
+            "input": [
+              -8,
+              9
+            ],
+            "expected": [
+              -72
+            ],
+            "prediction": [
+              -72
+            ]
+          },
+          {
+            "input": [
+              -8,
+              10
+            ],
+            "expected": [
+              -80
+            ],
+            "prediction": [
+              -80
+            ]
+          },
+          {
+            "input": [
+              -8,
+              11
+            ],
+            "expected": [
+              -88
+            ],
+            "prediction": [
+              -88
+            ]
+          },
+          {
+            "input": [
+              -8,
+              12
+            ],
+            "expected": [
+              -96
+            ],
+            "prediction": [
+              -96
+            ]
+          },
+          {
+            "input": [
+              -8,
+              13
+            ],
+            "expected": [
+              -104
+            ],
+            "prediction": [
+              -104
+            ]
+          },
+          {
+            "input": [
+              -7,
+              8
+            ],
+            "expected": [
+              -56
+            ],
+            "prediction": [
+              -56
+            ]
+          },
+          {
+            "input": [
+              -7,
+              9
+            ],
+            "expected": [
+              -63
+            ],
+            "prediction": [
+              -63
+            ]
+          },
+          {
+            "input": [
+              -7,
+              10
+            ],
+            "expected": [
+              -70
+            ],
+            "prediction": [
+              -70
+            ]
+          },
+          {
+            "input": [
+              -7,
+              11
+            ],
+            "expected": [
+              -77
+            ],
+            "prediction": [
+              -77
+            ]
+          },
+          {
+            "input": [
+              -7,
+              12
+            ],
+            "expected": [
+              -84
+            ],
+            "prediction": [
+              -84
+            ]
+          },
+          {
+            "input": [
+              -7,
+              13
+            ],
+            "expected": [
+              -91
+            ],
+            "prediction": [
+              -91
+            ]
+          },
+          {
+            "input": [
+              8,
+              -12
+            ],
+            "expected": [
+              -4
+            ],
+            "prediction": [
+              -4
+            ]
+          },
+          {
+            "input": [
+              8,
+              -11
+            ],
+            "expected": [
+              -3
+            ],
+            "prediction": [
+              -3
+            ]
+          },
+          {
+            "input": [
+              8,
+              -10
+            ],
+            "expected": [
+              -2
+            ],
+            "prediction": [
+              -2
+            ]
+          },
+          {
+            "input": [
+              8,
+              -9
+            ],
+            "expected": [
+              -1
+            ],
+            "prediction": [
+              -1
+            ]
+          },
+          {
+            "input": [
+              8,
+              -8
+            ],
+            "expected": [
+              0
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "input": [
+              8,
+              -7
+            ],
+            "expected": [
+              1
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "input": [
+              9,
+              -12
+            ],
+            "expected": [
+              -3
+            ],
+            "prediction": [
+              -3
+            ]
+          },
+          {
+            "input": [
+              9,
+              -11
+            ],
+            "expected": [
+              -2
+            ],
+            "prediction": [
+              -2
+            ]
+          },
+          {
+            "input": [
+              9,
+              -10
+            ],
+            "expected": [
+              -1
+            ],
+            "prediction": [
+              -1
+            ]
+          },
+          {
+            "input": [
+              9,
+              -9
+            ],
+            "expected": [
+              0
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "input": [
+              9,
+              -8
+            ],
+            "expected": [
+              1
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "input": [
+              9,
+              -7
+            ],
+            "expected": [
+              2
+            ],
+            "prediction": [
+              2
+            ]
+          },
+          {
+            "input": [
+              10,
+              -12
+            ],
+            "expected": [
+              -2
+            ],
+            "prediction": [
+              -2
+            ]
+          },
+          {
+            "input": [
+              10,
+              -11
+            ],
+            "expected": [
+              -1
+            ],
+            "prediction": [
+              -1
+            ]
+          },
+          {
+            "input": [
+              10,
+              -10
+            ],
+            "expected": [
+              0
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "input": [
+              10,
+              -9
+            ],
+            "expected": [
+              1
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "input": [
+              10,
+              -8
+            ],
+            "expected": [
+              2
+            ],
+            "prediction": [
+              2
+            ]
+          },
+          {
+            "input": [
+              10,
+              -7
+            ],
+            "expected": [
+              3
+            ],
+            "prediction": [
+              3
+            ]
+          },
+          {
+            "input": [
+              11,
+              -12
+            ],
+            "expected": [
+              -1
+            ],
+            "prediction": [
+              -1
+            ]
+          },
+          {
+            "input": [
+              11,
+              -11
+            ],
+            "expected": [
+              0
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "input": [
+              11,
+              -10
+            ],
+            "expected": [
+              1
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "input": [
+              11,
+              -9
+            ],
+            "expected": [
+              2
+            ],
+            "prediction": [
+              2
+            ]
+          },
+          {
+            "input": [
+              11,
+              -8
+            ],
+            "expected": [
+              3
+            ],
+            "prediction": [
+              3
+            ]
+          },
+          {
+            "input": [
+              11,
+              -7
+            ],
+            "expected": [
+              4
+            ],
+            "prediction": [
+              4
+            ]
+          },
+          {
+            "input": [
+              12,
+              -12
+            ],
+            "expected": [
+              0
+            ],
+            "prediction": [
+              0
+            ]
+          },
+          {
+            "input": [
+              12,
+              -11
+            ],
+            "expected": [
+              1
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "input": [
+              12,
+              -10
+            ],
+            "expected": [
+              2
+            ],
+            "prediction": [
+              2
+            ]
+          },
+          {
+            "input": [
+              12,
+              -9
+            ],
+            "expected": [
+              3
+            ],
+            "prediction": [
+              3
+            ]
+          },
+          {
+            "input": [
+              12,
+              -8
+            ],
+            "expected": [
+              4
+            ],
+            "prediction": [
+              4
+            ]
+          },
+          {
+            "input": [
+              12,
+              -7
+            ],
+            "expected": [
+              5
+            ],
+            "prediction": [
+              5
+            ]
+          },
+          {
+            "input": [
+              13,
+              -12
+            ],
+            "expected": [
+              1
+            ],
+            "prediction": [
+              1
+            ]
+          },
+          {
+            "input": [
+              13,
+              -11
+            ],
+            "expected": [
+              2
+            ],
+            "prediction": [
+              2
+            ]
+          },
+          {
+            "input": [
+              13,
+              -10
+            ],
+            "expected": [
+              3
+            ],
+            "prediction": [
+              3
+            ]
+          },
+          {
+            "input": [
+              13,
+              -9
+            ],
+            "expected": [
+              4
+            ],
+            "prediction": [
+              4
+            ]
+          },
+          {
+            "input": [
+              13,
+              -8
+            ],
+            "expected": [
+              5
+            ],
+            "prediction": [
+              5
+            ]
+          },
+          {
+            "input": [
+              13,
+              -7
+            ],
+            "expected": [
+              6
+            ],
+            "prediction": [
+              6
+            ]
+          }
+        ]
+      },
+      "report": {
+        "key": "target",
+        "promoted": false,
+        "reason": "representation_search_gap",
+        "candidate": null,
+        "alternatives": 0,
+        "search": {
+          "expression_attempts": 2000,
+          "predicate_attempts": 2000,
+          "distinct_expressions": 760,
+          "distinct_predicates": 641,
+          "call_productions": 0,
+          "binding_attempts": 0,
+          "max_nodes": 5,
+          "bank_rounds": [
+            {
+              "expression_attempts": 2000,
+              "predicate_attempts": 2000,
+              "distinct_expressions": 760,
+              "distinct_predicates": 641,
+              "call_productions": 0,
+              "binding_attempts": 0,
+              "max_nodes": 5
+            }
+          ],
+          "total_expression_attempts": 2000,
+          "total_predicate_attempts": 2000,
+          "tree_subproblems": 765,
+          "depth": 2,
+          "beam": 12
+        },
+        "queries": [
+          {
+            "input": [
+              3,
+              -5,
+              -3
+            ],
+            "score": [
+              0,
+              2
+            ],
+            "hypotheses": 0,
+            "candidate_set_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "label": [
+              -14
+            ]
+          },
+          {
+            "input": [
+              4,
+              1,
+              -4
+            ],
+            "score": [
+              0,
+              2
+            ],
+            "hypotheses": 0,
+            "candidate_set_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "label": [
+              -15
+            ]
+          }
+        ],
+        "audits": [],
+        "actual_independence_verified": false,
+        "request": {
+          "kind": "fresh_evidence_or_larger_representation_search"
+        },
+        "representation_id": null
+      },
+      "correct": 0,
+      "wrong": 0,
+      "abstained": 64,
+      "held": [
+        {
+          "input": [
+            -9,
+            7,
+            8
+          ],
+          "expected": [
+            6
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            7,
+            9
+          ],
+          "expected": [
+            7
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            7,
+            10
+          ],
+          "expected": [
+            8
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            7,
+            11
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            8,
+            8
+          ],
+          "expected": [
+            7
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            8,
+            9
+          ],
+          "expected": [
+            8
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            8,
+            10
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            8,
+            11
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            9,
+            8
+          ],
+          "expected": [
+            8
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            9,
+            9
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            9,
+            10
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            9,
+            11
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            10,
+            8
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            10,
+            9
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            10,
+            10
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -9,
+            10,
+            11
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            7,
+            8
+          ],
+          "expected": [
+            7
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            7,
+            9
+          ],
+          "expected": [
+            8
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            7,
+            10
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            7,
+            11
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            8,
+            8
+          ],
+          "expected": [
+            8
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            8,
+            9
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            8,
+            10
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            8,
+            11
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            9,
+            8
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            9,
+            9
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            9,
+            10
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            9,
+            11
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            10,
+            8
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            10,
+            9
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            10,
+            10
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -8,
+            10,
+            11
+          ],
+          "expected": [
+            13
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            7,
+            8
+          ],
+          "expected": [
+            8
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            7,
+            9
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            7,
+            10
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            7,
+            11
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            8,
+            8
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            8,
+            9
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            8,
+            10
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            8,
+            11
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            9,
+            8
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            9,
+            9
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            9,
+            10
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            9,
+            11
+          ],
+          "expected": [
+            13
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            10,
+            8
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            10,
+            9
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            10,
+            10
+          ],
+          "expected": [
+            13
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -7,
+            10,
+            11
+          ],
+          "expected": [
+            14
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            7,
+            8
+          ],
+          "expected": [
+            9
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            7,
+            9
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            7,
+            10
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            7,
+            11
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            8,
+            8
+          ],
+          "expected": [
+            10
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            8,
+            9
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            8,
+            10
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            8,
+            11
+          ],
+          "expected": [
+            13
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            9,
+            8
+          ],
+          "expected": [
+            11
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            9,
+            9
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            9,
+            10
+          ],
+          "expected": [
+            13
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            9,
+            11
+          ],
+          "expected": [
+            14
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            10,
+            8
+          ],
+          "expected": [
+            12
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            10,
+            9
+          ],
+          "expected": [
+            13
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            10,
+            10
+          ],
+          "expected": [
+            14
+          ],
+          "prediction": null
+        },
+        {
+          "input": [
+            -6,
+            10,
+            11
+          ],
+          "expected": [
+            15
+          ],
+          "prediction": null
+        }
+      ]
+    }
+  ],
+  "claim": "authored diagnostics; reused coupled test distribution is development evidence; simulated audit source independence; final labels not supplied to learner; same label budget does not imply equal compute"
+}

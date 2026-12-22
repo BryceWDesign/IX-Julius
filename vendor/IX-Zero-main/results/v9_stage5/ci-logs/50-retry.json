@@ -1,0 +1,1 @@
+{"command": "python tools/verify_reflective_v9.py .ixzero-stage1-ci.json", "exit": 0, "seconds": 6.501, "retry": "after producer finished"}

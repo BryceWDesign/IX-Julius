@@ -1,0 +1,36 @@
+{
+  "composed": {
+    "total": 267,
+    "correct": 267,
+    "incorrect": 0,
+    "abstained": 0
+  },
+  "no_composition": {
+    "total": 267,
+    "correct": 9,
+    "incorrect": 0,
+    "abstained": 258
+  },
+  "exact_name_baseline": {
+    "total": 267,
+    "correct": 0,
+    "incorrect": 0,
+    "abstained": 267
+  },
+  "unsupported_total": 147,
+  "unsupported_abstained": 147,
+  "scalar": {
+    "total": 40,
+    "correct": 40,
+    "incorrect": 0,
+    "abstained": 0
+  },
+  "relational": {
+    "total": 22,
+    "correct": 22,
+    "incorrect": 0,
+    "abstained": 0
+  },
+  "hidden_errors": 2,
+  "quarantined": 2
+}

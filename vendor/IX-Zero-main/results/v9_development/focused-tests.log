@@ -1,0 +1,21 @@
+test_audit_fresh_and_not_posthoc_success (test_cognitive_v9.CognitiveV9Tests.test_audit_fresh_and_not_posthoc_success) ... ok
+test_calibrated_contradiction_quarantine_then_explicit_epoch (test_cognitive_v9.CognitiveV9Tests.test_calibrated_contradiction_quarantine_then_explicit_epoch) ... ok
+test_confirmed_audit_and_reference_revalidation (test_cognitive_v9.CognitiveV9Tests.test_confirmed_audit_and_reference_revalidation) ... ok
+test_distinguishing_observation_filters_without_pruning (test_cognitive_v9.CognitiveV9Tests.test_distinguishing_observation_filters_without_pruning) ... ok
+test_duplicate_untrusted_measurements_never_authorize (test_cognitive_v9.CognitiveV9Tests.test_duplicate_untrusted_measurements_never_authorize) ... ok
+test_memory_local_invalidation_preserves_bytes (test_cognitive_v9.CognitiveV9Tests.test_memory_local_invalidation_preserves_bytes) ... ok
+test_method_selection_accounts_training_and_is_not_invention (test_cognitive_v9.CognitiveV9Tests.test_method_selection_accounts_training_and_is_not_invention) ... ok
+test_no_silent_scope_expansion (test_cognitive_v9.CognitiveV9Tests.test_no_silent_scope_expansion) ... ok
+test_reconstruction_revalidates_prior_evidence (test_cognitive_v9.CognitiveV9Tests.test_reconstruction_revalidates_prior_evidence) ... ok
+test_reference_proposal_not_observation (test_cognitive_v9.CognitiveV9Tests.test_reference_proposal_not_observation) ... ok
+test_retrieval_revalidates_and_rejects_stale_proposals (test_cognitive_v9.CognitiveV9Tests.test_retrieval_revalidates_and_rejects_stale_proposals) ... ok
+test_scheduler_has_only_explicit_grants (test_cognitive_v9.CognitiveV9Tests.test_scheduler_has_only_explicit_grants) ... ok
+test_snapshot_denial_and_audit (test_cognitive_v9.CognitiveV9Tests.test_snapshot_denial_and_audit) ... ok
+test_snapshot_roundtrip_and_receipt_tamper (test_cognitive_v9.CognitiveV9Tests.test_snapshot_roundtrip_and_receipt_tamper) ... ok
+test_term_and_archive_bounds (test_cognitive_v9.CognitiveV9Tests.test_term_and_archive_bounds) ... ok
+test_unsearched_not_refuted (test_cognitive_v9.CognitiveV9Tests.test_unsearched_not_refuted) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 1.150s
+
+OK

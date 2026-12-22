@@ -1,0 +1,1 @@
+{"command": "python -m ix_zero.completion_experiment --trials 2 --seed 271100 --check", "exit": 0, "seconds": 5.339}

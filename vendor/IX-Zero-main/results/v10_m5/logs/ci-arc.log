@@ -1,0 +1,98 @@
+{
+  "native": {
+    "tasks": 8,
+    "score": {
+      "correct": 0,
+      "wrong": 0,
+      "withheld": 8,
+      "exact_task": 0
+    },
+    "work": {
+      "relational_candidates": 646,
+      "calls": 8
+    }
+  },
+  "fixed": {
+    "tasks": 8,
+    "score": {
+      "correct": 0,
+      "wrong": 0,
+      "withheld": 8,
+      "exact_task": 0
+    },
+    "work": {
+      "candidates": 64,
+      "examples": 248,
+      "instructions": 217,
+      "input_cells": 43274,
+      "mapping_cells": 0,
+      "ranking_rows": 0,
+      "relational_candidates": 4772,
+      "calls": 64
+    }
+  },
+  "geometry": {
+    "tasks": 8,
+    "score": {
+      "correct": 0,
+      "wrong": 0,
+      "withheld": 8,
+      "exact_task": 0
+    },
+    "work": {
+      "candidates": 64,
+      "examples": 248,
+      "instructions": 217,
+      "input_cells": 43274,
+      "mapping_cells": 0,
+      "ranking_rows": 144,
+      "relational_candidates": 3548,
+      "calls": 64
+    }
+  },
+  "learned": {
+    "tasks": 8,
+    "score": {
+      "correct": 0,
+      "wrong": 0,
+      "withheld": 8,
+      "exact_task": 0
+    },
+    "work": {
+      "candidates": 64,
+      "examples": 248,
+      "instructions": 220,
+      "input_cells": 44474,
+      "mapping_cells": 0,
+      "ranking_rows": 152,
+      "relational_candidates": 4376,
+      "calls": 61
+    }
+  },
+  "learned_without_library": {
+    "tasks": 8,
+    "score": {
+      "correct": 0,
+      "wrong": 0,
+      "withheld": 8,
+      "exact_task": 0
+    },
+    "work": {
+      "candidates": 64,
+      "examples": 248,
+      "instructions": 217,
+      "input_cells": 43274,
+      "mapping_cells": 0,
+      "ranking_rows": 144,
+      "relational_candidates": 4240,
+      "calls": 60
+    }
+  }
+}
+digest 94defba77e4cb32f6165454a8e77989f998d57b1a83d4346d015b4424bdc786d
+Verified relational arm fixed 8 tasks
+Verified relational arm geometry 8 tasks
+Verified relational arm learned 8 tasks
+Verified relational arm learned_without_library 8 tasks
+Verified relational arm native 8 tasks
+Verified 257 actual relational calls and 40 target forecasts across 5 arms.

@@ -1,0 +1,164 @@
+{
+  "trials": 2,
+  "method": {
+    "authority": false,
+    "expressions": 1504,
+    "source_groups": 4,
+    "source_measurements": 32,
+    "term": [
+      "feature",
+      0
+    ],
+    "training_node_evaluations": 236288,
+    "training_regret": 0
+  },
+  "totals": [
+    {
+      "arm": "cold_fixed",
+      "view": "before_relation",
+      "correct": 2,
+      "wrong": 2,
+      "withheld": 40
+    },
+    {
+      "arm": "cold_fixed",
+      "view": "embodiment",
+      "correct": 1,
+      "wrong": 7,
+      "withheld": 36
+    },
+    {
+      "arm": "cold_fixed",
+      "view": "integrated",
+      "correct": 4,
+      "wrong": 4,
+      "withheld": 36
+    },
+    {
+      "arm": "cold_fixed",
+      "view": "memory_candidate_bank",
+      "correct": 27,
+      "wrong": 2,
+      "withheld": 15
+    },
+    {
+      "arm": "cold_fixed",
+      "view": "organization",
+      "correct": 0,
+      "wrong": 8,
+      "withheld": 36
+    },
+    {
+      "arm": "cold_fixed",
+      "view": "reflection",
+      "correct": 27,
+      "wrong": 2,
+      "withheld": 15
+    },
+    {
+      "arm": "cold_fixed",
+      "view": "strict_agreement",
+      "correct": 0,
+      "wrong": 0,
+      "withheld": 44
+    },
+    {
+      "arm": "recall_acquired",
+      "view": "before_relation",
+      "correct": 2,
+      "wrong": 2,
+      "withheld": 40
+    },
+    {
+      "arm": "recall_acquired",
+      "view": "embodiment",
+      "correct": 1,
+      "wrong": 7,
+      "withheld": 36
+    },
+    {
+      "arm": "recall_acquired",
+      "view": "integrated",
+      "correct": 4,
+      "wrong": 4,
+      "withheld": 36
+    },
+    {
+      "arm": "recall_acquired",
+      "view": "memory_candidate_bank",
+      "correct": 27,
+      "wrong": 2,
+      "withheld": 15
+    },
+    {
+      "arm": "recall_acquired",
+      "view": "organization",
+      "correct": 0,
+      "wrong": 8,
+      "withheld": 36
+    },
+    {
+      "arm": "recall_acquired",
+      "view": "reflection",
+      "correct": 27,
+      "wrong": 2,
+      "withheld": 15
+    },
+    {
+      "arm": "recall_acquired",
+      "view": "strict_agreement",
+      "correct": 0,
+      "wrong": 0,
+      "withheld": 44
+    },
+    {
+      "arm": "recall_fixed",
+      "view": "before_relation",
+      "correct": 2,
+      "wrong": 2,
+      "withheld": 40
+    },
+    {
+      "arm": "recall_fixed",
+      "view": "embodiment",
+      "correct": 1,
+      "wrong": 7,
+      "withheld": 36
+    },
+    {
+      "arm": "recall_fixed",
+      "view": "integrated",
+      "correct": 4,
+      "wrong": 4,
+      "withheld": 36
+    },
+    {
+      "arm": "recall_fixed",
+      "view": "memory_candidate_bank",
+      "correct": 27,
+      "wrong": 2,
+      "withheld": 15
+    },
+    {
+      "arm": "recall_fixed",
+      "view": "organization",
+      "correct": 0,
+      "wrong": 8,
+      "withheld": 36
+    },
+    {
+      "arm": "recall_fixed",
+      "view": "reflection",
+      "correct": 27,
+      "wrong": 2,
+      "withheld": 15
+    },
+    {
+      "arm": "recall_fixed",
+      "view": "strict_agreement",
+      "correct": 0,
+      "wrong": 0,
+      "withheld": 44
+    }
+  ]
+}

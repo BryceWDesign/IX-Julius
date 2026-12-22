@@ -1,0 +1,1 @@
+{"command": "python tools/reconstruct_v7.py --verify", "exit": 0, "seconds": 28.72}

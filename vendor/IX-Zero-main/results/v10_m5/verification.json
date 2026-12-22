@@ -1,0 +1,26 @@
+{
+  "arc_full_audit": {
+    "calls": 12878,
+    "exit_code": 0,
+    "forecasts": 2095
+  },
+  "full_unit_tests": {
+    "count": 733,
+    "exit_code": 0
+  },
+  "hosted_ci": "not run",
+  "independent_blind_task_families": "not available; scientific acceptance gate unmet",
+  "inherited_non_unit_test_matrix": "not rerun in full",
+  "lifecycle_independent_audit_and_replay": {
+    "exit_code": 0
+  },
+  "neural_parent_audit": {
+    "exit_code": 0
+  },
+  "new_ci_smokes": "passed locally; logs included",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "preflight": "source edited during frozen-hash-sensitive test; final frozen-source rerun passed; failed log preserved",
+  "python": "3.13.5",
+  "torch": "2.10.0+cpu"
+}

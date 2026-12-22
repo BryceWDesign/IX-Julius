@@ -1,0 +1,15 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing /mnt/data/v6final/IX-Zero-v6.0.0
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: ix-zero
+  Building wheel for ix-zero (pyproject.toml): started
+  Building wheel for ix-zero (pyproject.toml): finished with status 'done'
+  Created wheel for ix-zero: filename=ix_zero-6.0.0-py3-none-any.whl size=363190 sha256=d80e6917c63220a315de320ec3facdb5307afdde3c54a1ffd6d283f8e0821fff
+  Stored in directory: /tmp/pip-ephem-wheel-cache-crqx14sh/wheels/b2/45/f8/1277f3f8c8eeeabba65f7db6bb35d8074ffdc0f3d46959a0c2
+Successfully built ix-zero
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing /tmp/zero-final-wheel/ix_zero-6.0.0-py3-none-any.whl
+Installing collected packages: ix-zero
+Successfully installed ix-zero-6.0.0
+installed package 6.0.0 /tmp/zero-final-install/ix_zero/__init__.py structural commands available

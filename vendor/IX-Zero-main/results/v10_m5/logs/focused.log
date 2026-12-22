@@ -1,0 +1,20 @@
+test_anchor (test_lifecycle_v10.LifecycleTests.test_anchor) ... ok
+test_balloons (test_lifecycle_v10.LifecycleTests.test_balloons) ... ok
+test_denial (test_lifecycle_v10.LifecycleTests.test_denial) ... ok
+test_dynamic_scope (test_lifecycle_v10.LifecycleTests.test_dynamic_scope) ... ok
+test_episode_reuse (test_lifecycle_v10.LifecycleTests.test_episode_reuse) ... ok
+test_event_chain (test_lifecycle_v10.LifecycleTests.test_event_chain) ... ok
+test_grid_observed (test_lifecycle_v10.LifecycleTests.test_grid_observed) ... ok
+test_missing_anchor (test_lifecycle_v10.LifecycleTests.test_missing_anchor) ... ok
+test_monitor_quarantine (test_lifecycle_v10.LifecycleTests.test_monitor_quarantine) ... ok
+test_pair_uses_anchor (test_lifecycle_v10.LifecycleTests.test_pair_uses_anchor) ... ok
+test_repair (test_lifecycle_v10.LifecycleTests.test_repair) ... ok
+test_reused_repair_evidence (test_lifecycle_v10.LifecycleTests.test_reused_repair_evidence) ... ok
+test_snapshot_detached (test_lifecycle_v10.LifecycleTests.test_snapshot_detached) ... ok
+test_target_reference_denied (test_lifecycle_v10.LifecycleTests.test_target_reference_denied) ... ok
+test_unseen_task_withholds (test_lifecycle_v10.LifecycleTests.test_unseen_task_withholds) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.386s
+
+OK

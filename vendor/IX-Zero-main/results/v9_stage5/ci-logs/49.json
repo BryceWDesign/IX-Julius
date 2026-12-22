@@ -1,0 +1,1 @@
+{"command": "python -m ix_zero.reflective_experiment --trials 1 --check --out .ixzero-stage1-ci.json", "exit": 0, "seconds": 9.847}

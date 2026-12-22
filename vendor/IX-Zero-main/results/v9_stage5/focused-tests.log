@@ -1,0 +1,22 @@
+test_bounds_and_source (test_integrated_v9.IntegratedTests.test_bounds_and_source) ... ok
+test_changed_context_quarantines_source (test_integrated_v9.IntegratedTests.test_changed_context_quarantines_source) ... ok
+test_contradictory_relation_refutes_and_withholds (test_integrated_v9.IntegratedTests.test_contradictory_relation_refutes_and_withholds) ... ok
+test_declared_scope_and_permission (test_integrated_v9.IntegratedTests.test_declared_scope_and_permission) ... ok
+test_exact_countermodel_envelope (test_integrated_v9.IntegratedTests.test_exact_countermodel_envelope) ... ok
+test_incomplete_representation_blocks_claims (test_integrated_v9.IntegratedTests.test_incomplete_representation_blocks_claims) ... ok
+test_measured_point_support_is_entailed (test_integrated_v9.IntegratedTests.test_measured_point_support_is_entailed) ... ok
+test_outside_language_not_a_proof_of_truth (test_integrated_v9.IntegratedTests.test_outside_language_not_a_proof_of_truth) ... ok
+test_pending_and_denial (test_integrated_v9.IntegratedTests.test_pending_and_denial) ... ok
+test_raw_vector_lineage_and_no_synthetic_labels (test_integrated_v9.IntegratedTests.test_raw_vector_lineage_and_no_synthetic_labels) ... ok
+test_reflective_proposal_does_not_skip_audit (test_integrated_v9.IntegratedTests.test_reflective_proposal_does_not_skip_audit) ... ok
+test_relation_denial_keeps_hypotheses (test_integrated_v9.IntegratedTests.test_relation_denial_keeps_hypotheses) ... ok
+test_relation_is_real_and_filters_union (test_integrated_v9.IntegratedTests.test_relation_is_real_and_filters_union) ... ok
+test_source_recall_and_archive (test_integrated_v9.IntegratedTests.test_source_recall_and_archive) ... ok
+test_stage_order (test_integrated_v9.IntegratedTests.test_stage_order) ... ok
+test_uncalibrated_no_authority (test_integrated_v9.IntegratedTests.test_uncalibrated_no_authority) ... ok
+test_union_retains_classes_from_different_grammars (test_integrated_v9.IntegratedTests.test_union_retains_classes_from_different_grammars) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 6.694s
+
+OK

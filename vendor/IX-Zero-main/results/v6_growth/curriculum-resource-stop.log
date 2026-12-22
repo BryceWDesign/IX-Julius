@@ -1,0 +1,4 @@
+    PID STAT     ELAPSED     TIME COMMAND
+   5074 Rl         03:53 00:03:19 python tools/representation_curriculum.py --trials 3 --output results/v6_growth/curriculum.json
+
+Stopped supplemental large curriculum at resource budget; no complete result emitted, no score asserted. Primary evidence and final CI unaffected.

@@ -1,0 +1,187 @@
+[
+  {
+    "command": "python -m unittest discover -s tests -v",
+    "exit": 0,
+    "seconds": 144.816
+  },
+  {
+    "command": "python -m ix_zero.experiment --trials 2",
+    "exit": 0,
+    "seconds": 2.922
+  },
+  {
+    "command": "python -m ix_zero.validation --trials 2",
+    "exit": 0,
+    "seconds": 5.012
+  },
+  {
+    "command": "python -m ix_zero.challenges",
+    "exit": 0,
+    "seconds": 4.345
+  },
+  {
+    "command": "python -m ix_zero.discovery_experiment --trials 2",
+    "exit": 0,
+    "seconds": 3.088
+  },
+  {
+    "command": "python -m ix_zero.discovery_experiment --strict --seed 200 --trials 2",
+    "exit": 0,
+    "seconds": 2.251
+  },
+  {
+    "command": "python -m ix_zero.discovery_planning --trials 2",
+    "exit": 0,
+    "seconds": 2.672
+  },
+  {
+    "command": "python -m ix_zero.unified_experiment --trials 2",
+    "exit": 0,
+    "seconds": 2.201
+  },
+  {
+    "command": "python -m ix_zero.superiority_experiment --trials 2 --check",
+    "exit": 0,
+    "seconds": 18.857
+  },
+  {
+    "command": "python -m ix_zero.operator_experiment --trials 2 --seed 9400 --check",
+    "exit": 0,
+    "seconds": 5.331
+  },
+  {
+    "command": "python -m ix_zero.strategy_experiment --trials 1 --seed 67000 --mode exact --check",
+    "exit": 0,
+    "seconds": 10.18
+  },
+  {
+    "command": "python -m ix_zero.analogy_experiment --trials 2 --check",
+    "exit": 0,
+    "seconds": 3.928
+  },
+  {
+    "command": "python -m ix_zero.language_experiment --trials 2 --check",
+    "exit": 0,
+    "seconds": 1.744
+  },
+  {
+    "command": "python -m ix_zero.language_demo --check",
+    "exit": 0,
+    "seconds": 2.385
+  },
+  {
+    "command": "python -m ix_zero.acce_experiment --trials 2 --check",
+    "exit": 0,
+    "seconds": 1.45
+  },
+  {
+    "command": "python -m ix_zero.acce_demo --check",
+    "exit": 0,
+    "seconds": 1.24
+  },
+  {
+    "command": "python -m ix_zero.compositional_experiment --trials 2 --check",
+    "exit": 0,
+    "seconds": 2.011
+  },
+  {
+    "command": "python -m ix_zero.compositional_demo --check",
+    "exit": 0,
+    "seconds": 1.504
+  },
+  {
+    "command": "python -m ix_zero.representation_experiment --trials 2 --seed 185000 --novel --check",
+    "exit": 0,
+    "seconds": 2.787
+  },
+  {
+    "command": "python -m ix_zero.representation_demo --check",
+    "exit": 0,
+    "seconds": 1.359
+  },
+  {
+    "command": "python -m ix_zero.contextual_experiment --trials 2 --check",
+    "exit": 0,
+    "seconds": 2.941
+  },
+  {
+    "command": "python -m ix_zero.contextual_demo --check",
+    "exit": 0,
+    "seconds": 1.533
+  },
+  {
+    "command": "python -m ix_zero.developmental_experiment --trials 2 --check",
+    "exit": 0,
+    "seconds": 8.363
+  },
+  {
+    "command": "python -m ix_zero.developmental_cli --check",
+    "exit": 0,
+    "seconds": 1.183
+  },
+  {
+    "command": "python -m ix_zero.developmental_challenge --trials 2 --check",
+    "exit": 0,
+    "seconds": 5.185
+  },
+  {
+    "command": "python -m ix_zero.epistemic_experiment --trials 2 --check",
+    "exit": 0,
+    "seconds": 3.17
+  },
+  {
+    "command": "python -m ix_zero.hybrid_experiment --trials 2 --check",
+    "exit": 0,
+    "seconds": 10.169
+  },
+  {
+    "command": "python -m ix_zero.continual_experiment --trials 1 --episodes 8 --check",
+    "exit": 0,
+    "seconds": 13.986
+  },
+  {
+    "command": "python -m ix_zero.stack_experiment --trials 1 --check",
+    "exit": 0,
+    "seconds": 10.473
+  },
+  {
+    "command": "python -m ix_zero.general_experiment --trials 2 --check",
+    "exit": 0,
+    "seconds": 3.747
+  },
+  {
+    "command": "python -m ix_zero.research_experiment --trials 2 --check",
+    "exit": 0,
+    "seconds": 1.704
+  },
+  {
+    "command": "python -m ix_zero.completion_experiment --trials 2 --seed 271100 --check",
+    "exit": 0,
+    "seconds": 10.685
+  },
+  {
+    "command": "python -m ix_zero.revision_experiment --trials 2 --seed 291100 --check",
+    "exit": 0,
+    "seconds": 3.741
+  },
+  {
+    "command": "python -m ix_zero.semantic_experiment --trials 2 --seed 351200 --check",
+    "exit": 0,
+    "seconds": 4.834
+  },
+  {
+    "command": "python -m ix_zero.semantic_transfer_experiment --trials 2 --seed 361100 --check",
+    "exit": 0,
+    "seconds": 4.756
+  },
+  {
+    "command": "python -m ix_zero.inventive_experiment --trials 2 --check",
+    "exit": 0,
+    "seconds": 24.903
+  },
+  {
+    "command": "python -m ix_zero.representation_growth_experiment --mode transfer --seed 87 --trials 2 --check",
+    "exit": 0,
+    "seconds": 34.966
+  }
+]

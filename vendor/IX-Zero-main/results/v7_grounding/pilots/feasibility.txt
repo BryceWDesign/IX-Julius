@@ -1,0 +1,10 @@
+seed discovered_states queries actions correct baseline rounds
+0 7 197 1901 200 0 2
+1 7 212 1942 200 0 2
+2 7 253 2448 200 0 2
+3 7 269 2205 200 0 3
+4 7 280 2790 200 4 2
+5 7 285 2947 200 0 2
+6 7 289 2508 200 0 3
+7 7 333 2957 200 0 3
+total exact trajectories 1600 4 of 1600

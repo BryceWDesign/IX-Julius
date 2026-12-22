@@ -1,0 +1,10 @@
+WARNING: The directory '/home/oai/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+Processing /mnt/data/zero7-work/IX-Zero-main
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: ix-zero
+  Building wheel for ix-zero (pyproject.toml): started
+  Building wheel for ix-zero (pyproject.toml): finished with status 'done'
+  Created wheel for ix-zero: filename=ix_zero-7.0.0-py3-none-any.whl size=376888 sha256=aa83a1a7e002adb4847cf4b3278fdb263c3afcf989eb443cdc5ba08d1ecfb391
+  Stored in directory: /tmp/pip-ephem-wheel-cache-y0ri_4ip/wheels/69/d4/6b/e9664da8f5038dfd810e4a6a9c53459c1c06e82cb6e702db19
+Successfully built ix-zero

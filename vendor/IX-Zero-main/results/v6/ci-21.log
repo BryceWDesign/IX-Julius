@@ -1,0 +1,71 @@
+{
+  "active": {
+    "correct": 956,
+    "incorrect": 0,
+    "abstained": 4
+  },
+  "passive": {
+    "correct": 586,
+    "incorrect": 0,
+    "abstained": 374
+  },
+  "families": {
+    "operation": {
+      "active": {
+        "correct": 240,
+        "incorrect": 0,
+        "abstained": 0
+      },
+      "passive": {
+        "correct": 240,
+        "incorrect": 0,
+        "abstained": 0
+      }
+    },
+    "ordering": {
+      "active": {
+        "correct": 240,
+        "incorrect": 0,
+        "abstained": 0
+      },
+      "passive": {
+        "correct": 0,
+        "incorrect": 0,
+        "abstained": 240
+      }
+    },
+    "coordinate": {
+      "active": {
+        "correct": 236,
+        "incorrect": 0,
+        "abstained": 4
+      },
+      "passive": {
+        "correct": 116,
+        "incorrect": 0,
+        "abstained": 124
+      }
+    },
+    "isolated": {
+      "active": {
+        "correct": 240,
+        "incorrect": 0,
+        "abstained": 0
+      },
+      "passive": {
+        "correct": 230,
+        "incorrect": 0,
+        "abstained": 10
+      }
+    }
+  },
+  "initial_errors": 8,
+  "quarantined": 8,
+  "questions": 23,
+  "informative_questions": 23,
+  "negative": {
+    "correct": 0,
+    "incorrect": 0,
+    "abstained": 226
+  }
+}

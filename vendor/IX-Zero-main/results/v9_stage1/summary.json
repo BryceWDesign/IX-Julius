@@ -1,0 +1,53 @@
+{
+  "version": "9.0.0",
+  "internal_stage": 1,
+  "baseline_archive_sha256": "ecd3fa29d7ba90198feae2eae849b1e3ac930f0ae11ca4a95626e6eba06bb6bf",
+  "campaign_sha256": "0f1658e7fb38cdc602346635cf5332295006e5882c633bb4523e33ffae3f8a3c",
+  "totals": {
+    "deep/calibrated": {
+      "correct": 12,
+      "runs": 8,
+      "withheld": 4
+    },
+    "disagreement/calibrated": {
+      "correct": 12,
+      "runs": 4
+    },
+    "prior_v9/calibrated": {
+      "correct": 4,
+      "runs": 8,
+      "withheld": 12
+    },
+    "random/calibrated": {
+      "correct": 12,
+      "runs": 4
+    },
+    "reflective/duplicate": {
+      "runs": 1,
+      "withheld": 1
+    },
+    "reflective/misdeclared": {
+      "runs": 1,
+      "wrong": 1
+    },
+    "shallow/calibrated": {
+      "correct": 4,
+      "runs": 8,
+      "withheld": 12
+    }
+  },
+  "verification": {
+    "classes_or_terms": 43230,
+    "forecasts": 74,
+    "fresh_replay": "byte-identical",
+    "receipts": 334,
+    "runs": 34,
+    "term_input_evaluations": 602736
+  },
+  "test_runs": {
+    "prior": 528,
+    "new": 13,
+    "python": "3.13.5"
+  },
+  "remote_ci": "not run"
+}

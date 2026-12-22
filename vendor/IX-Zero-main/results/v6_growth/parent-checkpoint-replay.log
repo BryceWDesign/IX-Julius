@@ -1,0 +1,6 @@
+Old checkpoint schema: 5
+Old checkpoint replay: PASS
+Old event count: 1
+New representation inventory: {'models': {}, 'claim': 'evidence-gated executable representations, not unrestricted invention'}
+Migrated checkpoint replay: PASS
+Migrated event count: 1

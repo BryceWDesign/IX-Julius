@@ -1,0 +1,19 @@
+Integrated v9: 33 target episodes, 33 restored archives; training term ('feature', 0)
+recall_acquired embodiment {'correct': 1, 'wrong': 4, 'withheld': 17}
+recall_acquired organization {'correct': 0, 'wrong': 4, 'withheld': 18}
+recall_acquired reflection {'correct': 15, 'wrong': 1, 'withheld': 6}
+recall_acquired memory_candidate_bank {'correct': 15, 'wrong': 1, 'withheld': 6}
+recall_acquired strict_agreement {'correct': 0, 'wrong': 0, 'withheld': 22}
+recall_acquired integrated {'correct': 2, 'wrong': 2, 'withheld': 18}
+recall_fixed embodiment {'correct': 1, 'wrong': 4, 'withheld': 17}
+recall_fixed organization {'correct': 0, 'wrong': 4, 'withheld': 18}
+recall_fixed reflection {'correct': 15, 'wrong': 1, 'withheld': 6}
+recall_fixed memory_candidate_bank {'correct': 15, 'wrong': 1, 'withheld': 6}
+recall_fixed strict_agreement {'correct': 0, 'wrong': 0, 'withheld': 22}
+recall_fixed integrated {'correct': 2, 'wrong': 2, 'withheld': 18}
+cold_fixed embodiment {'correct': 1, 'wrong': 4, 'withheld': 17}
+cold_fixed organization {'correct': 0, 'wrong': 4, 'withheld': 18}
+cold_fixed reflection {'correct': 15, 'wrong': 1, 'withheld': 6}
+cold_fixed memory_candidate_bank {'correct': 15, 'wrong': 1, 'withheld': 6}
+cold_fixed strict_agreement {'correct': 0, 'wrong': 0, 'withheld': 22}
+cold_fixed integrated {'correct': 2, 'wrong': 2, 'withheld': 18}

@@ -1,0 +1,23 @@
+# v9.0.0 release validation
+
+The candidate adds an opt-in bounded research layer. The original native source and tests are retained; original modified metadata and documentation are recoverable. The release manifest is regenerated after tests and evidence capture. The existing Ubuntu/Windows Python 3.11/3.13 workflow is retained; new campaign, independent evidence audit and baseline-recovery checks are appended. A locally passing test is not a live GitHub Actions result.
+
+Run:
+
+```sh
+python -m unittest discover -s tests -v
+python -m ix_zero.development_v9 --trials 1 --check --out .ixzero-v9-ci.json
+python tools/verify_v9_evidence.py .ixzero-v9-ci.json
+python tools/reconstruct_v8.py --verify
+python tools/verify_release.py
+```
+
+See `results/v9_development/` for executed checks, scores and remaining verification limits. Historical v8 release validation is preserved at `results/v9_baseline/originals/docs/RELEASE_VALIDATION.md`. All prior workflow commands are still required in CI. The external GitHub matrix is not certified by local execution. Source-available evaluation license and component addendum remain in force; publication requires rights-holder approval.
+
+## Internal Stage 1 continuation (same version)
+
+Stage 1 adds the reflective reconstruction experiment and its separate verifier to CI. See [Stage 1 validation](V9_STAGE1_REFLECTIVE_RECONSTRUCTION.md) and `results/v9_stage1/` for the current 528 prior + 13 new passing local tests (separate runs), deterministic campaign and negative controls. Both new CI commands passed locally; the entire GitHub matrix has not been rerun or certified. Do not publish the internal handoff as the final five-stage release.
+
+## Internal Stage 2 continuation (same version)
+
+Stage 2 adds functional embodiment and developmental inquiry with a separate matrix-based verifier, a byte-replayable eight-seed campaign, and 19 focused tests. The prior 541 tests passed again locally in a separate run. See [Stage 2 validation and limits](V9_STAGE2_FUNCTIONAL_EMBODIMENT.md) and `results/v9_stage2/`. The original v8 and Stage 1 manifests remain recoverable. The hosted GitHub Actions matrix has not been executed; only the new CI commands and specified local checks are claimed here. Do not publish this intermediate handoff as the final five-stage release.

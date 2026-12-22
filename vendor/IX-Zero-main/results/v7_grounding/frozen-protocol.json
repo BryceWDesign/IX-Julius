@@ -1,0 +1,14 @@
+{
+  "protocol": 1,
+  "primary_seed": 781100,
+  "confirmation_seed": 782100,
+  "trials_per_family": 4,
+  "held_per_world": 100,
+  "source_sha256": {
+    "ix_zero/predictive_grounding.py": "53382f56390d1facc664a278044d10e84622e11aae4d5d71849bf8a8bbf9e6c9",
+    "tools/grounding_campaign.py": "4a61f73a9a7589dc5480f5c98e68eb3ae8b97e5b1905fc872484e92635ae8832",
+    "ix_zero/adaptive.py": "4061e28f9bf837906e52a175504cd3a7f1e1ba6fda911a74f35e01210cf51f48",
+    "ix_zero/structural.py": "447ce1275736a302ad9483d0b764e7fd5f27615848e38926bfad3da5a1844393"
+  },
+  "scope": "authored deterministic resettable partially observable worlds; no hidden answers to learner; both audit sources share synthetic generator"
+}

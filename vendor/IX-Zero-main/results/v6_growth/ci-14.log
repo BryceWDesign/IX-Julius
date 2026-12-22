@@ -1,0 +1,8 @@
+Grounded language example | synthetic scene | no external model
+Scene: [["A", "cube", "red"], ["B", "cube", "green"], ["C", "sphere", "red"], ["D", "cone", "blue"]]
+Word values: {"A": 0, "B": 1, "C": 2, "D": 3}
+Learned vocabulary: {"blue": ["attr", "blue"], "compare": ["verb", "compare"], "cone": ["kind", "cone"], "cube": ["kind", "cube"], "green": ["attr", "green"], "inspect": ["verb", "inspect"], "red": ["attr", "red"], "rule": ["verb", "rule"], "sphere": ["kind", "sphere"]}
+Examples: inspect red cube / compare green cube blue cone / rule green cube red sphere
+inspect red cube {"intent": ["inspect", "A"]}
+rule green cube red sphere {"intent": ["rule", "B", "C"], "computed": {"intent": ["rule", "B", "C"], "value": 3}}
+inspect orange cube {"abstained": true}

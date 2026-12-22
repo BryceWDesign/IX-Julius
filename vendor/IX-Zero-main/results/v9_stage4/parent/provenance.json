@@ -1,0 +1,13 @@
+{
+  "archive_name": "IX-Zero-v9.0.0-Stage3.zip",
+  "archive_sha256": "ab5ab452488002c139239d36700686cd1115953c51bfb6adde689d67b5480da0",
+  "manifest_sha256": "d1e65ec2fef2389b9a4f7cd4a1a1483f1ced933e7402d5a2e01b4a0488d8bdc2",
+  "manifest_entries": 915,
+  "changed_paths": [
+    "README.md",
+    "docs/V9_RESEARCH_SCOPE.md",
+    "docs/RELEASE_VALIDATION.md",
+    "results/README.md",
+    ".github/workflows/ci.yml"
+  ]
+}

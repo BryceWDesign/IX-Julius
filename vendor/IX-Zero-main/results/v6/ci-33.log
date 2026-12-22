@@ -1,0 +1,58 @@
+{
+  "gcd": {
+    "random_pool": {
+      "promotions": 1,
+      "unchanged": {
+        "correct": 73,
+        "wrong": 137,
+        "abstentions": 0
+      },
+      "revised": {
+        "correct": 105,
+        "wrong": 0,
+        "abstentions": 105
+      }
+    },
+    "stratified_pool": {
+      "promotions": 2,
+      "unchanged": {
+        "correct": 73,
+        "wrong": 137,
+        "abstentions": 0
+      },
+      "revised": {
+        "correct": 210,
+        "wrong": 0,
+        "abstentions": 0
+      }
+    }
+  },
+  "lcm": {
+    "random_pool": {
+      "promotions": 1,
+      "unchanged": {
+        "correct": 94,
+        "wrong": 116,
+        "abstentions": 0
+      },
+      "revised": {
+        "correct": 105,
+        "wrong": 0,
+        "abstentions": 105
+      }
+    },
+    "stratified_pool": {
+      "promotions": 2,
+      "unchanged": {
+        "correct": 94,
+        "wrong": 116,
+        "abstentions": 0
+      },
+      "revised": {
+        "correct": 210,
+        "wrong": 0,
+        "abstentions": 0
+      }
+    }
+  }
+}
