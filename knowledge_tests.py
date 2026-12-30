@@ -3,6 +3,7 @@ import hashlib
 import json
 from pathlib import Path
 import sqlite3
+from contextlib import closing
 import tempfile
 import unittest
 
@@ -204,13 +205,13 @@ class KnowledgeTests(unittest.TestCase):
 
     def test_checksum_tamper(self):
         self.run_all()
-        with sqlite3.connect(self.db) as db:
+        with closing(sqlite3.connect(self.db)) as db, db:
             db.execute("UPDATE knowledge SET digest='bad'")
         with self.assertRaises(ContractError): read_state(self.db)
 
     def test_no_mutation_wrong_db(self):
         other=self.root/'other.db'
-        with sqlite3.connect(other) as db: db.execute('CREATE TABLE unrelated (x TEXT)')
+        with closing(sqlite3.connect(other)) as db, db: db.execute('CREATE TABLE unrelated (x TEXT)')
         before=other.read_bytes()
         with self.assertRaises(ContractError): KnowledgeStore(other)
         self.assertEqual(before,other.read_bytes())

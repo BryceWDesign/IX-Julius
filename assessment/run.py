@@ -18,6 +18,8 @@ def sha(path):
         for chunk in iter(lambda:f.read(1048576),b""):h.update(chunk)
     return h.hexdigest()
 def verify_root(root):
+    # Use the same canonical path basis for the root and its resolved members.
+    root=Path(root).resolve(strict=True)
     m=root/"SHA256SUMS"; seen=set()
     for line in m.read_text().splitlines():
         digest,name=line.split("  ",1)

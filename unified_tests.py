@@ -4,6 +4,7 @@ from pathlib import Path
 import hashlib
 import json
 import sqlite3
+from contextlib import closing
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -222,14 +223,14 @@ class UnifiedTests(unittest.TestCase):
 
     def test_corrupt_checkpoint_rejected(self):
         self.copy_full()
-        with sqlite3.connect(self.path) as db:
+        with closing(sqlite3.connect(self.path)) as db, db:
             db.execute("UPDATE unified_state SET anchor='invalid'")
         with self.assertRaises(ContractError):read_state(self.path)
 
     def test_receipt_tamper_with_rehashed_outer_state_rejected(self):
         self.copy_full();s=read_state(self.path)
         first=next(iter(s['missions'].values()));first['result']['status']='fabricated'
-        with sqlite3.connect(self.path) as db:
+        with closing(sqlite3.connect(self.path)) as db, db:
             db.execute('UPDATE unified_state SET body=?,anchor=?',(canonical(s),fingerprint(s)))
         with self.assertRaises(ContractError):read_state(self.path)
 

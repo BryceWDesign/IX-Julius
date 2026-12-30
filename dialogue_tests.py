@@ -3,6 +3,7 @@ import hashlib
 import json
 from pathlib import Path
 import sqlite3
+from contextlib import closing
 import tempfile
 import unittest
 
@@ -56,7 +57,7 @@ class DialogueTests(unittest.TestCase):
         return [send(self.c,self.q,m) for m in turns][-1]
 
     def state(self):
-        with sqlite3.connect(self.path) as db:
+        with closing(sqlite3.connect(self.path)) as db, db:
             return json.loads(db.execute('SELECT body FROM chats WHERE id=?',(self.q['id'],)).fetchone()[0])['state']
 
     def test_inventory_context_and_exact_evidence(self):
@@ -229,7 +230,7 @@ class DialogueTests(unittest.TestCase):
         q=c.call(dict(op='new'))
         self.assertEqual(send(c,q,'Nova is a robot')['kind'],'Memory')
         self.assertEqual(send(c,q,'Is Nova a robot?')['text'],'Nova is a robot.')
-        with sqlite3.connect(c.path) as db:
+        with closing(sqlite3.connect(c.path)) as db, db:
             self.assertNotIn('dialogue',json.loads(db.execute('SELECT body FROM chats').fetchone()[0])['state'])
 
     def test_followup_quantity_and_summary(self):

@@ -40,6 +40,26 @@ class AssessmentTests(unittest.TestCase):
             with self.assertRaises(ValueError):verify_root(r)
             (r/"extra").unlink();p.write_bytes(b"wrong")
             with self.assertRaises(ValueError):verify_root(r)
+    def test_manifest_accepts_noncanonical_root_alias(self):
+        # A path containing .. represents the same kind of lexical/physical
+        # mismatch as Windows short-name temporary directory aliases.
+        with tempfile.TemporaryDirectory() as d:
+            r=Path(d)/"root";r.mkdir()
+            (r/"nested").mkdir()
+            (r/"x").write_bytes(b"exact")
+            (r/"SHA256SUMS").write_bytes(f"{sha256(b'exact').hexdigest()}  x\n".encode("ascii"))
+            alias=r/"nested"/".."
+            self.assertEqual(alias.resolve(),r.resolve())
+            self.assertEqual(verify_root(alias)["verified_files"],1)
+            self.assertEqual(verify_root(alias),verify_root(r))
+    def test_manifest_rejects_escape_from_resolved_root(self):
+        with tempfile.TemporaryDirectory() as d:
+            parent=Path(d);r=parent/"root";r.mkdir()
+            (r/"nested").mkdir()
+            (parent/"outside").write_bytes(b"outside")
+            (r/"SHA256SUMS").write_bytes(f"{sha256(b'outside').hexdigest()}  ../outside\n".encode("ascii"))
+            with self.assertRaisesRegex(ValueError,"manifest mismatch"):
+                verify_root(r/"nested"/"..")
     def test_arc_rejects_partial_dataset(self):
         with tempfile.TemporaryDirectory() as d:
             p=Path(d)/"arc.zip"

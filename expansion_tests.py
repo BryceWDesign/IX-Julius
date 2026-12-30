@@ -1,6 +1,7 @@
 """Empirical and adversarial checks for gated data-only cognitive expansion."""
 import json
 import sqlite3
+from contextlib import closing
 import tempfile
 import unittest
 from pathlib import Path
@@ -156,7 +157,7 @@ class ExpansionTests(unittest.TestCase):
 
     def test_wrong_database_preserved(self):
         p=self.root/'not-expansion.db'
-        with sqlite3.connect(p) as db:db.execute('CREATE TABLE unrelated (v TEXT)')
+        with closing(sqlite3.connect(p)) as db, db:db.execute('CREATE TABLE unrelated (v TEXT)')
         data=p.read_bytes()
         with self.assertRaises(ContractError):ExpansionStore(p)
         self.assertEqual(p.read_bytes(),data)
@@ -165,11 +166,11 @@ class ExpansionTests(unittest.TestCase):
         p=self.root/'tamper.db'
         with ExpansionStore(p) as db:
             db.save(self.state);db.db.commit()
-        with sqlite3.connect(p) as db:db.execute("UPDATE expansion SET anchor='bad'")
+        with closing(sqlite3.connect(p)) as db, db:db.execute("UPDATE expansion SET anchor='bad'")
         with self.assertRaises(ContractError):read_state(p)
         invalid=deepcopy(self.state);invalid['library'].pop()
         from julius.core import canonical
-        with sqlite3.connect(p) as db:
+        with closing(sqlite3.connect(p)) as db, db:
             db.execute('UPDATE expansion SET body=?,anchor=?',(canonical(invalid),fingerprint(invalid)))
         with self.assertRaises(ContractError):read_state(p)
 
