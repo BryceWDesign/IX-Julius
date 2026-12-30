@@ -8,7 +8,7 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 from . import __version__ as VERSION
-TOOLS = {'runtime': 'run_bundled', 'inquiry': 'run24', 'simulate': 'run25',
+TOOLS = {'semantic': 'run_semantic', 'understand': 'run_understanding', 'assess': 'assessment/run', 'unified': 'run_unified', 'genesis': 'run_genesis', 'concepts': 'run_concepts', 'chat': 'run_chat', 'detective': 'run_detective', 'collision': 'run_collision', 'analogy': 'run_analogy', 'flex': 'run_flex', 'explore': 'run_explore', 'runtime': 'run_bundled', 'inquiry': 'run24', 'simulate': 'run25',
          'transfer': 'run26', 'fixed': 'run27', 'adaptive': 'run28',
          'route': 'run_route', 'select': 'run_select', 'plastic': 'run_plastic', 'discover': 'run_discover', 'continual': 'run_continual', 'neural': 'run_neural', 'verify': 'verify_bundled'}
 

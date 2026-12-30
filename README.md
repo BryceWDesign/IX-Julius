@@ -8,6 +8,50 @@ Julius coordinates IX-Zero and IX-Vincent on bounded binary, numeric and grid ta
 
 The complete pinned Zero and Vincent source distributions are included under vendor/. Julius runs both engines directly from this repository. No separate repository, engine archive, pretrained weights or network access is required for the integrated reasoning paths. Python 3.12 or 3.13 and the standard library are sufficient.
 
+## Universal semantic question-processing
+
+The [universal semantic entry point](UNIVERSAL.md) analyzes substantive natural-language input before routing to local definition graphs, qualitative physical and relational reasoning, native computations, contextual memory or public knowledge retrieval. It supports default chat, the semantic CLI, unified chat, and an explicit deterministic semantic mission. Supported conclusions retain evidence and assumptions; unsupported questions remain uncertain.
+
+## Native semantic reasoning and public knowledge
+
+The [definition-driven semantic and public research engine](SEMANTIC.md) recursively extracts typed concept relationships, follows evidence-bearing causal bridges, and uses the bundled IX-Zero public HTTPS search for unknown knowledge. The normal chat application enables public read-only research by default; pass `--offline` to disable outbound access. Run `python -B -m julius semantic "Why would an umbrella help if it is raining?"`. This is a bounded native reasoning and retrieval system, not a general language model.
+
+## Native compositional understanding
+
+The [understanding engine](UNDERSTANDING.md) learns typed numeric, object-centric spatial and finite relational hypotheses from supplied observations. It composes them, checks competing predictions and reuses them via receipt-bound unified missions. Run `python -B -m julius understand solve example-understanding.json`. The bounded semantic chat path reasons over category, order and spatial statements. See the measured results and limitations in the guide; this is not a claim of AGI.
+
+## Independent capability assessment
+
+Run `python -B -m julius assess --help` for the input-separated assessment suite. The [capability verification guide](ASSESSMENT.md) records public ARC-AGI-1, fresh reasoning, targeted transfer, native dialogue and checkpointed research results, including failures and unsupported cases. This is a reproducible local assessment, not a claim of AGI or third-party certification.
+
+## Autonomous cognitive capability expansion
+
+Run `python -B -m julius genesis expansion run abilities.db --rounds 3` to acquire reusable, typed reasoning abstractions in a bounded synthetic laboratory. The runtime tests each candidate against independent transfer and regression gates before retaining it, and optionally imports the validated library into spontaneous cognition. [Cognitive expansion](EXPANSION.md) explains the evidence, commands and limits. This is experimental symbolic program composition, not unrestricted self-modification or AGI.
+
+## Autonomous knowledge acquisition
+
+Use `python -B -m julius genesis knowledge run knowledge.db --steps 32` to let Julius select passages from the bundled demonstration, extract bounded claims, investigate contradictions and persist provenance. [Knowledge acquisition](KNOWLEDGE.md) explains how to authorize your own text corpus, resume acquisition, revise evidence and query the shared read-only graph in chat. Source corroboration is not a guarantee of truth.
+
+## Reasoning in English
+
+In [local chat](CHAT.md), type **English help** for examples. The [English guide](ENGLISH.md) describes which questions Julius can translate into calculations, scene updates, proofs and predictions.
+
+## Learning from examples
+
+Run `python -B -m julius concepts example-concepts.json` to see two competing explanations and a question that separates them. In local chat, select **Concept help** to teach your own examples. The [concept guide](CONCEPTS.md) covers predictions, controlled comparisons, transfer and limitations.
+
+## Unified adaptive computation
+
+The [unified runtime](UNIFIED.md) runs knowledge acquisition, gated expansion, spontaneous research and explicit reasoning missions under one cooperative scheduler and transactional checkpoint. Digital NOS reuses exact repeated symbolic fits without skipping audit gates. The local dialogue can read a coherent knowledge/capability snapshot and completed mission or research evidence, while remaining read-only with respect to the research checkpoint.
+
+## Local chat
+
+Explore [word meanings, context and reversible vocabulary learning](LANGUAGE.md). Try `Interpret: We stopped at the bank.` followed by `Context: We were fishing.` and `Why?`
+
+Run `python -B -m julius chat` to open a browser on this computer. Teach a fact, ask why a rule applies, or investigate a simulated pump failure. Each conversation keeps its own local memory. [Examples and language limits](CHAT.md) explain the controlled English Julius understands.
+
+The [native dialogue guide](DIALOGUE.md) covers persistent topics, anaphora, clarification, explicit corrections, reversible dialogue memory, multi-turn quantities, read-only question-phrase learning, provenance and conversational induction of numeric rules. Optional `--knowledge-db` and `--capabilities-db` connect previously authorized local checkpoints. No external language model is used; arbitrary language and generalized understanding remain unverified.
+
 ## Try it in PowerShell
 
 Extract the release, open a terminal in the directory containing this README and run
@@ -19,6 +63,34 @@ python -B -m julius demo
 The demo creates a temporary SQLite store and uses a synthetic majority rule. Julius starts with 12 labeled examples, asks two questions and correctly answers 12 of 16 protected targets. It transfers all 14 observations into a second inquiry and asks two more questions. It then answers all 16 correctly and returns to rest. The temporary store is deleted on exit. See [expected output](demo30.json).
 
 This is a deterministic demonstration of inquiry and transfer. It uses the same source and targets throughout. A different source can invalidate what Julius learned.
+
+## Investigating missing facts
+
+Run `python -B -m julius detective demo` to see Julius compare explanations, ask for an alarm measurement and simulate a repair. The [investigation guide](DETECTIVE.md) describes the trust assumptions and what happens when a measurement is wrong.
+
+## Detecting and repairing prediction failures
+
+Run `python -B -m julius collision demo` for sequential supervision of an analogy after a hidden rule reversal. The [guide and results](COLLISION.md) also cover simulated interventions, protected outcomes and the cost of withholding answers during verification.
+
+## Cross-domain analogies
+
+Run `python -B -m julius analogy demo` to see a relation learned from number sequences applied to grids. The optional classifier reports local predictions, transferred predictions and conflicts separately. The [guide and evaluation](ANALOGY.md) include unrelated tasks and a hidden change that defeats the checks.
+
+## Adaptive strategy learning
+
+Run `python -B -m julius flex demo` to follow a learner through a change in the hidden rule structure. It can reuse observations from a completed exploration and compare prior experience against starting fresh. The [guide and controlled results](FLEXIBILITY.md) show where this improves predictions and where memory causes errors.
+
+## GENESIS — autonomous spontaneous cognition
+
+Run `python -B -m julius genesis research run asc.db --steps 24` to initiate a research loop without specifying a question or target. It dynamically chooses numerical, grid and categorical investigations, creates new simulation subjects from audited models, independently checks proposed discoveries and checkpoints its evolving agenda. A new authorized corpus can explicitly extend a checkpoint without altering prior observations. See [Autonomous spontaneous cognition](ASC.md) for the exact data contract, controls and limitations. Keep the checkpoint outside the repository when running the inventory verifier.
+
+## GENESIS — self-directed cognitive experiments
+
+Run `python -B -m julius genesis run example-genesis.json genesis.db --steps 24` to initiate a bounded investigation without further prompts. GENESIS combines native uncertainty-driven probing, adaptive representation weights, checkpointed continuity, and a separate validation gate. See [GENESIS](GENESIS.md) for restart, explicit transfer, controls, and evidence limits. This optional experiment is currently restricted to finite six-bit sources; it does not replace live inference or chat.
+
+## Autonomous exploration
+
+Run `python -B -m julius explore demo` to see Julius choose between two sources, eliminate explanations and challenge its own predictions before reporting answers. This optional experiment uses a finite six-bit model library and an explicit observation budget. See the [guide, controls and failure cases](EXPLORATION.md).
 
 ## Hybrid neural experiments
 
@@ -99,7 +171,7 @@ python -B -m julius runtime $liveDb submit firstjob example-bits.json --scope de
 python -B -m julius runtime $liveDb show firstjob
 ```
 
-Use a new inquiry name for each run. The database is unencrypted. Keep it outside the release directory. The runtime acts on explicit commands. It has no background scheduler or general-purpose chat interface.
+Use a new inquiry name for each run. The database is unencrypted. Keep it outside the release directory. The runtime acts on explicit commands. GENESIS provides a separate explicitly started, bounded investigation loop; no background scheduler or automatic startup is installed.
 
 | Command after python -B -m julius | Purpose | Guide |
 |---|---|---|

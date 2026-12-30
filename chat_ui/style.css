@@ -1,0 +1,36 @@
+*{box-sizing:border-box}body{margin:0;background:#0b1016;color:#edf2f6;font:15px/1.55 'Segoe UI',Arial,'DejaVu Sans',sans-serif;display:flex;height:100vh;height:100dvh;overflow:hidden}
+button,textarea{font:inherit;color:inherit;border:none;background:none}button{cursor:pointer;border-radius:10px;transition:background .14s;text-align:left}button:hover,nav .active{background:#1b2933}button:focus-visible,textarea:focus-visible{outline:2px solid #70daca}button:disabled{opacity:.52;cursor:wait}
+aside{width:259px;display:flex;flex-direction:column;background:#10171f;border-right:1px solid #23303b;padding:23px 16px 17px;flex-shrink:0}
+.brand{font-weight:650;letter-spacing:2.4px;display:flex;align-items:center;gap:10px;font-size:15px;padding-left:8px}.brand img{width:30px}
+#new{border:1px solid #34434f;padding:10px 12px;margin:28px 0 30px;color:#deebe9;font-size:14px}#new span{color:#81e2cf;margin-right:6px}
+h2{font-size:11px;text-transform:uppercase;color:#8c9ba9;letter-spacing:1.6px;margin:0 0 12px 10px}
+nav{overflow:auto;flex:1}nav button,#guide{padding:10px 12px;width:100%;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#bdc8d2}nav .active{color:#8ce3d3}
+.foot{border-top:1px solid #27323e;padding-top:12px}.foot small{padding-left:12px}
+main{display:flex;flex-direction:column;min-width:0;flex:1}header{min-height:65px;padding:0 25px;display:flex;gap:15px;align-items:center;border-bottom:1px solid #1d2833;font-size:14px;color:#c2ced9}
+#title{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.badge{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:12px;color:#8ad4c6}
+i{background:#77e4cd;width:7px;height:7px;border-radius:100%;box-shadow:0 0 8px #63dac980}
+#delete{display:flex;padding:9px}#menu,#close{display:none}
+#scroll{flex:1;overflow:auto;min-height:0;display:flex;flex-direction:column}
+#welcome,#log,footer{width:min(760px,92%);margin:0 auto}
+#welcome{text-align:center;margin:auto;padding:16px 0 30px}canvas{width:240px;max-width:70%;height:auto;display:block;margin:0 auto}
+h1{font-weight:500;font-size:clamp(26px,3vw,39px);line-height:1.2;letter-spacing:-1.2px;margin:4px 0 12px}
+p{color:#a1b0bf;max-width:480px;margin:0 auto 27px;font-size:16px}
+#cards{display:grid;grid-template-columns:1fr 1fr;gap:11px;max-width:630px;margin:auto}
+#cards button{border:1px solid #2a3845;background:#111a23;padding:16px 20px;display:grid;gap:5px;border-radius:14px}
+#cards button:hover{background:#192933;border-color:#45736d}b{font-size:13px;font-weight:500;color:#8be2ce}
+#log{padding:23px 0}#log:empty{display:none}article{margin-bottom:25px;overflow-wrap:anywhere;white-space:pre-wrap}
+.user{width:fit-content;max-width:84%;margin-left:auto;background:#20313f;border-radius:18px 18px 4px 18px;padding:11px 17px}
+.answer{line-height:1.7;padding-right:3%}.answer b{display:block;margin-bottom:8px;letter-spacing:.3px}
+footer{padding:10px 0 16px}form{display:flex;align-items:flex-end;padding:12px;border-radius:19px;background:#151f2a;border:1px solid #364855;gap:12px}
+form:focus-within{border-color:#59968e}textarea{flex:1;min-width:0;resize:none;padding:5px 7px;line-height:1.5}textarea:focus-visible{outline:none}textarea::placeholder{color:#9baaba}
+#send{display:grid;place-items:center;background:#89e2cf;color:#082723;text-align:center;font-size:24px;width:39px;height:39px;border-radius:12px}
+small{font-size:12px;color:#93a2b0;display:block}footer small{text-align:center;margin-top:10px}
+#quick{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:9px}#quick button{font-size:13px;color:#9edacf;padding:5px 11px;border:1px solid #2a3d47;border-radius:20px}
+#error{color:#ffbf99}
+@media(max-width:780px){aside{display:none}aside.open{display:flex;position:fixed;inset:0 auto 0 0;z-index:2;box-shadow:0 0 0 100vw #0008}#menu,#close{display:block;font-size:19px}#close{margin-left:auto}header{min-height:52px;padding:0 10px;gap:8px}#cards button{padding:12px;font-size:13px}#cards{gap:7px}canvas{width:180px}p{font-size:14px;padding:0 9px}footer{padding-bottom:10px}textarea{font-size:16px}}
+@media(max-height:680px){canvas{width:130px}#welcome{padding:10px 0}p{margin-bottom:12px}}
+
+.answer .status{display:block;color:#91b4b4;font-size:12px;margin-top:6px;text-transform:capitalize}
+.answer .evidence{margin-top:8px;border-left:2px solid #3e6967;padding:0 0 0 12px;font-size:13px;color:#b7c9ca;overflow-wrap:anywhere}
+.answer .evidence summary{cursor:pointer;color:#8be2ce}
+.answer .evidence ul{margin:6px 0;padding-left:20px}

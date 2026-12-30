@@ -1,4 +1,8 @@
-# IX-Julius 1.1.0 | standalone distribution
+# IX-Julius | standalone distribution
+
+The [universal semantic coordinator](UNIVERSAL.md) makes intent and definition analysis the default before native engine selection, adds compositional world concepts and a local semantic mission, and preserves the earlier public research capability.
+
+The semantic research upgrade adds a native recursive definition/causal proof layer and reconnects the bundled Zero public web research implementation to the normal chat path. See [SEMANTIC.md](SEMANTIC.md) for operational details and limitations.
 
 This release adds optional hybrid learning, observation checkpoints, feature discovery, strategy selection and bounded routing. See the [command guides](README.md#hybrid-neural-experiments) for examples. The default neural population is 999. The original live coordinator remains the baseline. Transfer requires an explicit hint and still passes through local validation and evidence checks.
 

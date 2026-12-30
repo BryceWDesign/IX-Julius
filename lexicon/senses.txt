@@ -1,0 +1,187 @@
+bank|finance|institution that holds money and makes loans|deposit deposits deposited savings mortgage loan teller cash money account atm credit withdrawal paycheck interest check cheque withdrawal withdraw withdrew funds lender vault transaction payment
+bank|river|land along the edge of a watercourse|river water shore stream creek fishing boat mud flood reeds current canoe trout streamside shoreline upstream downstream
+bank|reserve|stored collection available for later use|blood plasma food storage reserve battery batteries donated samples
+bank|aviation|tilt into a turn|pilot aircraft wings plane flight turn landing
+bank on|idiom|rely on someone or something|depend trust count promise
+current|water|movement of water in a direction|river water ocean boat shore swim tide stream waves drift
+current|electric|flow of electric charge|wire voltage circuit amp amps power battery electricity switch
+current|time|belonging to the present|today present recent latest version news situation now
+charge|power|supply electrical energy|battery phone cable electricity plug power wire charger
+charge|payment|ask for or impose a price|price money dollars card fee paid bill cost cash
+charge|law|formal accusation|crime court accused police trial judge
+charge|advance|rush toward a target|rush attack forward soldiers cavalry
+light|illumination|visible radiation or its source|lamp bulb glow bright shine dark room switch sunlight
+light|weight|having little weight|lift carry heavy bag feather weighs weight box
+light|ignite|start something burning|match flame candle fire stove
+bright|illumination|giving off much light|sun lamp glare light shine sky
+bright|intelligence|quick to understand|student clever learn solve child pupil
+cold|temperature|having a low temperature|ice snow winter frozen chilly weather water
+cold|illness|minor respiratory illness|cough sneeze nose fever clinic sick sneezing
+cold|attitude|showing little warmth or sympathy|reply stare cruel rude heart distant
+cool|temperature|moderately cold|air breeze weather water heat ice
+cool|slang|impressive or appealing|awesome stylish outfit trick design wow
+cool|calm|composed under pressure|calm nerves pressure panic temper
+sick|illness|physically unwell|fever flu cough doctor hospital nausea medicine vomiting 🤒
+sick|slang|exceptionally impressive|trick skateboard kickflip awesome amazing beat track guitar stunt wow 🔥
+sick|disgust|disturbed or disgusted|cruel disgusting twisted vile
+fire|combustion|burning that gives off heat and light|smoke flames burning alarm heat wood sparks forest
+fire|slang|especially impressive|song beat track music album outfit amazing awesome wow 🔥
+fire|employment|dismiss someone from a job|job boss employee work manager hired
+dead|life|no longer alive|died funeral burial grave death pulse
+dead|device|unable to operate|battery power phone laptop car engine flat
+dead|slang|overcome with laughter|laugh laughing funny joke meme hilarious lol 😂 🤣
+i'm dead|slang|I find this extremely funny|laugh funny joke meme hilarious lol 😂 🤣
+i'm dead|fatigue|I am exhausted|tired sleep shift exhausted marathon workout
+i'm dead|trouble|I expect serious trouble|caught trouble grounded angry parents
+break a leg|idiom|wish someone good luck|stage theater theatre audition performance opening show concert
+break a leg|injury|fracture a bone in a leg|fall accident injury ice fracture hospital
+let him cook|slang|give him room to continue his idea|plan idea strategy game wait solving
+let him cook|kitchen|allow him to prepare a meal|stove dinner meal chef kitchen food
+over my head|idiom|beyond my understanding|math difficult confused lecture explanation understand
+over my head|position|above me|flew ball bird ceiling roof
+cooking the books|idiom|falsifying financial records|accounts audit fraud records money
+just what i needed|sincere|this meets a need|helpful perfect saved thanks happy gift relief 😊
+just what i needed|irony|this is an unwelcome extra problem|broken broke crashed delay late flat ruined failed problem lost again 🙄
+great|praise|expressing approval|happy success passed won helpful thanks perfect 😊
+great|irony|expressing frustration through apparent praise|broken broke crashed lost missed failed delay late ruined 🙄
+lol|internet|indicates laughter or a playful tone|funny joke meme laughing
+brb|internet|I will return shortly|return back
+idk|internet|I do not know|unknown unsure
+no cap|slang|honestly or without exaggeration|truth real seriously
+spill the beans|idiom|reveal a secret|secret tell surprise news
+spill the beans|kitchen|accidentally scatter beans|floor can kitchen dinner
+piece of cake|idiom|something very easy|simple easy task test exam
+piece of cake|food|one serving of cake|birthday dessert icing slice ate
+under the weather|idiom|feeling unwell|ill sick fever rest
+hit the road|idiom|leave on a journey|travel trip leave drive
+on the fence|idiom|undecided between options|decision unsure choice
+on the fence|position|physically supported by a fence|bird cat sat perched
+bat|animal|winged mammal|cave wings flew flying mammal dusk night
+bat|sport|implement for striking a ball|baseball ball cricket pitch hit swing
+mouse|animal|small rodent|cheese trap rodent tail crumbs
+mouse|device|pointing device|click cursor computer screen keyboard
+bug|insect|small crawling or flying creature|insect wings garden leaf spider
+bug|software|defect in a program|code program crash error software developer fix test
+bug|illness|informal name for a minor illness|flu fever caught stomach sick
+virus|software|malicious program that can spread|computer software program file malware
+virus|biology|infectious agent that uses host cells to reproduce|illness infection cells fever flu
+cloud|sky|visible collection of airborne droplets or ice|sky rain storm weather wind
+cloud|computing|remote computing or storage services|data storage files server upload online
+port|shipping|harbor for ships|ship cargo harbor boat dock sea
+port|computing|connection point for a device or service|usb cable computer plug network server
+plant|biology|organism such as a tree or grass|soil garden leaves root water green seed
+plant|industry|industrial production facility|factory nuclear power manufacturing workers
+cell|biology|basic structural unit of living organisms|tissue nucleus membrane biology living
+cell|battery|unit that produces electrical energy|power voltage battery charge wire
+cell|prison|small room used for confinement|prison jail inmate bars
+cell|spreadsheet|one position in a table|spreadsheet excel row column formula
+spring|season|season between winter and summer|season flowers april march winter
+spring|water|natural flow of groundwater|water mountain creek stream
+spring|mechanics|elastic component that stores energy|coil metal tension compression force
+right|direction|opposite of left|turn road left direction lane
+right|correctness|accurate or correct|answer correct proof true
+right|entitlement|a justified claim or freedom|law freedom legal vote
+left|direction|opposite of right|turn lane road direction
+left|departure|went away|departed home station yesterday
+left|remaining|still available|remaining remain amount many
+watch|timepiece|device worn to tell time|wrist time strap clock
+watch|observe|look at attentively|movie game show see film
+match|contest|competition between opponents|team game sport score tennis
+match|flame|small stick used to start a flame|candle flame strike fire
+match|similarity|a correspondence between things|equal pair same color identical
+rock|stone|solid mineral material|stone cliff mountain ground
+rock|music|musical style often featuring electric guitar|band guitar song concert album
+pitch|sound|perceived highness or lowness of a sound|frequency tone music voice note
+pitch|sport|throw of a ball|baseball ball bat throw
+pitch|proposal|persuasive presentation|sales investor idea product client
+run|motion|move rapidly on foot|race track feet marathon mile
+run|computing|execute a program|script command python code program
+run|management|manage an organization or activity|business company team office
+book|reading|written work organized for reading|read author page library novel
+book|reservation|reserve in advance|hotel flight ticket room travel
+date|time|a particular calendar day|calendar year month day
+date|fruit|sweet fruit of a date palm|fruit palm sweet eat
+date|social|planned romantic meeting|dinner romantic partner movie
+key|lock|device that opens a lock|door lock unlock house
+key|keyboard|control pressed to enter input|keyboard type press enter
+key|importance|central to an outcome|essential crucial important success
+table|furniture|raised surface used to hold objects|chair wood dinner kitchen
+table|data|information organized in rows and columns|row column spreadsheet database data
+glass|material|hard brittle material often transparent|window shattered shards broken pane
+glass|container|vessel for drinking|drink juice fill cup poured
+water|substance|liquid essential to known life|drink river rain
+river|geography|natural watercourse flowing along a channel|water stream bank
+money|economics|medium of exchange|pay cash price
+robot|machine|machine capable of carrying out actions automatically|machine motor automatic
+machine|engineering|device that performs work|mechanism tool
+tool|object|something used to perform a task|work task
+portable|property|easy to move or carry|carry move
+air|substance|mixture of gases around us|breathe oxygen wind
+air|broadcast|transmit a program|radio television network show
+wave|water|moving ridge on the surface of water|ocean beach surf boat
+wave|gesture|move a hand as a signal|hand goodbye hello greeting
+wave|physics|disturbance that travels through a medium or space|frequency amplitude sound electromagnetic
+train|transport|linked vehicles traveling on rails|rail station tracks passenger
+train|practice|build a skill through practice|exercise study practice learn model
+train|sequence|connected series of ideas or events|thought events sequence
+line|geometry|continuous narrow mark or straight path|draw pencil straight graph
+line|queue|people waiting in order|waiting counter checkout store
+line|text|single row of written text|poem sentence code page
+ring|jewelry|band worn on a finger|gold diamond finger wedding
+ring|sound|clear repeating tone|bell phone door alarm
+ring|arena|enclosed competition area|boxing wrestling fight match
+screen|display|surface that shows images|computer phone monitor pixel movie
+screen|filter|check for specific conditions|patient test airport candidate
+screen|barrier|mesh or partition used for protection|window door insects
+scale|measurement|instrument for weighing|weight kitchen grams pounds
+scale|proportion|ratio of represented size to actual size|map drawing ratio model
+scale|music|ordered set of pitches|notes guitar piano key
+scale|biology|small protective plate on skin|snake fish skin
+crash|collision|sudden impact|car road vehicle accident
+crash|software|unexpected stop in execution|code application program computer
+crash|slang|sleep somewhere temporarily|couch tired bed tonight
+crane|bird|long legged bird|wings nest marsh feathers
+crane|machine|equipment used to lift large loads|lift construction steel site
+fan|device|device that moves air|motor blades air cooling
+fan|person|enthusiastic supporter|team singer favorite concert
+jam|food|fruit preserve|toast berries bread jar
+jam|blockage|obstruction preventing movement|traffic stuck paper printer
+jam|music|informal musical performance|guitar band drums song
+draft|text|preliminary version of a work|edit document manuscript writer
+draft|air|unwanted current of air|window breeze door chill
+draft|selection|selection of people for service or competition|military team sport
+seal|animal|marine mammal with flippers|ocean flippers beach animal
+seal|barrier|closure preventing leakage|leak lid pipe gasket
+seal|mark|official identifying mark|stamp document official approval
+bark|animal|short loud call of a dog|dog puppy loud growl
+bark|tree|outer covering of a tree trunk|tree wood trunk branch
+cap|clothing|soft head covering|hat head wear baseball
+cap|limit|maximum permitted amount|price maximum spending salary
+cap|slang|a false statement|lie lying fake truth
+tea|drink|drink made by steeping leaves|cup hot kettle leaves
+tea|slang|interesting gossip|spill gossip drama rumor
+ghost|spirit|apparition of a dead person|haunted spirit spooky
+ghost|slang|stop replying without explanation|messages dating text reply
+salty|taste|tasting of salt|food soup chips ocean
+salty|slang|resentful or annoyed|lost game jealous upset
+bet|gambling|stake on an uncertain outcome|odds wager money
+bet|slang|expression of agreement|okay sure deal agreed
+vibe|informal|feeling conveyed by a person or place|mood atmosphere music
+goat|animal|hoofed animal often raised for milk|farm milk herd horns
+goat|slang|someone considered the greatest of all time|champion athlete greatest record
+low key|informal|understated or somewhat|quiet secretly slightly
+spill the tea|slang|share gossip|rumor secret drama
+touch grass|slang|take a break from online life|online internet outside
+raining cats and dogs|idiom|raining heavily|rain storm soaked
+hit the books|idiom|begin studying seriously|school exam study
+cost an arm and a leg|idiom|be very expensive|price money expensive
+pulling my leg|idiom|teasing or joking with me|joke teasing funny
+out of the blue|idiom|unexpectedly|sudden surprise
+on thin ice|idiom|in a precarious position|warning trouble risk
+on thin ice|literal|standing on a fragile frozen surface|lake frozen skating
+tbh|internet|to be honest|frankly honest
+imo|internet|in my opinion|think opinion
+fyi|internet|for your information|notice information
+afk|internet|away from the keyboard|away computer gaming
+btw|internet|by the way|also topic
+smh|internet|shaking my head in disapproval or disbelief|disappointed disbelief

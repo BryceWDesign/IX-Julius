@@ -1,0 +1,12 @@
+{
+  "rows": [
+    [{"power":"on","surface":"bright","case":"red"},"lit"],
+    [{"power":"on","surface":"bright","case":"blue"},"lit"],
+    [{"power":"off","surface":"dull","case":"red"},"dark"],
+    [{"power":"off","surface":"dull","case":"blue"},"dark"]
+  ],
+  "queries": [
+    {"power":"on","surface":"bright","case":"silver"},
+    {"power":"on","surface":"dull","case":"silver"}
+  ]
+}

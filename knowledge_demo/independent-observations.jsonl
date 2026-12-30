@@ -1,0 +1,6 @@
+{"subject":"asterfin","relation":"is_a","object":"glider","evidence":"Independent classification record identifies the specimen as a glider."}
+{"subject":"glider","relation":"is_a","object":"skycraft","evidence":"Second catalog places gliders in the skycraft class."}
+{"subject":"asterfin","relation":"property","object":"blue wings","evidence":"Inspection logs describe azure-colored wings."}
+{"subject":"meridian","relation":"attribute:color","object":"violet","evidence":"Second observer recorded violet."}
+{"subject":"lantern","relation":"definition","object":"a portable light source","evidence":"Reference describes lights designed to be carried."}
+{"subject":"orchard","relation":"attribute:capacity","object":"12 liters","evidence":"Separate measurement record gives a volume of twelve liters."}

@@ -1,0 +1,10 @@
+{
+  "roots": {"power": 0, "backup": 0},
+  "equations": [
+    {"node": "pump", "parents": ["power", "backup"], "table": [0, 1, 1, 1]},
+    {"node": "heater", "parents": ["power"], "table": [0, 1]}
+  ],
+  "allowed": ["power", "backup"],
+  "goal": {"pump": 1},
+  "protected": ["heater"]
+}

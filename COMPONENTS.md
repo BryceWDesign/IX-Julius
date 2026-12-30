@@ -18,3 +18,7 @@ The project links identify provenance, not runtime requirements. All original so
 ## ARC evaluation data
 
 The unchanged arc17.zip includes public evaluation data from [ARC-AGI by François Chollet](https://github.com/fchollet/ARC-AGI), upstream revision 399030444e0ab0cc8b4e199870fb20b863846f34, obtained through the Vincent research archive. Its Apache License 2.0 is included inside arc17.zip as LICENSE. The Julius license does not replace it. See the [Study 17 record](history/study17/README.md).
+
+## English vocabulary
+
+The original definitions in lexicon/senses.txt are separate from the spelling list. The modified spelling index in lexicon/words.txt.gz derives from the English US Hunspell dictionary distributed with SCOWL notices. The source was /usr/share/hunspell/en_US.dic in the build environment. The conversion removed flags, excluded nonalphabetic stems and entries marked no-suggest or compound-only (flags ! and c), applied case folding, deduplicated and compressed the sorted list. All original third-party terms and permissions for those words remain in effect. Retain the [copyright and permission notices](lexicon/SCOWL-NOTICES.txt) with the list and supporting documentation. No Urban Dictionary or Wiktionary entries were imported.

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "sources": [
+    {
+      "id": "field-observations",
+      "group": "observer-a",
+      "path": "field-observations.txt",
+      "sha256": "85e1d629166632fa5dfa4adc6fae90bc588dc5b79524c626fa8d83af31dcf38c"
+    },
+    {
+      "id": "independent-observations",
+      "group": "observer-b",
+      "path": "independent-observations.jsonl",
+      "sha256": "f36ff312708a88739e487c3cd5c7e8a6c26e2178c37d2e1eee742f96778d56fc"
+    },
+    {
+      "id": "copied-observations",
+      "group": "observer-c",
+      "path": "copied-observations.txt",
+      "sha256": "7bea44ef559395020b04a8bfde8b544cae427aeabe04c2161c2359edcf01bac9"
+    }
+  ]
+}

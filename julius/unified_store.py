@@ -1,0 +1,179 @@
+"""Single SQLite checkpoint for the cooperative runtime; atomic bounded actions."""
+from contextlib import contextmanager
+from dataclasses import dataclass
+import json
+from pathlib import Path
+import sqlite3
+from time import monotonic
+
+from .core import canonical,fingerprint,require
+from . import unified
+from .unified_compute import ComputeMemo,COUNTERS
+
+MAX_STATE=40_000_000
+
+
+def decode(row):
+    require(row is not None,'unified checkpoint not initialized')
+    body,anchor=row
+    require(type(body) is bytes and len(body)<=MAX_STATE,'unified checkpoint bytes')
+    s=json.loads(body)
+    require(canonical(s)==body and fingerprint(s)==anchor and s['schema']==1 and
+            s['policy'] in unified.POLICIES and type(s['actions']) is int and
+            len(s['trace'])==s['actions']<=unified.MAX_ACTIONS,'unified checkpoint integrity')
+    from .knowledge_store import decode as check_knowledge
+    from .expansion_store import decode as check_expansion
+    for part,check in (('knowledge',check_knowledge),('expansion',check_expansion)):
+        check((canonical(s[part]),fingerprint(s[part])))
+    require(s['identity']['knowledge']==fingerprint(s['knowledge']['sources']) and
+            s['identity']['expansion']==s['expansion']['dataset'] and
+            len(s['knowledge']['seen'])<=s['knowledge_total'],'component identities')
+    r=s['research']
+    if r is not None:
+        require(unified.expansion_done(s) and r['schema']==1 and
+                r['dataset']==s['identity']['research'] and len(r['trace'])==r['step']<=s['research_limit']
+                and r['capability_anchor']==fingerprint(r['capabilities'])==fingerprint(s['expansion']['library']),
+                'research transfer integrity')
+        require(all(fingerprint(v['capabilities'])==r['capability_anchor'] for v in r['sources'].values()),
+                'research subject capability binding')
+    require(type(s['missions']) is dict and len(s['missions'])<=unified.MAX_MISSIONS and
+            sorted(m['sequence'] for m in s['missions'].values())==list(range(len(s['missions']))),
+            'mission inventory')
+    require(set(s['base_anchors'])=={'knowledge','expansion','research'} and
+            set(s['imports'])<=set(s['base_anchors']) and
+            all(s['base_anchors'][k]==v for k,v in s['imports'].items()),'initial/import anchors')
+    last=dict(s['base_anchors']);completed={};totals=dict.fromkeys(COUNTERS,0)
+    for i,event in enumerate(s['trace'],1):
+        lane=event['lane'];require(event['action']==i and lane in unified.LANES,'scheduler trace order')
+        if lane=='mission':
+            d=event['detail'];require(d['id'] not in completed,'duplicate completion')
+            completed[d['id']]=(i,d,event['after'])
+        else:
+            require(event['before']==last[lane],'component anchor discontinuity')
+            last[lane]=event['after']
+        require(set(event['compute'])==set(COUNTERS),'compute counters')
+        for k,v in event['compute'].items():
+            require(type(v) is int and v>=0,'compute delta')
+            totals[k]+=v
+    require(totals==s['compute'],'compute ledger mismatch')
+    for lane,digest in last.items():require(fingerprint(s[lane])==digest,'component anchor drift')
+    for name,m in s['missions'].items():
+        require(name==m['request']['id'] and m['status'] in ('pending','complete'),'mission identity/status')
+        if m['status']=='pending':
+            require(name not in completed and m['result'] is None and m['receipt'] is None,'pending result')
+        else:
+            require(name in completed,'missing mission receipt')
+            i,d,after=completed[name]
+            require(m['completed_at']==i and m['source_anchor']==d['source_anchor'] and
+                    m['receipt']==d['receipt']==fingerprint([m['request'],m['source_anchor'],m['result'],i]) and
+                    d['result_status']==m['result']['status'] and after==fingerprint(m),'mission receipt mismatch')
+    require(set(completed)<=set(s['missions']),'unregistered mission completion')
+    return s
+
+
+@dataclass(frozen=True)
+class SnapshotPart:
+    kind: str
+    state: dict
+    checkpoint_anchor: str
+
+
+def read_state(path):
+    p=Path(path).resolve(strict=True)
+    uri=p.as_uri()+'?mode=ro'
+    db=sqlite3.connect(uri,uri=True,timeout=20)
+    try:return decode(db.execute('SELECT body,anchor FROM unified_state WHERE id=1').fetchone())
+    finally:db.close()
+
+
+def read_research_seed(path):
+    """Read an existing ASC checkpoint without opening it for writes."""
+    p=Path(path).resolve(strict=True)
+    db=sqlite3.connect(p.as_uri()+'?mode=ro',uri=True,timeout=20)
+    try:
+        row=db.execute('SELECT body,anchor FROM asc_state WHERE id=1').fetchone()
+        require(row is not None,'research checkpoint not initialized')
+        body,anchor=row
+        require(type(body) is bytes and len(body)<=8_000_000,'research checkpoint bytes')
+        state=json.loads(body)
+        require(canonical(state)==body and fingerprint(state)==anchor and state['schema']==1 and
+                len(state['trace'])==state['step']<=1024,'research checkpoint integrity')
+        return state
+    finally:db.close()
+
+
+def parts(state):
+    """One atomic read produces both parts with the same overall anchor."""
+    anchor=fingerprint(state)
+    return SnapshotPart('knowledge',state['knowledge'],anchor),SnapshotPart('expansion',state['expansion'],anchor)
+
+
+class UnifiedStore:
+    def __init__(self,path,cache=True):
+        self.path=Path(path).resolve();self.path.parent.mkdir(parents=True,exist_ok=True)
+        existed=self.path.exists()
+        self.db=sqlite3.connect(self.path,timeout=20,isolation_level=None)
+        try:
+            tables=self.db.execute("SELECT name FROM sqlite_master WHERE type='table'").fetchall()
+            require(not existed or tables==[('unified_state',)],'not a unified checkpoint')
+            self.db.execute('CREATE TABLE IF NOT EXISTS unified_state (id INTEGER PRIMARY KEY CHECK(id=1),body BLOB NOT NULL,anchor TEXT NOT NULL)')
+        except BaseException:self.db.close();raise
+        self.memo=ComputeMemo(enabled=cache)
+
+    def __enter__(self):return self
+    def __exit__(self,*_):self.db.close()
+
+    @contextmanager
+    def transaction(self):
+        self.db.execute('BEGIN IMMEDIATE')
+        try:
+            yield
+            self.db.execute('COMMIT')
+        except BaseException:
+            self.db.execute('ROLLBACK');raise
+
+    def load(self):
+        row=self.db.execute('SELECT body,anchor FROM unified_state WHERE id=1').fetchone()
+        return decode(row) if row else None
+
+    def save(self,state):
+        body=canonical(state)
+        require(len(body)<=MAX_STATE,'unified checkpoint size limit')
+        self.db.execute('INSERT OR REPLACE INTO unified_state VALUES(1,?,?)',(body,fingerprint(state)))
+
+    def initialize(self,host,**options):
+        require(self.path not in host.corpus.paths | {host.corpus.manifest},'checkpoint overlaps corpus')
+        with self.transaction():
+            require(self.load() is None,'unified checkpoint already initialized')
+            state=unified.initial(host,**options)
+            self.save(state)
+        return unified.summary(state)
+
+    def submit(self,missions):
+        with self.transaction():
+            s=self.load();require(s is not None,'initialize unified checkpoint first')
+            unified.submit(s,missions);self.save(s)
+        return unified.summary(s)
+
+    def run(self,host,*,steps=32,seconds=120,stop_on_missions=False):
+        require(type(steps) is int and 0<=steps<=unified.MAX_ACTIONS and type(seconds) is int
+                and 1<=seconds<=3600 and type(stop_on_missions) is bool,'run budget')
+        require(self.path not in host.corpus.paths | {host.corpus.manifest},'checkpoint overlaps corpus')
+        deadline=monotonic()+seconds;done=0
+        s=self.load()
+        require(s is not None and s['identity']==host.identity(),'unified corpus/curriculum/world identity mismatch')
+        while done<steps and monotonic()<deadline:
+            with self.transaction():
+                s=self.load()
+                require(s is not None and s['identity']==host.identity(),'unified host scope changed')
+                if (s['actions']>=unified.MAX_ACTIONS or not unified.eligible(s) or
+                        (stop_on_missions and not unified.pending(s))):break
+                require(unified.step(s,host,self.memo),'scheduler progress mismatch')
+                self.save(s)
+            done+=1
+        s=self.load()
+        reason=('lifetime_budget' if s['actions']>=unified.MAX_ACTIONS else
+                'missions_complete' if stop_on_missions and not unified.pending(s) else
+                'resting' if not unified.eligible(s) else
+                'time_budget' if monotonic()>=deadline else 'action_budget')
+        return dict(unified.summary(s),actions_this_run=done,stop_reason=reason,memo=self.memo.stats())

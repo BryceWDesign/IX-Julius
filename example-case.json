@@ -1,0 +1,19 @@
+{
+  "roots": ["power", "backup", "jam"],
+  "equations": [
+    {"node":"motor","parents":["power","backup"],"table":[0,1,1,1]},
+    {"node":"flow","parents":["motor","jam"],"table":[0,0,1,0]},
+    {"node":"heater","parents":["power"],"table":[0,1]},
+    {"node":"alarm","parents":["motor","flow"],"table":[0,0,1,0]}
+  ],
+  "reports": [
+    {"source":"panel","node":"motor","value":0},
+    {"source":"panel","node":"alarm","value":0},
+    {"source":"meter","node":"flow","value":0},
+    {"source":"logger","node":"backup","value":0}
+  ],
+  "targets":["jam","power"],
+  "allowed":["heater","alarm","motor","flow","backup"],
+  "faults":1,
+  "budget":3
+}
