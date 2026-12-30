@@ -1,8 +1,9 @@
 """Offline and controlled-transport tests of native semantic/web integration."""
-import json,tempfile,unittest,re
+import json,tempfile,unittest,re,sqlite3
+from contextlib import closing
 from pathlib import Path
 from unittest.mock import patch
-from julius.semantic_reasoning import Reasoner,extract,seeds
+from julius.semantic_reasoning import Reasoner,Store,extract,seeds
 from julius.conversation import Conversations
 from julius.language import foundation
 from semantic_web_worker import lookup,PublicHTTPS
@@ -34,6 +35,53 @@ def ask(c,text):
     s=c.call({'op':'new'});return c.call({'op':'send','id':s['id'],'revision':0,'text':text})['turns'][-1]
 
 class SemanticTests(unittest.TestCase):
+    def test_persistent_store_releases_connections(self):
+        # Linux permits deleting open files; explicitly check closed database
+        # handles so this regression is detected on every operating system.
+        with tempfile.TemporaryDirectory() as d:
+            opened=[]
+            connect=sqlite3.connect
+            def tracked(*args,**kwargs):
+                db=connect(*args,**kwargs)
+                opened.append(db)
+                return db
+            try:
+                with patch('julius.semantic_reasoning.sqlite3.connect',side_effect=tracked):
+                    store=Store(Path(d)/'cache.sqlite3')
+                    record={'records':[{'definition':'A retained definition.'}]}
+                    store.put('example',record)
+                    self.assertEqual(store.get('example'),record)
+                    self.assertIsNone(store.get('missing'))
+                self.assertEqual(len(opened),4)
+                for db in opened:
+                    with self.assertRaises(sqlite3.ProgrammingError):
+                        db.execute('SELECT 1')
+            finally:
+                for db in opened:db.close()
+    def test_persistent_store_releases_connections_on_failure(self):
+        with tempfile.TemporaryDirectory() as d:
+            opened=[]
+            connect=sqlite3.connect
+            def tracked(*args,**kwargs):
+                db=connect(*args,**kwargs)
+                opened.append(db)
+                return db
+            path=Path(d)/'cache.sqlite3'
+            try:
+                with patch('julius.semantic_reasoning.sqlite3.connect',side_effect=tracked):
+                    store=Store(path)
+                    with closing(connect(path)) as db, db:
+                        db.execute('DROP TABLE semantic_cache')
+                    with self.assertRaises(sqlite3.OperationalError):
+                        store.put('example',{'records':[{'definition':'Example.'}]})
+                    with self.assertRaises(sqlite3.OperationalError):
+                        store.get('example')
+                self.assertEqual(len(opened),3)
+                for db in opened:
+                    with self.assertRaises(sqlite3.ProgrammingError):
+                        db.execute('SELECT 1')
+            finally:
+                for db in opened:db.close()
     def test_seed_not_a_question_table(self):
         self.assertGreaterEqual(len(seeds()[0]),50)
         self.assertIn('bank',foundation())

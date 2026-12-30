@@ -8,6 +8,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from functools import lru_cache
 from collections import defaultdict, deque
+from contextlib import closing
 import json,re,sqlite3,time
 from .language import foundation, catalog
 from .semantic_web import request
@@ -81,11 +82,11 @@ class Store:
         self.path=Path(path) if path else None;self.memory={}
         if self.path:
             self.path.parent.mkdir(parents=True,exist_ok=True)
-            with sqlite3.connect(self.path) as db:
+            with closing(sqlite3.connect(self.path)) as db, db:
                 db.execute('CREATE TABLE IF NOT EXISTS semantic_cache (k TEXT PRIMARY KEY, retrieved REAL NOT NULL, body TEXT NOT NULL)')
     def get(self,key):
         if not self.path:return self.memory.get(key)
-        with sqlite3.connect(self.path) as db:
+        with closing(sqlite3.connect(self.path)) as db, db:
             r=db.execute('SELECT retrieved,body FROM semantic_cache WHERE k=?',(key,)).fetchone()
         if not r or time.time()-r[0]>7*86400:return None
         try:return json.loads(r[1])
@@ -95,7 +96,7 @@ class Store:
         if not self.path:self.memory[key]=record;return
         data=json.dumps(record,ensure_ascii=False)
         if len(data)>150000:return
-        with sqlite3.connect(self.path) as db:
+        with closing(sqlite3.connect(self.path)) as db, db:
             db.execute('INSERT OR REPLACE INTO semantic_cache VALUES(?,?,?)',(key,time.time(),data))
             db.execute('DELETE FROM semantic_cache WHERE k IN (SELECT k FROM semantic_cache ORDER BY retrieved DESC LIMIT -1 OFFSET 4096)')
 
