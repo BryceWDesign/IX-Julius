@@ -1,6 +1,8 @@
 """Offline and controlled-transport tests of native semantic/web integration."""
 import json,tempfile,unittest,re,sqlite3
 from contextlib import closing
+from hashlib import sha256
+from urllib.parse import parse_qs,urlsplit,unquote
 from pathlib import Path
 from unittest.mock import patch
 from julius.semantic_reasoning import Reasoner,Store,extract,seeds
@@ -31,10 +33,103 @@ class FixtureTransport:
         raise OSError('fixture missing')
     def fetch(self,kind,a,b=''):return lookup({'kind':kind,'subject':a,'property':b},self)
 
+class EncyclopediaFixture:
+    """Controlled HTTP responses; not a recording of a live MediaWiki request."""
+    def __init__(self,*,fail=False,empty=False):
+        self.calls=[];self.requests=[];self.fail=fail;self.empty=empty;self.extract_hash=None
+    def get(self,url):
+        self.calls.append(url)
+        u=urlsplit(url);params=parse_qs(u.query)
+        if self.fail:raise OSError('HTTP 202' if 'duckduckgo' in u.netloc else 'HTTP 503')
+        if u.netloc=='api.dictionaryapi.dev':
+            word=unquote(u.path.rsplit('/',1)[-1])
+            defs={'planet':'A celestial body orbiting a star.',
+                  'closest':'At the smallest distance.',
+                  'sun':'The star at the center of the Solar System.',
+                  'towel':'A cloth used for wiping, especially one used for drying anything wet, as a person after a bath.',
+                  'dry':'To remove liquid from a surface.',
+                  'hands':'The parts of the body at the ends of the arms.',
+                  'absorbent':'Having the ability to absorb liquid.',
+                  'absorb':'To take in liquid.',
+                  'close':'At a short distance; near.'}
+            if word not in defs:raise OSError('HTTP 404')
+            data=[{'meanings':[{'partOfSpeech':'noun' if word in ('planet','sun','towel','hands') else 'adjective' if word in ('absorbent','close','closest') else 'verb','definitions':[{'definition':defs[word]}]}]}]
+            if word=='towel':data[0]['meanings'].append({'partOfSpeech':'verb','definitions':[{'definition':'To dry by using a towel.'}]})
+        elif u.netloc=='en.wikipedia.org' and params.get('list')==['search']:
+            query=params['srsearch'][0]
+            if query=='planet closest to the sun':pid,title=19694,'Mercury (planet)'
+            elif query=='towel dry wet hands':pid,title=101,'Towel'
+            else:pid,title=102,'Test article'
+            data={'query':{'search':[{'ns':0,'title':title,'pageid':pid,
+                                      'snippet':'This deliberately misleading snippet must never be returned.'},
+                                     {'ns':1,'title':'Talk:Other','pageid':999}]}}
+        elif u.netloc=='en.wikipedia.org' and params.get('prop')==['extracts']:
+            pid=int(params['pageids'][0]);assert pid!=999
+            title,extract={19694:('Mercury (planet)','Mercury is the first planet from the Sun and the smallest in the Solar System. Being the most interior orbiting planet, it always appears close to the Sun in the sky.'),
+                           101:('Towel','A towel is a piece of absorbent cloth used for drying or wiping a surface. Towels draw moisture through direct contact.'),
+                           102:('Test article','An unrelated article.') }[pid]
+            data={'query':{'pages':[{'pageid':pid,'title':title,'extract':'' if self.empty else extract}]}}
+        else:raise OSError('HTTP 202')
+        body=json.dumps(data).encode()
+        if params.get('prop')==['extracts']:self.extract_hash=sha256(body).hexdigest()
+        return Page(url,body,'application/json')
+    def fetch(self,kind,a,b=''):
+        self.requests.append((kind,a,b))
+        return lookup({'kind':kind,'subject':a,'property':b},self)
+
+
 def ask(c,text):
     s=c.call({'op':'new'});return c.call({'op':'send','id':s['id'],'revision':0,'text':text})['turns'][-1]
 
 class SemanticTests(unittest.TestCase):
+    def test_dictionary_pos_budget_balanced(self):
+        class ManyDefinitions:
+            def get(self,url):
+                data=[{'meanings':[{'partOfSpeech':'noun','definitions':[{'definition':f'Noun sense {i}.'} for i in range(20)]},
+                                   {'partOfSpeech':'verb','definitions':[{'definition':f'Verb sense {i}.'} for i in range(20)]},
+                                   {'partOfSpeech':'adjective','definitions':[{'definition':'At a short distance.'}]}]}]
+                return Page(url,json.dumps(data).encode(),'application/json')
+        r=lookup({'kind':'definition','subject':'close','property':''},ManyDefinitions())
+        self.assertEqual(r['status'],'retrieved')
+        self.assertIn('adjective',[x['part_of_speech'] for x in r['records']])
+        self.assertGreater(len(r['records']),12)
+        self.assertLessEqual(len(r['records']),32)
+    def test_mediawiki_search_discovery_then_article_evidence(self):
+        t=EncyclopediaFixture();r=t.fetch('relation','planet','closest to the sun')
+        self.assertEqual(r['status'],'retrieved')
+        self.assertEqual(len(t.calls),2)
+        self.assertEqual(r['records'][0]['title'],'Mercury (planet)')
+        self.assertEqual(r['records'][0]['url'],'https://en.wikipedia.org/?curid=19694')
+        self.assertEqual(r['records'][0]['sha256'],t.extract_hash)
+        self.assertIn('Mercury is the first planet',r['records'][0]['definition'])
+        self.assertNotIn('misleading snippet',json.dumps(r))
+        self.assertEqual([x['action'] for x in r['trace']],['search','extracts'])
+    def test_mediawiki_hit_without_article_is_not_evidence(self):
+        t=EncyclopediaFixture(empty=True)
+        r=t.fetch('relation','planet','closest to the sun')
+        self.assertEqual(r['status'],'insufficient_evidence')
+        self.assertFalse(r['records'])
+        self.assertTrue(any('duckduckgo' in q for q in t.calls))
+    def test_mediawiki_unrelated_article_not_relation(self):
+        t=EncyclopediaFixture();r=t.fetch('relation','flarnix','glorbex')
+        self.assertFalse(r['records'])
+    def test_old_search_excerpt_cache_not_a_definition(self):
+        t=EncyclopediaFixture();r=Reasoner(web=True,fetch=t.fetch)
+        r.store.put(json.dumps(['definition','towel','']),{'records':[{'kind':'search_excerpt','definition':'Unrelated passage.','url':'https://example.org'}]})
+        x=r.solve('What is a towel?',{})
+        self.assertEqual(x['status'],'retrieved')
+        self.assertIn('cloth',x['text'])
+        self.assertEqual(t.requests,[('definition','towel','')])
+    def test_mediawiki_unrelated_title_not_definition(self):
+        t=EncyclopediaFixture();r=t.fetch('definition','flarnix')
+        self.assertFalse(r['records'])
+        self.assertTrue(any('dictionaryapi' in q for q in t.calls))
+    def test_both_provider_failures_visible(self):
+        t=EncyclopediaFixture(fail=True);r=t.fetch('relation','planet','closest to the sun')
+        self.assertEqual(r['status'],'unavailable')
+        self.assertFalse(r['records'])
+        self.assertTrue(any(x.get('provider')=='mediawiki' and '503' in x.get('error','') for x in r['trace']))
+        self.assertTrue(any(x.get('provider')=='zero-public-search' and '202' in x.get('error','') for x in r['trace']))
     def test_persistent_store_releases_connections(self):
         # Linux permits deleting open files; explicitly check closed database
         # handles so this regression is detected on every operating system.

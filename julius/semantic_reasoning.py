@@ -105,20 +105,39 @@ class Reasoner:
         self.web=web;self.store=Store(cache);self.fetch=fetch
     def search(self,kind,a,b,ctx):
         key=json.dumps([kind,a,b])
-        cached=self.store.get(key)
+        attempted=ctx.setdefault('attempted',{})
+        if key in attempted:return attempted[key]
+        cache_key=json.dumps(['definition-v2',a,b]) if kind=='definition' else key
+        cached=self.store.get(cache_key)
         if cached:
-            ctx['trace'].append({'kind':kind,'subject':a,'property':b,'status':'cached','sources':[r.get('url') for r in cached.get('records',[])]})
-            return cached.get('records',[])
+            rows=cached.get('records',[])
+            if kind=='definition':
+                # Older versions cached arbitrary search excerpts as lexical
+                # definitions. Ignore those, including on offline restarts.
+                rows=[r for r in rows if r.get('kind') in ('dictionary','encyclopedia_definition')]
+            if rows:
+                entry={'kind':kind,'subject':a,'property':b,'status':'cached','sources':[r.get('url') for r in rows]}
+                if cached.get('trace'):entry['provider_trace']=cached['trace'][:12]
+                ctx['trace'].append(entry)
+                attempted[key]=rows
+                return attempted[key]
         if not self.web or ctx['remaining']<=0 or not concept(a) or (b and not concept(b)):return []
         ctx['remaining']-=1
         record=self.fetch(kind,a,b)
         valid=[]
-        for r in record.get('records',[])[:12]:
+        for r in record.get('records',[])[:32 if kind=='definition' else 12]:
             if isinstance(r,dict) and isinstance(r.get('definition'),str) and 5<=len(r['definition'])<=600 and str(r.get('url','')).startswith('https://'):
-                valid.append({k:r.get(k) for k in ('term','definition','url','sha256','kind','part_of_speech')})
+                valid.append({k:r.get(k) for k in ('term','definition','url','sha256','kind','part_of_speech','provider','title','retrieval_url')})
         record=dict(record,records=valid)
-        self.store.put(key,record)
-        ctx['trace'].append({'kind':kind,'subject':a,'property':b,'status':record.get('status'),'sources':[r['url'] for r in valid]})
+        self.store.put(cache_key,record)
+        entry={'kind':kind,'subject':a,'property':b,'status':record.get('status'),'sources':[r['url'] for r in valid]}
+        # Expose transport diagnostics without raw web content or private chat history.
+        if record.get('trace'):entry['provider_trace']=record['trace'][:12]
+        if record.get('errors'):entry['errors']=record['errors'][:4]
+        for k in ('detail','error'):
+            if record.get(k):entry[k]=str(record[k])[:200]
+        ctx['trace'].append(entry)
+        attempted[key]=valid
         return valid
     def get_def(self,term,state,ctx):
         data,_=seeds()
@@ -133,11 +152,14 @@ class Reasoner:
             if len(picked)==1:return [(picked[0].gloss,'local:'+picked[0].source+':'+term)]
             ctx['trace'].append({'kind':'definition','subject':term,'status':'ambiguous','senses':[s.gloss for s in picked]})
             return []
-        rows=self.search('definition',term,'',ctx)
+        rows=[r for r in self.search('definition',term,'',ctx) if r.get('kind') in ('dictionary','encyclopedia_definition')]
         if not rows:return []
         # Select a unique interpretation by context cues; do not merge competing
         # senses from a dictionary. Use the highest contextual overlap only.
         context=set(re.findall(r'[a-z]+',ctx['question']))-STOP-set(term.split())
+        if re.search(r'\b(?:a|an|the|this|that) '+re.escape(term)+r'\b',ctx['question']):
+            nouns=[r for r in rows if r.get('part_of_speech')=='noun']
+            if nouns:rows=nouns
         scores=[len((set(re.findall(r'[a-z]+',r['definition'].casefold()))-STOP)&context) for r in rows]
         best=max(scores)
         top=[r for r,s in zip(rows,scores) if s==best]
@@ -189,7 +211,7 @@ class Reasoner:
             return dict(kind='Web research',status='retrieved',text=x['value']+'. '+('This value was reported by '+str(n)+' distinct hosts; agreement is not proof of truth.' if n>1 else 'Reported by one retrieved source; not independently verified.'),evidence=[r['url']+' #sha256='+str(r.get('sha256','')) for r in x['records']])
         return None
 
-    def solve(self,raw,state):
+    def solve(self,raw,state,*,ctx=None,allow_generic=True):
         if raw.strip().casefold().startswith('web read:'):
             url=raw.strip().split(':',1)[1].strip()
             if not self.web:return dict(kind='Web research',status='unknown',text='Public internet is disabled.',evidence=[])
@@ -199,7 +221,7 @@ class Reasoner:
                 r=rows[0]
                 return dict(kind='Web research',status='retrieved',text='Public page excerpt (not independently verified): '+r['definition'][:1800],evidence=[r['url']+' #sha256='+str(r.get('sha256',''))])
             return dict(kind='Web research',status='unknown',text='Public page retrieval: '+str(record.get('status')),evidence=[])
-        q=clean(raw);ctx={'remaining':3,'trace':[],'question':q}
+        q=clean(raw);ctx=ctx if ctx is not None else {'remaining':3,'trace':[],'question':q}
         explicit=q.startswith('web research:') or q.startswith('semantic:')
         if explicit:q=q.split(':',1)[1].strip()
         if not explicit and not re.match(r'^(?:why|how|what|which|where|who|define|look up)\b',q):return None
@@ -250,12 +272,12 @@ class Reasoner:
                 return self.unknown(a,prop,{},ctx)
         if explicit and concept(norm(q)):
             a=norm(q);rows=self.search('relation',a,'overview',ctx)
-            if rows:return dict(kind='Web research',status='retrieved',text='Retrieved evidence (not independently verified):\n'+'\n'.join(r['definition'] for r in rows[:3]),evidence=[r['url'] for r in rows[:3]],semantic_trace=ctx['trace'])
+            if rows:return dict(kind='Web research',status='retrieved',text='Retrieved evidence (not independently verified):\n'+'\n'.join(r['definition'] for r in rows[:3]),evidence=[r['url']+' #sha256='+str(r.get('sha256','')) for r in rows[:3]],semantic_trace=ctx['trace'])
             return self.unknown(a,'overview',{},ctx)
         # Research other public information requests without forcing a fake
         # semantic interpretation. Never forward whole chat messages or private
         # personal requests. Only short concept keywords are transmitted.
-        if self.web and not re.search(r'\b(?:my|your|our|me|i|private|password|credential|address|phone|email)\b',q):
+        if allow_generic and self.web and not re.search(r'\b(?:my|your|our|me|i|private|password|credential|address|phone|email)\b',q):
             terms=[w for w in re.findall(r'[a-z][a-z0-9-]*',q) if w not in STOP and len(w)>2]
             terms=list(dict.fromkeys(terms))[:7]
             if len(terms)>=2:

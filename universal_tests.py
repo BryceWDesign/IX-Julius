@@ -4,7 +4,7 @@ from pathlib import Path
 from julius.conversation import Conversations
 from julius.semantic_reasoning import Reasoner
 from julius.universal_semantics import Universal,analyze
-from semantic_tests import FixtureTransport
+from semantic_tests import FixtureTransport,EncyclopediaFixture
 from julius.unified_store import UnifiedStore,read_state
 from run_unified import host
 import subprocess,sys
@@ -97,6 +97,48 @@ class UniversalTests(unittest.TestCase):
         t=FixtureTransport();c=Conversations(self.p/'live.db',internet=True,semantic_fetch=t.fetch)
         a=send(c,c.call({'op':'new'}),'What is the capital of Novaria?')['turns'][-1]
         self.assertEqual(a['status'],'retrieved',a);self.assertIn('Selden',a['text'])
+    def test_live_provider_regression_planet_and_towel(self):
+        # Run both normal CLI coordinator and chat dispatch with controlled
+        # transport. No production dictionary entries or answer tables added.
+        for use_chat in (False,True):
+            for question,terms,relation,expected in (
+                ('Which planet is closest to the Sun?',['planet','closest','sun'],('planet','closest to the sun'),'Mercury is the closest planet'),
+                ('Why does a towel dry wet hands?',['towel','dry','hands'],('towel','dry wet hands'),'absorb liquid')):
+                with self.subTest(chat=use_chat,question=question):
+                    t=EncyclopediaFixture()
+                    if use_chat:
+                        c=Conversations(self.p/('chat-'+terms[0]+'.db'),internet=True,semantic_fetch=t.fetch)
+                        a=send(c,c.call({'op':'new'}),question)['turns'][-1]
+                    else:a=Universal(Reasoner(web=True,fetch=t.fetch)).standalone(question)
+                    self.assertEqual(a['status'],'inferred',a)
+                    self.assertIn(expected,a['text'])
+                    self.assertTrue(a['proof']['premises'])
+                    self.assertEqual(t.requests[:len(terms)],[('definition',term,'') for term in terms])
+                    self.assertEqual(t.requests[len(terms)],('relation',*relation))
+                    if terms[0]=='towel':
+                        self.assertIn(('definition','absorbent',''),t.requests)
+                        self.assertIn(('definition','absorb',''),t.requests)
+                    self.assertEqual(a['semantic_analysis']['initial_unresolved_concepts'],terms)
+                    self.assertTrue(a['semantic_analysis']['contextual_senses'])
+                    self.assertEqual(a['semantic_analysis']['definition_lookup_attempts'],terms)
+                    self.assertTrue(any(t.extract_hash in s for s in a['evidence']))
+                    self.assertTrue(any(x.get('kind')=='relation' and x.get('provider_trace') for x in a['semantic_trace']))
+                    self.assertFalse(any('duckduckgo' in x for x in t.calls))
+    def test_bounded_research_and_unavailable(self):
+        t=EncyclopediaFixture(fail=True)
+        a=Universal(Reasoner(web=True,fetch=t.fetch)).standalone('Which planet is closest to the Sun?')
+        self.assertEqual(a['status'],'unknown')
+        self.assertFalse(a['evidence'])
+        self.assertTrue(any(x.get('kind')=='relation' and x.get('provider_trace') for x in a['semantic_trace']))
+        calls=[]
+        def unavailable(kind,a,b):
+            calls.append((kind,a,b));return {'status':'unavailable','records':[]}
+        a=Universal(Reasoner(web=True,fetch=unavailable)).standalone('Why does flarnix glorbex jantix kelvox lornax mavrix nordix praxel quarnix rixal solvex trunax?')
+        self.assertLessEqual(len(calls),8)
+        self.assertEqual(len([x for x in calls if x[0]=='definition']),6)
+        self.assertTrue(any(x[0]=='relation' for x in calls))
+        self.assertTrue(a['semantic_analysis']['definition_lookup_deferred'])
+        self.assertEqual(a['status'],'unknown')
     def test_private_not_transmitted(self):
         c=Conversations(self.p/'live.db',internet=True,semantic_fetch=lambda *_:self.fail('private query transmitted'))
         a=send(c,c.call({'op':'new'}),'What is my password?')['turns'][-1];self.assertNotEqual(a.get('status'),'retrieved')

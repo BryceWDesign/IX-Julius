@@ -45,8 +45,14 @@ variable bindings, provenance and assumptions. The same rules operate on
 different entities, reversed comparisons and paraphrased questions.
 The existing recursive definition graph is a provider alongside these rules,
 and is consulted for purpose and functional relationships. Unknown public
-information may be researched via the bundled IX-Zero read-only transport;
-retrieved excerpts are not independently verified facts or executable code.
+information may be researched via the bundled IX-Zero read-only transport.
+On unresolved public questions, up to six missing concepts are individually
+looked up before relationship research, sharing an eight-lookup budget. The
+analysis records the initial gaps, attempted, deferred and remaining concepts.
+DictionaryAPI supplies lexical definitions; MediaWiki searches discover articles
+whose plaintext extracts may provide evidence, with Zero public search as a
+relationship fallback. Search-result snippets alone are not accepted as evidence.
+Retrieved excerpts are not independently verified facts or executable code.
 Questions involving private information stay local. A prior scenario may be
 reused for a local follow-up only with a matching contextual cue, with reuse
 recorded in the trace. Up to three distinct question clauses can be processed
@@ -69,3 +75,8 @@ autonomous modification is introduced.
 See `python -B -m unittest -v universal_tests` for semantic-first routing,
 multiple contexts, relation transfer, contrast/negative controls, fixture
 retrieval, offline CLI, and integrated mission checks.
+
+
+## Source-bound composition
+
+Unresolved public questions can now revisit competing lexical senses against relevant source excerpts. When the bounded compositional grammar applies, it can investigate a property introduced by the source, follow an action definition, and validate a typed conclusion. The result is explicitly marked `inferred` and includes premise quotes, bindings, source identifiers and conditional assumptions. Contradictory or inadequate source evidence remains disputed or unproven. This is not unrestricted natural-language understanding, and an `inferred` response does not establish that public-source assertions are true. See [SEMANTIC.md](SEMANTIC.md) for supported proof families, budgets and limitations.

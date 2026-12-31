@@ -57,7 +57,7 @@ Plan: I have document
 Plan: I can email if I have document to get delivered in 4 minutes; available
 Plan: solve my draft
 
-Use “show memory”, “correct Nova is a robot”, “forget Nova” or “forget rule robot”. Each chat has separate local memory. I cannot search the web or understand arbitrary prose."""
+Use “show memory”, “correct Nova is a robot”, “forget Nova” or “forget rule robot”. Each chat has separate local memory. Public web research is available when enabled in the semantic interface; offline or classic mode uses local or cached knowledge only. I cannot reliably understand arbitrary prose."""
 
 
 def fixture(name):

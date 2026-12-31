@@ -356,33 +356,76 @@ class Universal:
     def research(self,raw,state,frame):
         if raw.strip().casefold().startswith(('web read:','web research:','semantic:')):
             return self.reasoner.solve(raw,state)
-        if not self.reasoner.web or not self.public_question(raw,frame):return None
-        # Preserve the question when it is embedded in a conditional. Local
-        # analysis and exact providers have already been tried.
-        ctx={'remaining':3,'trace':[],'question':raw.casefold()}
+        if not self.public_question(raw,frame):return None
+        # The initial analyzer deliberately used local knowledge only. Resolve
+        # missing public concepts individually now, reserving a relationship
+        # lookup even if definitions are ambiguous or unavailable.
+        ctx={'remaining':8,'trace':[],'question':raw.casefold()}
+        initial=list(frame['unresolved_concepts'])
+        frame['initial_unresolved_concepts']=initial
+        attempted=[];resolved=set()
+        for term in initial:
+            if len(attempted)>=6 or ctx['remaining']<=2:break
+            if not concept(term):continue
+            attempted.append(term)
+            defs=self.reasoner.get_def(term,state,ctx)
+            if defs:
+                frame['definitions'].append({'concept':term,'alternatives':[{'text':text,'source':src} for text,src in defs]})
+                resolved.add(term)
+        frame['unresolved_concepts']=[t for t in initial if t not in resolved]
+        frame['definition_lookup_attempts']=attempted
+        frame['definition_lookup_deferred']=[t for t in initial if t not in attempted]
         q=frame['request']
         purpose=has(r'\b(?:help|helps|useful|beneficial|protect|purpose|require|provide|measure)\b',q)
         if purpose:
-            proven=self.functional(raw,state,frame,self.reasoner,ctx)
+            # Keep one request available for the relationship query.
+            reserved=min(1,ctx['remaining'])
+            ctx['remaining']-=reserved
+            try:proven=self.functional(raw,state,frame,self.reasoner,ctx)
+            finally:ctx['remaining']+=reserved
             if proven:return proven
-            if ctx['remaining']<=0 and ctx['trace']:
-                return dict(kind='Semantic reasoning',status='unknown',text='I could not establish a supported relationship from the retrieved definitions.',evidence=[],semantic_trace=ctx['trace'])
-            # Preserve the shared budget for the relationship lookup below.
             r=None
         else:
-            r=self.reasoner.solve(q,state)
-            if r and r.get('status') in ('supported','retrieved','recorded','disputed'):return r
-            if (r or {}).get('semantic_trace'):return r
-        # If a grammar has no direct query plan, derive a bounded public query
-        # from the analyzed concepts rather than transmitting the conversation.
+            # The direct grammar and generic planner share the same budget
+            # and per-turn deduplication, including failed attempts.
+            r=self.reasoner.solve(q,state,ctx=ctx,allow_generic=False)
+            if r and r.get('status') in ('supported','retrieved','recorded','disputed'):
+                # Direct typed answers retain their existing contract, but
+                # available relational evidence can revisit lexical ambiguity.
+                rows=[row for key,items in ctx.get('attempted',{}).items() if json.loads(key)[0]=='relation' for row in items]
+                if rows:
+                    from .compositional import select_context
+                    select_context(self.reasoner,state,frame,ctx,rows,None,None)
+                return r
+            if r and (any(t.get('kind')=='relation' for t in ctx['trace']) or 'definition' in frame['operations']):return r
         terms=[x for x in frame['concepts'] if concept(x) and x not in STOP][:7]
         if len(terms)>=2:
-            a=terms[0];b=' '.join(terms[1:])[:79].rsplit(' ',1)[0] if len(' '.join(terms[1:]))>79 else ' '.join(terms[1:])
+            a=terms[0];b=' '.join(terms[1:])
+            # Preserve relation words (e.g. "closest to the sun") if a
+            # simple interrogative identifies a clear subject and predicate.
+            m=re.fullmatch(r'(?:which|what|who) (.+?) (?:is|are|was|were) (.+)',q)
+            if m and concept(clean(m[1])) and concept(clean(m[2])):
+                a,b=clean(m[1]),clean(m[2])
+            else:
+                # Preserve the stated action and object rather than rewriting
+                # them to lexical aliases in a short causal question.
+                from .compositional import causal_query
+                cause=causal_query(q)
+                if cause:
+                    subject,verb,modifier,patient=cause
+                    a,b=subject,' '.join((verb,modifier,patient))
+                else:
+                    m=re.fullmatch(r'(?:why|how) (?:does|do|did|would|could|can|will) (?:a |an |the )?('+re.escape(a)+r') (.+)',q)
+                    if m and concept(clean(m[2])):b=clean(m[2])
+            if len(b)>79:b=b[:79].rsplit(' ',1)[0]
             records=self.reasoner.search('relation',a,b,ctx)
             if records:
-                # The existing property and relation parser may establish an
-                # answer, but lexical relevance alone does not justify one.
-                return dict(kind='Web research',status='retrieved',text='Retrieved evidence for the question (not a proven answer):\n'+'\n'.join(x['definition'] for x in records[:3]),evidence=[x['url'] for x in records[:3]],semantic_trace=ctx['trace'])
+                from .compositional import compose
+                conclusion=compose(self.reasoner,state,frame,ctx,records,local_definition)
+                if conclusion:return conclusion
+                # Return supporting excerpts, not a fabricated proof or
+                # claim of general comprehension. Retain article hashes.
+                return dict(kind='Web research',status='retrieved',text='Retrieved evidence for the question (not a proven answer):\n'+'\n'.join(x['definition'] for x in records[:3]),evidence=[x['url']+' #sha256='+str(x.get('sha256','')) for x in records[:3]],semantic_trace=ctx['trace'])
             if ctx['trace']:return dict(kind='Semantic reasoning',status='unknown',text='I could not establish the answer. Public research: '+', '.join(str(x['status']) for x in ctx['trace'])+'.',evidence=[],semantic_trace=ctx['trace'])
         return r
     def finish(self,raw,state,frame,local,prior):

@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parent
 
 
 def native():
-    subprocess.run([sys.executable,"-B","-m","unittest","understanding_tests","semantic_tests","universal_tests","-v"],cwd=ROOT,check=True)
+    subprocess.run([sys.executable,"-B","-m","unittest","understanding_tests","semantic_tests","universal_tests","composition_tests","-v"],cwd=ROOT,check=True)
     subprocess.run([sys.executable,"-B","-m","unittest","discover","-s","assessment","-p","test_assessment.py","-v"],cwd=ROOT,check=True)
     subprocess.run([sys.executable,'-B','-m','unittest','-v','bundled_tests','neural_tests','stream_tests','discovery_tests','plastic_tests','selection_tests','routing_tests','exploration_tests','flexibility_tests','analogy_tests','collision_tests','detective_tests','chat_tests','language_tests','concept_tests','english_tests','genesis_tests','asc_tests','knowledge_tests','expansion_tests','dialogue_tests','unified_tests'],
                    cwd=ROOT,check=True)
