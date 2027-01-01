@@ -1,6 +1,6 @@
 # Knowledge transfer and adaptation
 
-Session 8 extends Vincent with two native, executable transfer mechanisms. Both learn from source observations, not a supplied source solution, and receive target observations without the evaluator's latent mapping. They run without external inference, arbitrary code execution, or IX-Zero. They are bounded research instruments rather than general-purpose language understanding.
+The knowledge transfer study extends Vincent with two native, executable transfer mechanisms. Both learn from source observations, not a supplied source solution, and receive target observations without the evaluator's latent mapping. They run without external inference, arbitrary code execution, or IX-Zero. They are bounded research instruments rather than general-purpose language understanding.
 
 ## Structural instrument
 
@@ -30,7 +30,7 @@ The optional eligible pool contains unlabeled target inputs. The challenge polic
 
 `{"history_transfer":{"source":[{"actions":["t","r"],"outputs":[0,1]}],"target":[{"actions":["g","f"],"outputs":[11,19]}],"queries":[["g","f","g"]],"fallback":true}}`
 
-The source is learned using the existing Session 7 partial minimal-state transducer engine. Target reset traces are used to infer an action-symbol permutation and an injective output-symbol recoding. A partial source path must actually be defined on the target receipt before the candidate can fit. Unknown response mappings, ambiguous predictions and undefined paths remain withheld. A missing compatible prior can invoke a fresh minimal machine search. No hidden state IDs or oracle outputs are supplied. The alphabet is limited to five action symbols, binding attempts to 100,000, and query lists to 32; the inherited history bounds also apply. The action vocabulary may include symbols seen in unlabeled queries. A short compatible prefix does not establish that the latent machine is unchanged.
+The source is learned using the existing partial minimal-state transducer engine from the world-learning study. Target reset traces are used to infer an action-symbol permutation and an injective output-symbol recoding. A partial source path must actually be defined on the target receipt before the candidate can fit. Unknown response mappings, ambiguous predictions and undefined paths remain withheld. A missing compatible prior can invoke a fresh minimal machine search. No hidden state IDs or oracle outputs are supplied. The alphabet is limited to five action symbols, binding attempts to 100,000, and query lists to 32; the inherited history bounds also apply. The action vocabulary may include symbols seen in unlabeled queries. A short compatible prefix does not establish that the latent machine is unchanged.
 
 ## Native chat
 
@@ -45,4 +45,4 @@ python -m research.history_transfer_benchmark --out history-transfer-replay.json
 python -m research.transfer_challenge --out transfer-challenge-replay.json
 ```
 
-The archived historical comparison uses neutral records of previously selected observations and documented outcomes, not bundled IX-Zero code or a new run of its transfer engine. See [Session 8 report](research/SESSION_8_REPORT.md) for evidence, controls and limitations.
+The archived historical comparison uses neutral records of previously selected observations and documented outcomes, not bundled IX-Zero code or a new run of its transfer engine. See [Knowledge transfer study report](research/KNOWLEDGE_TRANSFER_REPORT.md) for evidence, controls and limitations.

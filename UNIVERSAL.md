@@ -80,3 +80,7 @@ retrieval, offline CLI, and integrated mission checks.
 ## Source-bound composition
 
 Unresolved public questions can now revisit competing lexical senses against relevant source excerpts. When the bounded compositional grammar applies, it can investigate a property introduced by the source, follow an action definition, and validate a typed conclusion. The result is explicitly marked `inferred` and includes premise quotes, bindings, source identifiers and conditional assumptions. Contradictory or inadequate source evidence remains disputed or unproven. This is not unrestricted natural-language understanding, and an `inferred` response does not establish that public-source assertions are true. See [SEMANTIC.md](SEMANTIC.md) for supported proof families, budgets and limitations.
+
+## Grounded scenarios
+
+See [SCENARIO.md](SCENARIO.md) for the native possible-world evaluator, explicit scenario controls, local premise scope, typed proof and unresolved grammar boundaries. Compound scenario reasoning is selected only when all clauses and the question match the supported grammar.

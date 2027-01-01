@@ -79,11 +79,13 @@ class Unit:
 
 
 class Network:
+    population_limit = LIMIT
+
     def __init__(self, size=999, seed=31, *, interactions=False, numeric=False):
         self.numeric = numeric
         self.interactions = interactions
-        if type(size) is not int or not 2 <= size <= LIMIT:
-            raise ValueError('population outside [2,4096]')
+        if type(size) is not int or not 2 <= size <= self.population_limit:
+            raise ValueError(f'population outside [2,{self.population_limit}]')
         self.units = []
         self.seed = seed
         self.births = 0
@@ -93,7 +95,7 @@ class Network:
         self._grow(size)
 
     def _grow(self, count):
-        if count < 2 or count + len(self.units) > LIMIT:
+        if count < 2 or count + len(self.units) > self.population_limit:
             raise ValueError('growth exceeds budget or group too small')
         while count:
             n = min(GROUP, count)
@@ -212,7 +214,7 @@ class Network:
         for action in ('edges', 'prune', 'grow'):
             if action == 'prune' and len(self.groups) == 1:
                 continue
-            remaining = LIMIT - len(self.units)
+            remaining = self.population_limit - len(self.units)
             if action == 'grow' and remaining < 2:
                 continue
             trial = deepcopy(self)

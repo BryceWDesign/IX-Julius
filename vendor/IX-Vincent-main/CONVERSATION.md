@@ -1,6 +1,6 @@
 # Native conversation and counterfactual resource analysis
 
-Session 4 integrates existing native engines into a persistent controlled-English conversation. No language model is needed. This is a deterministic semantic protocol, not unrestricted language comprehension. It never executes actions or independently verifies the user-supplied world.
+The native dialogue study integrates existing native engines into a persistent controlled-English conversation. No language model is needed. This is a deterministic semantic protocol, not unrestricted language comprehension. It never executes actions or independently verifies the user-supplied world.
 
 ## Conversation state
 
@@ -51,7 +51,7 @@ From an active representation experiment with a completed, disjoint finite-domai
 
 The native dialogue has a deliberately small grammar. It is not a generative chatbot, and cannot parse arbitrary natural language or autonomously acquire a world model from ordinary prose. Context references are limited to implemented intents. The optional local language model adapter remains separate and is mock-tested only; it can draft a planning model, not supply verified truth. The research has not established general intellectual parity with IX-Zero, or autonomous invention of unrestricted action primitives or computational languages.
 
-## Session 5: numeric rule model
+## numeric rule model
 
 Use "numeric lab" or "new numeric rule", "rule sample: 1,2,1 = 2", "rule predict: 4,5,4", and "what should I test?". The numeric model is separate from planning and Boolean instrument models. A held-out rule audit seals training for that epoch; a new model is required for new training. Source-scoped models require "rule sample SOURCE: ...". "solve equation: 3*x=6" uses a native exact linear solver. See [NUMERIC.md](NUMERIC.md).
 
@@ -73,6 +73,6 @@ Type `history transfer lab` to initialize the latent-state example. Use `history
 
 Type `capability lab` to load an editable three-stage demonstration, or `new capability library` for an empty model. Append a complete training/audit stage via `capability stage: JSON` using the receipt format in [CAPABILITY.md](CAPABILITY.md). The learner automatically proposes and audits composed executable tokens. Type `list capabilities` for their IDs, generations, parents and active/revoked status. Use `capability apply: {"capability":"id from library","input":[4,-3,2]}` to execute one active capability without modifying the event ledger. Use `capability challenge: {"capability":"id from library","receipt":{"input":[2,3],"output":[3,99]}}` only when supplying a new observation; conflicting evidence revokes that recorded capability and its descendants. The stored model replays the event ledger, not a mutable external code library. Historical forecasts preceding revocation should not be interpreted as current active results. Audit evidence is caller-declared, and preferred forecasts can still be wrong under biased observations.
 
-## Hidden Boolean factorization (Session 10)
+## Hidden Boolean factorization
 
 Type `factorization lab` or select **Infer hidden Boolean relationships** for a bounded example that discovers a hidden partition of binary channels and a combining operation. Submit an editable `factorization` envelope (see FACTORIZATION.md). `factorization observe: JSON` adds a receipt before audit, `factorization audit: JSON` adds a disjoint held-out receipt, `factorization predict: JSON` evaluates an unlabeled binary row without modifying the model, and `factorization eligible: JSON` supplies an unlabeled inquiry pool. Training is sealed after audit in chat; load a new experiment for further training. Ask `what should I test?` for a suggested inquiry. Coverage-gated output may be withheld despite full agreement; an audited fit is not evidence of a universally correct underlying law.

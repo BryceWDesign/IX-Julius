@@ -1,4 +1,4 @@
-# Session 3: cognitive independence experiments
+# cognitive independence experiments
 
 ## Protocol
 

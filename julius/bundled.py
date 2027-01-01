@@ -1,7 +1,7 @@
 """Resolve the actual engine source trees shipped inside this distribution.
 
-These are the exact files from the original pinned commits, not recorded
-predictions. Retain the original live coordinator and isolated worker protocol
+The included engines derive from the pinned commits, not recorded
+predictions. Vincent documentation and diagnostic filenames are editorially normalized. Retain the original live coordinator and isolated worker protocol
 so existing receipts and historical replay evidence remain valid.
 """
 from contextlib import contextmanager
@@ -13,8 +13,10 @@ from .live import SOURCES
 
 ROOT = Path(__file__).resolve().parents[1]
 VENDOR = ROOT / 'vendor'
-# The manifest was generated from the exact SHA-256-verified upstream ZIPs.
+# Preserve the original source anchor used by existing cognitive receipts.
+# The distribution manifest separately authenticates the edited publication tree.
 MANIFEST_SHA256 = 'd7caa8f3cae30cfe77a64682c7ebed99d83c7e63177e6d93159200d90abd5e62'
+DISTRIBUTION_MANIFEST_SHA256 = 'b938f5f95e99226c0765227e428722ac5cab29ae2e4650f9359a1f57f2c9b431'
 
 
 def verify_tree(root, expected):
@@ -37,7 +39,7 @@ def verified_roots():
     manifest = VENDOR / 'SOURCES.json'
     require(not manifest.is_symlink(), 'unsafe source manifest')
     raw = manifest.read_bytes()
-    require(sha256(raw).hexdigest() == MANIFEST_SHA256, 'bundled source manifest drift')
+    require(sha256(raw).hexdigest() == DISTRIBUTION_MANIFEST_SHA256, 'bundled source manifest drift')
     records = json.loads(raw)
     require(set(records) == set(SOURCES), 'bundled source inventory')
     roots = {}

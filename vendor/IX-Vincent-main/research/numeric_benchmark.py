@@ -1,4 +1,4 @@
-"""Reproducible Session 5 challenge. Evaluator owns labels, learner receives
+"""Reproducible numerical abstraction challenge. Evaluator owns labels, learner receives
 only observed rows, query inputs, and legal unlabelled inquiry candidates."""
 import argparse, collections, copy, hashlib, json, math, random
 from pathlib import Path

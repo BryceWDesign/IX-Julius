@@ -1,6 +1,6 @@
-# Inventive reasoning (development session 2 of 4)
+# Inventive reasoning
 
-Session 2 extends the independent planner in two directions: relational transfer of observed transitions and review of optional goal conditions. Both use explicitly supplied finite, fictional or benign research models. Neither executes any real-world action.
+The inventive reasoning study extends the independent planner in two directions: relational transfer of observed transitions and review of optional goal conditions. Both use explicitly supplied finite, fictional or benign research models. Neither executes any real-world action.
 
 ## 1. Transfer an observed transition rather than a supplied action
 

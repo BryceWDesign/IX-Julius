@@ -1,4 +1,4 @@
-# Native cognitive foundations — Session 1
+# Native cognitive foundations
 
 Version 1.0.0 retained. No Zero code, imported models, pretrained weights or inference service are used. Shared benchmark questions are comparison data only. The original planner and discovery engine are preserved. New operations are separately testable Python functions in `vincent/foundations.py`, dispatched through local browser chat and backed by a separate SQLite context record for each conversation.
 
@@ -22,4 +22,4 @@ Notes, document text and evidence are stored as JSON in an additive SQLite table
 
 ## Research boundary
 
-These are conventional computational foundations integrated into Vincent independently, not claims of novel algorithms or general intelligence. Their role is to provide exact calculations, explicit counterexamples and auditable evidence for future alternative-formation experiments. Session 2 will need to establish whether these capabilities can be used together to discover solutions across genuinely different problems. No automatic bridge promotes evidence or generated proposals into verified available actions.
+These are conventional computational foundations integrated into Vincent independently, not claims of novel algorithms or general intelligence. Their role is to provide exact calculations, explicit counterexamples and auditable evidence for future alternative-formation experiments. The inventive reasoning study will need to establish whether these capabilities can be used together to discover solutions across genuinely different problems. No automatic bridge promotes evidence or generated proposals into verified available actions.

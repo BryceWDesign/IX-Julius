@@ -1,4 +1,4 @@
-# Structural and spatial abstraction (development session 6)
+# Structural and spatial abstraction
 
 The native spatial engine infers bounded grid transformations from example pairs. It is an independent implementation, not a Zero dependency, pretrained model, ARC task-ID lookup or unrestricted program synthesizer. It may return no prediction.
 
@@ -42,4 +42,4 @@ An exact translation-normalized motif does not equate rotated or reflected shape
 
 ## Experimental evidence
 
-See research/SESSION_6_REPORT.md, protocol JSONs, full records, and reproduction logs. The public ARC training/evaluation datasets are included solely as separate Apache-2.0 third-party research fixtures; see research/third_party/ARC-AGI-PROVENANCE.md. The Zero v10 comparison uses neutral archived outputs rescored on the same public evaluation data. It does not invoke or bundle Zero's solver. The benchmark coverage is low and the comparison does not establish general cognitive parity.
+See research/SPATIAL_ABSTRACTION_REPORT.md, protocol JSONs, full records, and reproduction logs. The public ARC training/evaluation datasets are included solely as separate Apache-2.0 third-party research fixtures; see research/third_party/ARC-AGI-PROVENANCE.md. The Zero v10 comparison uses neutral archived outputs rescored on the same public evaluation data. It does not invoke or bundle Zero's solver. The benchmark coverage is low and the comparison does not establish general cognitive parity.

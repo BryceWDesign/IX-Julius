@@ -1,6 +1,6 @@
 # Cumulative capability formation
 
-Session 9 adds a native executable capability library to IX-Vincent. A capability is a learned composition of bounded, pure vector operations. It is a new callable *composite*, not a newly invented primitive, external tool, arbitrary program, general cognitive architecture, or proof of AGI.
+The capability formation study adds a native executable capability library to IX-Vincent. A capability is a learned composition of bounded, pure vector operations. It is a new callable *composite*, not a newly invented primitive, external tool, arbitrary program, general cognitive architecture, or proof of AGI.
 
 ## What changes between learning stages?
 
@@ -64,4 +64,4 @@ python -m research.capability_benchmark --out capability-replay.json
 python -m research.capability_recombination --out recombination-replay.json
 ```
 
-The result JSON files include complete observations, held-out outputs, selected witnesses, dependency sets, the baseline arms, counterexample results and work counters. See [Session 9 report](research/SESSION_9_REPORT.md). These are authored synthetic diagnostics with separate development/validation seeds, not an independent general intelligence test. They do not use IX-Zero code, pretrained models, external inference, or an externally provided target program. Earlier Vincent engines are preserved; this new vector composition library does not automatically synthesize with all earlier engines.
+The result JSON files include complete observations, held-out outputs, selected witnesses, dependency sets, the baseline arms, counterexample results and work counters. See [Capability formation study report](research/CAPABILITY_FORMATION_REPORT.md). These are authored synthetic diagnostics with separate development/validation seeds, not an independent general intelligence test. They do not use IX-Zero code, pretrained models, external inference, or an externally provided target program. Earlier Vincent engines are preserved; this new vector composition library does not automatically synthesize with all earlier engines.

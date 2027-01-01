@@ -1,4 +1,4 @@
-# Native numerical abstraction (Session 5)
+# Native numerical abstraction
 
 This is a bounded integer rule learner, not a general symbolic mathematician or a model of general intelligence. A user supplies observations of the form input sequence -> integer output, and new inputs to predict. The unknown rule is not supplied. Vincent constructs alternative representations, works backward from the observed label vector, and selects discriminating observations.
 
@@ -67,4 +67,4 @@ The conservative policy fits only source receipts marked calibrated whose declar
 
 The independent linear solver operates by preserving an exact rational affine pair for each subexpression and solving the final equality. Nonlinear products, variable denominators and arbitrary syntax are rejected. It works in x only; no general equation solving claim.
 
-See [Session 5 report](research/SESSION_5_REPORT.md) for positive controls, protocol and limitations.
+See [Numerical abstraction study report](research/NUMERICAL_ABSTRACTION_REPORT.md) for positive controls, protocol and limitations.

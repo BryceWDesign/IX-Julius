@@ -7,7 +7,7 @@ import subprocess
 import sys
 import uuid
 
-from .core import canonical, require
+from .core import canonical, require, fingerprint
 from .language import language, catalog
 from .concept_chat import respond as concept_answer
 from .english import interpret
@@ -524,7 +524,7 @@ class Conversations:
             return self.native_reply(state,msg,turn,knowledge,capabilities)
         # Every natural-language turn is analyzed before selecting a provider.
         # Multi-question batches are bounded and each answer retains its trace.
-        if msg.count('?')>1 and not msg.strip().casefold().startswith(('understand:','web read:','web research:')):
+        if msg.count('?')>1 and not msg.strip().casefold().startswith(('understand:','web read:','web research:','scenario:','scenario add:','scenario question:')):
             parts=[p.strip()+'?' for p in msg.split('?')[:-1] if p.strip()]
             tail=msg.split('?')[-1].strip()
             if tail:parts.append(tail)
@@ -538,6 +538,12 @@ class Conversations:
         from copy import deepcopy
         from .universal_semantics import analyze,has,tokens
         u=self.universal;frame=u.analyze(msg,state)
+        from .scenario import handle as scenario_control
+        scoped=scenario_control(state,msg)
+        if scoped is not None:
+            frame['intent']='control';frame['scenario_control']=True
+            state['why']='; '.join(scoped.get('evidence',[]))[:6000] or scoped['text'][:6000]
+            return dict(scoped,semantic_analysis=frame)
         explicit=msg.strip().casefold().startswith(('semantic:', 'web research:', 'web read:'))
         # Explicit controls stay deterministic; they are analyzed but never
         # become accidental public queries or silently mutate another engine.
@@ -553,7 +559,7 @@ class Conversations:
                 joined=old.rstrip(' .!?')+'. '+msg
                 combined=analyze(joined,state)
                 candidate=u.local(joined,state,combined)
-                if candidate and candidate.get('proof'):
+                if candidate and candidate.get('proof') and candidate['proof'].get('rule')!='scenario-possible-worlds-v1':
                     local=candidate;frame=combined;frame['context_reused']=True
         if explicit:
             result=local or u.research(msg,state,frame)
@@ -598,6 +604,99 @@ class Conversations:
                              f"Research steps: {research['steps'] if research else 0}. "
                              f"Pending missions: {sum(m['status']=='pending' for m in snapshot['missions'].values())}. "
                              "This is a read-only snapshot; run the foreground unified command to advance it.")
+        elif t=='cognitive workspace':
+            from .cognitive_workspace import project, describe
+            workspace=project(snapshot)
+            result=dict(kind='Cognitive workspace',status='recorded',text=describe(workspace),
+                        workspace_anchor=workspace['workspace_anchor'],
+                        evidence=['Workspace projection: '+workspace['workspace_anchor']])
+        elif t=='executive plan':
+            from .executive import project, describe
+            plan=project(snapshot)
+            result=dict(kind='Executive plan',status='recorded',text=describe(plan),
+                        planning=plan,evidence=['Executive portfolio: '+plan['plan_anchor']])
+        elif t=='inquiry status':
+            from .targeted_inquiry import history,describe
+            view=history(snapshot)
+            result=dict(kind='Inquiry status',status='recorded',text=describe(view),
+                        inquiry_actions=view['actions'],evidence=['Inquiry history anchor: '+fingerprint(view)])
+        elif t=='challenge status':
+            from .evidence_challenge import history,describe
+            view=history(snapshot)
+            result=dict(kind='Challenge status',status='recorded',text=describe(view),
+                        challenge_actions=view['actions'],evidence=['Challenge history anchor: '+fingerprint(view)])
+        elif t=='investigation status':
+            from .adaptive_inquiry import history,describe
+            view=history(snapshot)
+            result=dict(kind='Investigation status',status='recorded',text=describe(view),
+                        investigation_actions=view['actions'],evidence=['Investigation history anchor: '+fingerprint(view)])
+        elif t=='lifelong status':
+            from .lifelong import history
+            view=history(snapshot)
+            result=dict(kind='Lifelong status',status='recorded',
+                        text=f"Persistent neural bank: {view['population'] or 0} units, "
+                             f"{view['adapted_units']} adapted units, {len(view['skills'])} retained skills. "
+                             "Read-only committed state; explicit foreground missions authorize learning.",
+                        lifelong=view,evidence=['Lifelong memory anchor: '+view['memory_anchor']])
+        elif t=='population status':
+            from .population_mission import history
+            view=history(snapshot)
+            result=dict(kind='Population status',status='recorded',
+                        text=f"Population missions: {view['completed']} completed, {view['pending']} pending. "
+                             "Groups and active encoder counts are recorded per task; "
+                             "this is a read-only view, not ongoing neural activity.",
+                        population=view,evidence=['Population history anchor: '+fingerprint(view)])
+        elif t=='hypothesis status':
+            from .hypothesis import history,describe
+            view=history(snapshot)
+            result=dict(kind='Hypothesis status',status='recorded',text=describe(view),
+                        hypotheses=view,evidence=['Hypothesis history anchor: '+fingerprint(view)])
+        elif t=='metacognitive status':
+            from .metacognition import project, describe
+            reflection=project(snapshot)
+            result=dict(kind='Metacognitive status',status='recorded',text=describe(reflection),
+                        reflection_anchor=reflection['reflection_anchor'],
+                        evidence=['Reflection projection: '+reflection['reflection_anchor']])
+        elif t.startswith('review:'):
+            from .metacognition import project
+            name=msg.strip()[7:].strip().rstrip(' .?!')
+            row=next((r for r in project(snapshot)['rows'] if r['id']==name),None)
+            if row is None:
+                result=dict(kind='Metacognitive status',status='unknown',text='No completed semantic mission with that ID.')
+            else:
+                effective=row['effective']
+                prefix=('Reviewed assessment: ' if row['review_status']=='complete' else 'Original assessment (no completed review): ')
+                if not row['effective_snapshot_current']:prefix+='Older evidence snapshot. '
+                result=dict(kind='Metacognitive status',status=row['effective_assessment_status'],
+                            text=prefix+effective['text'],
+                            evidence=['Effective receipt: '+row['effective_receipt'],
+                                      'Original receipt: '+row['original_receipt']])
+        elif t=='regulation status':
+            from .regulation import project, describe
+            regulation=project(snapshot)
+            result=dict(kind='Regulation status',status='recorded',text=describe(regulation),
+                        regulation=regulation,evidence=['Regulation forecast: '+regulation['forecast_anchor']])
+        elif t=='association memory':
+            from .association import view
+            memory=view(snapshot)
+            result=dict(kind='Association memory',status='recorded',
+                        text=f"Active associative links: {memory['active_links']}/{memory['capacity']}. "
+                             "Read-only view; committed retrieval missions reinforce links.",
+                        association_anchor=memory['anchor'],association_memory=memory,
+                        evidence=['Association memory anchor: '+memory['anchor']])
+        elif t.startswith('associate:'):
+            from .association import request,peek,describe
+            try:
+                fields=msg.strip()[10:].strip().rstrip(' .?!').split('|')
+                require(len(fields) in (2,3),'association syntax')
+                query=request(fields[0],fields[1],fields[2] if len(fields)==3 else 'general')
+                found=peek(snapshot,query)
+                result=dict(kind='Association',status=found['status'],text=describe(found),
+                            association=found,evidence=['Corroborated claim: '+p['claim_id']
+                                                       for p in found.get('path',[])])
+            except (ValueError,TypeError):
+                result=dict(kind='Association',status='unknown',
+                            text='Use Associate: cue | target | optional scope. Both concepts must be distinct.')
         elif t.startswith('research:'):
             name=msg.strip()[9:].strip().rstrip(' .?!')
             r=snapshot['research'];record=r['sources'].get(name) if r else None
@@ -627,10 +726,10 @@ class Conversations:
         # One snapshot for the two imported components, never imply it was used
         # to prove an ordinary greeting or locally supplied fact.
         result['unified_snapshot']=anchor
-        if result['kind'] in ('Unified runtime','Research','Mission','Acquired knowledge') or any(
+        if result['kind'] in ('Unified runtime','Research','Mission','Acquired knowledge','Cognitive workspace','Association','Association memory','Regulation status','Executive plan','Metacognitive status','Inquiry status','Hypothesis status','Challenge status') or any(
                 'Acquired source' in e or 'Pinned read-only capability' in e for e in result.get('evidence',[])):
             result.setdefault('evidence',[]).append('Coherent unified checkpoint snapshot: '+anchor)
-        if result['kind'] in ('Unified runtime','Research','Mission'):
+        if result['kind'] in ('Unified runtime','Research','Mission','Cognitive workspace','Association','Association memory','Regulation status','Executive plan','Metacognitive status','Inquiry status','Hypothesis status','Challenge status'):
             state['why']=' '.join(result.get('evidence',[]))[:6000] or result['text'][:6000]
         return result
 

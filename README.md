@@ -8,6 +8,10 @@ Julius coordinates IX-Zero and IX-Vincent on bounded binary, numeric and grid ta
 
 The complete pinned Zero and Vincent source distributions are included under vendor/. Julius runs both engines directly from this repository. No separate repository, engine archive, pretrained weights or network access is required for the integrated reasoning paths. Python 3.12 or 3.13 and the standard library are sufficient.
 
+## Persistent neural cognition
+
+The [lifelong neural runtime](LIFELONG.md) retains a selectively recruited 22,000-unit native bank across typed tasks and checkpoints. Bounded encoder and spline learning is compared against a head-only control and checked against retained observations before committing. The existing fixed-population path remains available; the new branch does not establish AGI or continuously execute outside the foreground runtime.
+
 ## Universal semantic question-processing
 
 The [universal semantic entry point](UNIVERSAL.md) analyzes substantive natural-language input before routing to local definition graphs, qualitative physical and relational reasoning, native computations, contextual memory or public knowledge retrieval. It supports default chat, the semantic CLI, unified chat, and an explicit deterministic semantic mission. Supported conclusions retain evidence and assumptions; unsupported questions remain uncertain.
@@ -15,6 +19,8 @@ The [universal semantic entry point](UNIVERSAL.md) analyzes substantive natural-
 ## Native semantic reasoning and public knowledge
 
 The [definition-driven semantic and public research engine](SEMANTIC.md) recursively extracts typed concept relationships, follows evidence-bearing causal bridges, and uses the bundled IX-Zero public HTTPS search for unknown knowledge. The normal chat application enables public read-only research by default; pass `--offline` to disable outbound access. Run `python -B -m julius semantic "Why would an umbrella help if it is raining?"`. This is a bounded native reasoning and retrieval system, not a general language model.
+
+The [grounded scenario evaluator](SCENARIO.md) binds explicit multi-sentence events, local stipulations and necessary conditions, retains competing reference interpretations, and accepts evidence-based disambiguation in a bounded conversation-local context. Supported scenario results are replay-checked in unified semantic missions. This is a controlled native grammar and inference model, not unrestricted comprehension.
 
 ## Native compositional understanding
 
@@ -43,6 +49,44 @@ Run `python -B -m julius concepts example-concepts.json` to see two competing ex
 ## Unified adaptive computation
 
 The [unified runtime](UNIFIED.md) runs knowledge acquisition, gated expansion, spontaneous research and explicit reasoning missions under one cooperative scheduler and transactional checkpoint. Digital NOS reuses exact repeated symbolic fits without skipping audit gates. The local dialogue can read a coherent knowledge/capability snapshot and completed mission or research evidence, while remaining read-only with respect to the research checkpoint.
+
+## Prospective mission regulation
+
+The optional [regulation controller](REGULATION.md) forecasts action requirements from committed dependency state, directs the actual executive toward a bounded mission route, and pauses when the remaining allowance cannot support a resolution. Inspect with `python -B -m julius unified regulation unified.db --steps 12` or explicitly run with `--regulated`. Bounds concern dispatches, not answer correctness or elapsed time. The ordinary scheduler remains available.
+
+## Executive portfolio planning
+
+The optional [executive planner](EXECUTIVE.md) compares shared mission dependencies instead of selecting only the next individually affordable mission. It optimizes ordered user-selected mission priorities and bounded resolution count, routes the actual native executive accordingly, and replans after each committed action. Inspect with `python -B -m julius unified plan unified.db --steps 23`; explicitly execute with `run --planned`. Ordinary and regulated modes remain available.
+
+## Metacognitive evidence review
+
+[Native semantic review](METACOGNITION.md) identifies relevant evidence drift after an earlier local answer, proposes bounded review missions on explicit request, and re-evaluates the unchanged question against the completed authorized corpus. The original receipt is preserved alongside the reviewed assessment, including contradictory or unresolved evidence. Inspect with `python -B -m julius unified reflection unified.db`; explicitly admit candidates with `unified queue-reviews unified.db` before a foreground run. This is evidence-relative revision, not independent factual validation.
+
+## Native question-directed inquiry
+
+[Targeted inquiry](TARGETED-INQUIRY.md) connects submitted questions and acquired memory to bounded, internally generated research questions and provenance-bound intermediate taxonomy subquestions. An explicit foreground `unified inquire` run selects relevant unread authorized local passages, uses the existing native acquisition pipeline, and records actual evidence changes. Inspect with `unified inquiry-plan` and reproduce source-bound selections with `unified inquiry-audit`. This is a bounded lexical research controller, not general autonomous intelligence.
+
+## Source-group hypotheses and conditional reasoning
+
+[Native hypothetical evidence worlds](HYPOTHESES.md) test the effect of excluding one or two acquired source groups while leaving the actual knowledge checkpoint unchanged. The bounded question portfolio recruits questions from learned memory and the existing inquiry agenda; an explicit queue operation admits them. Native mission execution commits the observed conditional outcomes, minimal assumption sets and exact source-snapshot receipt. This is sensitivity analysis, not a judgment of source reliability or real-world causation.
+
+## Hypothesis-guided evidence challenge
+
+[Evidence challenge](EVIDENCE-CHALLENGE.md) uses changes across acquired source-withdrawal worlds to rank observed premises for explicit foreground investigation. Each authorized passage is acquired by the native knowledge engine and the original question is re-evaluated from real observations. Inspect with `unified challenge-plan`, execute a bounded loop with `unified challenge`, and replay actual selections with `unified challenge-audit`. Conditional robustness is not truth, and ordinary inquiry remains available for unseen premises.
+
+## Adaptive evidence investigation
+
+[Adaptive investigation](ADAPTIVE-INVESTIGATION.md) combines discriminating-premise acquisition with forward and reverse evidence-frontier coverage. It can investigate missing connecting premises or hidden contradiction even when the existing hypothesis is invariant under source-group withdrawal. Inspect with `unified investigation-plan`, explicitly authorize with `unified investigate`, and replay both alternatives and actual acquisitions with `unified investigation-audit`. The original hypothesis and existing inquiry modes are preserved; neither coverage nor counterfactual invariance establishes completeness.
+
+## Selective hybrid neural population
+
+The [population engine](POPULATION.md) instantiates up to 22,000 native hybrid units, with task-local group recruitment and a sparse readout. The explicit foreground `population` command and typed unified missions use the unchanged bundled baseline and conservative evidence gate. The 999-unit legacy learner is preserved; population size is not an intelligence measure.
+
+## Shared cognitive workspace
+
+The [cognitive workspace](COGNITION.md) exposes one coherent versioned view of committed native cognition: the executive control frame, prospective focus, component provenance, mission dependencies, bounded event references and operational budgets. The live unified scheduler consumes the same control frame and verifies its recorded decisions on checkpoint load. Run `python -B -m julius unified workspace ../research.db` for an existing initialized checkpoint, or ask connected chat for `Cognitive workspace`. This is a read-only projection, not a claim of general intelligence.
+
+The [associative memory](ASSOCIATION.md) uses corroborated typed knowledge to connect concepts through bounded mixed-relation paths. Committed association missions reinforce retrieved links in the same checkpoint; activation decays in logical time and changes retrieval priority without promoting evidence. Connected chat and CLI can inspect associations read-only. Paths are not logical entailments.
 
 ## Local chat
 

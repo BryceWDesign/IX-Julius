@@ -56,6 +56,8 @@ def decode(row):
             require(type(v) is int and v>=0,'compute delta')
             totals[k]+=v
     require(totals==s['compute'],'compute ledger mismatch')
+    from .cognitive_workspace import verify_control
+    verify_control(s)
     for lane,digest in last.items():require(fingerprint(s[lane])==digest,'component anchor drift')
     for name,m in s['missions'].items():
         require(name==m['request']['id'] and m['status'] in ('pending','complete'),'mission identity/status')
@@ -68,6 +70,26 @@ def decode(row):
                     m['receipt']==d['receipt']==fingerprint([m['request'],m['source_anchor'],m['result'],i]) and
                     d['result_status']==m['result']['status'] and after==fingerprint(m),'mission receipt mismatch')
     require(set(completed)<=set(s['missions']),'unregistered mission completion')
+    from .association import verify as verify_association
+    verify_association(s)
+    from .scenario import verify_mission as verify_scenario_mission
+    for m in s['missions'].values():verify_scenario_mission(m)
+    from .metacognition import verify as verify_review
+    verify_review(s)
+    from .targeted_inquiry import verify as verify_inquiry
+    verify_inquiry(s)
+    from .hypothesis import verify as verify_hypotheses
+    verify_hypotheses(s)
+    from .evidence_challenge import verify as verify_challenge
+    verify_challenge(s)
+    from .adaptive_inquiry import verify as verify_investigation
+    verify_investigation(s)
+    from .population_mission import verify as verify_population
+    verify_population(s)
+    from .lifelong import verify as verify_lifelong
+    verify_lifelong(s)
+    from .regulation import verify as verify_regulation
+    verify_regulation(s)
     return s
 
 
@@ -155,25 +177,181 @@ class UnifiedStore:
             unified.submit(s,missions);self.save(s)
         return unified.summary(s)
 
-    def run(self,host,*,steps=32,seconds=120,stop_on_missions=False):
-        require(type(steps) is int and 0<=steps<=unified.MAX_ACTIONS and type(seconds) is int
-                and 1<=seconds<=3600 and type(stop_on_missions) is bool,'run budget')
+    def queue_reviews(self,limit=4):
+        """Explicitly authorized admission only; no cognitive action dispatched."""
+        from .metacognition import recommendations
+        with self.transaction():
+            s=self.load();require(s is not None,'initialize unified checkpoint first')
+            requests=recommendations(s,limit)
+            if requests:
+                unified.submit(s,requests)
+                self.save(s)
+        return dict(queued=requests,checkpoint_anchor=fingerprint(s),actions=s['actions'])
+
+    def queue_hypotheses(self,limit=2):
+        """Explicit admission of internally proposed questions; no dispatch."""
+        from .hypothesis import portfolio
+        with self.transaction():
+            s=self.load();require(s is not None,'initialize unified checkpoint first')
+            plan=portfolio(s,limit)
+            requests=[p['request'] for p in plan['selected']]
+            if requests:
+                unified.submit(s,requests);self.save(s)
+        return dict(queued=requests,portfolio=plan,checkpoint_anchor=fingerprint(s),actions=s['actions'])
+
+    def inquire(self,host,*,steps=16,seconds=120):
+        """Explicit foreground authorization for bounded self-selected inquiries."""
+        from .targeted_inquiry import MAX_RUN_STEPS,forecast,project,history,audit
+        require(type(steps) is int and 0<=steps<=MAX_RUN_STEPS and type(seconds) is int
+                and 1<=seconds<=3600,'inquiry run budget')
         require(self.path not in host.corpus.paths | {host.corpus.manifest},'checkpoint overlaps corpus')
         deadline=monotonic()+seconds;done=0
         s=self.load()
         require(s is not None and s['identity']==host.identity(),'unified corpus/curriculum/world identity mismatch')
+        if any('inquiry' in t for t in s['trace']):audit(s,host)
+        if any('challenge' in t for t in s['trace']):
+            from .evidence_challenge import audit as audit_challenge
+            audit_challenge(s,host)
+        if any('investigation' in t for t in s['trace']):
+            from .adaptive_inquiry import audit as audit_investigation
+            audit_investigation(s,host)
+        stop=None
+        while done<steps and monotonic()<deadline:
+            with self.transaction():
+                s=self.load()
+                require(s is not None and s['identity']==host.identity(),'unified host scope changed')
+                if s['actions']>=unified.MAX_ACTIONS:
+                    stop='lifetime_budget';break
+                if monotonic()>=deadline:break
+                if not unified.step(s,host,self.memo,inquiry=True):
+                    stop=forecast(s,host)['reason'];break
+                self.save(s)
+            done+=1
+        s=self.load();next_plan=project(s,host)
+        reason=stop or ('time_budget' if monotonic()>=deadline else
+                        next_plan['reason'] if next_plan['reason']!='dispatch' else 'action_budget')
+        return dict(unified.summary(s),actions_this_run=done,stop_reason=reason,
+                    inquiry=history(s),next_inquiry=next_plan)
+
+    def challenge(self,host,name,*,steps=4,seconds=120):
+        """Explicit, bounded hypothesis-guided evidence acquisition."""
+        from .evidence_challenge import MAX_RUN_STEPS,forecast,project,history,audit,parent
+        require(type(steps) is int and 0<=steps<=MAX_RUN_STEPS and type(seconds) is int and
+                1<=seconds<=3600,'challenge run budget')
+        require(self.path not in host.corpus.paths | {host.corpus.manifest},'checkpoint overlaps corpus')
+        deadline=monotonic()+seconds;done=0;s=self.load()
+        require(s is not None and s['identity']==host.identity(),'unified corpus/curriculum/world identity mismatch')
+        parent(s,name)
+        if any('inquiry' in t for t in s['trace']):
+            from .targeted_inquiry import audit as audit_inquiry
+            audit_inquiry(s,host)
+        if any('challenge' in t for t in s['trace']):audit(s,host)
+        if any('investigation' in t for t in s['trace']):
+            from .adaptive_inquiry import audit as audit_investigation
+            audit_investigation(s,host)
+        stop=None
+        while done<steps and monotonic()<deadline:
+            with self.transaction():
+                s=self.load();require(s is not None and s['identity']==host.identity(),'unified host scope changed')
+                if s['actions']>=unified.MAX_ACTIONS:stop='lifetime_budget';break
+                if monotonic()>=deadline:break
+                if not unified.step(s,host,self.memo,challenge=name):
+                    stop=forecast(s,host,name)['reason'];break
+                self.save(s)
+            done+=1
+        s=self.load();next_plan=project(s,host,name)
+        reason=stop or ('time_budget' if monotonic()>=deadline else next_plan['reason'] if next_plan['reason']!='dispatch' else 'action_budget')
+        return dict(unified.summary(s),actions_this_run=done,stop_reason=reason,challenge=history(s),next_challenge=next_plan)
+
+    def investigate(self,host,name,*,steps=4,seconds=120):
+        """Explicit bounded adaptive investigation of a completed hypothesis."""
+        from .adaptive_inquiry import MAX_RUN_STEPS,forecast,project,history,audit
+        from .evidence_challenge import parent
+        require(type(steps) is int and 0<=steps<=MAX_RUN_STEPS and type(seconds) is int and
+                1<=seconds<=3600,'investigation run budget')
+        require(self.path not in host.corpus.paths | {host.corpus.manifest},'checkpoint overlaps corpus')
+        deadline=monotonic()+seconds;done=0;s=self.load()
+        require(s is not None and s['identity']==host.identity(),'unified corpus/curriculum/world identity mismatch')
+        parent(s,name)
+        if any('inquiry' in t for t in s['trace']):
+            from .targeted_inquiry import audit as audit_inquiry
+            audit_inquiry(s,host)
+        if any('challenge' in t for t in s['trace']):
+            from .evidence_challenge import audit as audit_challenge
+            audit_challenge(s,host)
+        if any('investigation' in t for t in s['trace']):audit(s,host)
+        stop=None
+        while done<steps and monotonic()<deadline:
+            with self.transaction():
+                s=self.load();require(s is not None and s['identity']==host.identity(),'unified host scope changed')
+                if s['actions']>=unified.MAX_ACTIONS:stop='lifetime_budget';break
+                if monotonic()>=deadline:break
+                if not unified.step(s,host,self.memo,investigation=name):
+                    stop=forecast(s,host,name)['reason'];break
+                self.save(s)
+            done+=1
+        s=self.load();next_plan=project(s,host,name)
+        reason=stop or ('time_budget' if monotonic()>=deadline else next_plan['reason'] if next_plan['reason']!='dispatch' else 'action_budget')
+        return dict(unified.summary(s),actions_this_run=done,stop_reason=reason,investigation=history(s),next_investigation=next_plan)
+
+    def run(self,host,*,steps=32,seconds=120,stop_on_missions=False,regulated=False,planned=False,priorities=()):
+        require(type(steps) is int and 0<=steps<=unified.MAX_ACTIONS and type(seconds) is int
+                and 1<=seconds<=3600 and type(stop_on_missions) is bool
+                and type(regulated) is bool and type(planned) is bool
+                and type(priorities) in (list,tuple) and not (regulated and planned)
+                and (planned or not priorities),'run budget')
+        require(self.path not in host.corpus.paths | {host.corpus.manifest},'checkpoint overlaps corpus')
+        deadline=monotonic()+seconds;done=0
+        regulation_stop=None
+        s=self.load()
+        require(s is not None and s['identity']==host.identity(),'unified corpus/curriculum/world identity mismatch')
+        if any('inquiry' in t for t in s['trace']):
+            from .targeted_inquiry import audit
+            audit(s,host)
+        if any('challenge' in t for t in s['trace']):
+            from .evidence_challenge import audit as audit_challenge
+            audit_challenge(s,host)
+        if any('investigation' in t for t in s['trace']):
+            from .adaptive_inquiry import audit as audit_investigation
+            audit_investigation(s,host)
+        if planned:
+            from .executive import validate_priorities
+            priorities=validate_priorities(priorities,s['missions'])
         while done<steps and monotonic()<deadline:
             with self.transaction():
                 s=self.load()
                 require(s is not None and s['identity']==host.identity(),'unified host scope changed')
                 if (s['actions']>=unified.MAX_ACTIONS or not unified.eligible(s) or
                         (stop_on_missions and not unified.pending(s))):break
-                require(unified.step(s,host,self.memo),'scheduler progress mismatch')
+                if planned:
+                    if monotonic()>=deadline:break
+                    if not unified.step(s,host,self.memo,planning_budget=steps-done,priorities=priorities):
+                        from .executive import forecast
+                        regulation_stop=forecast(s,steps-done,priorities)['reason']
+                        break
+                elif regulated:
+                    # A fresh deadline check after locking/loading prevents
+                    # starting a new dispatch after the foreground time limit.
+                    if monotonic()>=deadline:break
+                    if not unified.step(s,host,self.memo,regulation_budget=steps-done):
+                        from .regulation import forecast
+                        regulation_stop=forecast(s,steps-done)['reason']
+                        break
+                else:
+                    require(unified.step(s,host,self.memo),'scheduler progress mismatch')
                 self.save(s)
             done+=1
         s=self.load()
         reason=('lifetime_budget' if s['actions']>=unified.MAX_ACTIONS else
-                'missions_complete' if stop_on_missions and not unified.pending(s) else
+                'missions_complete' if (stop_on_missions or regulated or planned) and not unified.pending(s) else
+                regulation_stop if regulation_stop is not None else
                 'resting' if not unified.eligible(s) else
                 'time_budget' if monotonic()>=deadline else 'action_budget')
-        return dict(unified.summary(s),actions_this_run=done,stop_reason=reason,memo=self.memo.stats())
+        result=dict(unified.summary(s),actions_this_run=done,stop_reason=reason,memo=self.memo.stats())
+        if regulated:
+            from .regulation import project
+            result['regulation']=project(s,steps-done)
+        if planned:
+            from .executive import project
+            result['planning']=project(s,steps-done,priorities)
+        return result

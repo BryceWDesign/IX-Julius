@@ -14,12 +14,10 @@ from .asc_world import normalize
 from .asc_models import evaluate
 from .expansion_programs import solve,predict,candidate,DEFAULT_BUDGET
 from .unified_compute import COUNTERS
+from .cognitive_workspace import ControlFrame, LANES, POLICIES, FAIR_AGE
 
-LANES=('knowledge','expansion','research','mission')
 MAX_ACTIONS=4096
 MAX_MISSIONS=64
-FAIR_AGE=6
-POLICIES=('adaptive','fixed')
 
 
 @dataclass(frozen=True)
@@ -112,6 +110,12 @@ def clean_mission(raw,state):
     require(type(raw) is dict and 'id' in raw and 'kind' in raw,'mission fields')
     name=raw['id'];kind=raw['kind']
     require(type(name) is str and re.fullmatch(r'[a-zA-Z0-9][a-zA-Z0-9_-]{0,63}',name),'mission identifier')
+    if kind=='association':
+        require({'id','kind','cue','target'}<=set(raw)<={'id','kind','cue','target','scope','max_hops'},
+                'association mission fields')
+        from .association import request
+        return dict(id=name,kind=kind,**request(raw['cue'],raw['target'],raw.get('scope','general'),
+                                               raw.get('max_hops',4)))
     if kind=='semantic':
         require(set(raw)=={'id','kind','question'},'semantic mission fields')
         q=raw['question']
@@ -119,6 +123,16 @@ def clean_mission(raw,state):
         from .universal_semantics import analyze
         require(analyze(q,{})['intent']=='question','semantic mission requires a question')
         return dict(id=name,kind=kind,question=q)
+    if kind=='hypothesis':
+        require(set(raw) in ({'id','kind','question'},{'id','kind','question','withdrawals'}),'hypothesis mission fields')
+        from .hypothesis import request
+        return dict(id=name,kind=kind,**request(raw['question'],raw.get('withdrawals',2)))
+    if kind=='review':
+        require(set(raw)=={'id','kind','source'},'review mission fields')
+        source=raw['source']
+        require(type(source) is str and source in state['missions'],'review source must be previously submitted')
+        require(state['missions'][source]['request']['kind']=='semantic','review source kind')
+        return dict(id=name,kind=kind,source=source)
     if kind=='knowledge':
         require(set(raw)=={'id','kind','question'},'knowledge mission fields')
         q=raw['question']
@@ -126,6 +140,12 @@ def clean_mission(raw,state):
         # Reuse the real query's normalization/field constraints, never execute text.
         knowledge.query(state['knowledge'],q)
         return dict(id=name,kind=kind,question=q)
+    if kind=='lifelong':
+        from .lifelong import clean
+        return clean(raw)
+    if kind=='population':
+        from .population_mission import clean
+        return clean(raw)
     if kind=='integrated':
         require(set(raw)=={'id','kind','request'},'integrated mission fields')
         return dict(id=name,kind=kind,request=validated_integrated(raw['request']))
@@ -184,6 +204,18 @@ def submit(state,raw):
     items=[clean_mission(r,state) for r in raw]
     ids=[r['id'] for r in items]
     require(len(set(ids))==len(ids) and not set(ids)&state['missions'].keys(),'duplicate mission id')
+    from .metacognition import MAX_REVIEWS
+    reviews=[r['source'] for r in items if r['kind']=='review']
+    reviews += [m['request']['source'] for m in state['missions'].values() if m['request']['kind']=='review']
+    require(len(reviews)<=MAX_REVIEWS and len(set(reviews))==len(reviews),'review capacity or duplicate source')
+    from .hypothesis import MAX_HYPOTHESES
+    require(sum(r['kind']=='hypothesis' for r in items)+sum(m['request']['kind']=='hypothesis'
+            for m in state['missions'].values())<=MAX_HYPOTHESES,'hypothesis mission capacity')
+    from .population_mission import MAX_MISSIONS as MAX_POPULATION_MISSIONS
+    require(sum(r['kind']=='population' for r in items)+sum(m['request']['kind']=='population'
+            for m in state['missions'].values())<=MAX_POPULATION_MISSIONS,'population mission capacity')
+    from .lifelong import check_queue
+    check_queue([m['request'] for m in state['missions'].values()]+items)
     for request in items:
         # JSON-normalize once so roundtrip and in-process execution are identical.
         import json
@@ -205,9 +237,10 @@ def pending(s):
 
 def ready(s,m):
     r=m['request'];kind=r['kind']
-    if kind in ('integrated','semantic'):return True
-    if kind=='knowledge':return knowledge_done(s)
+    if kind in ('integrated','semantic','hypothesis','population','lifelong'):return True
+    if kind in ('knowledge','association'):return knowledge_done(s)
     if kind in ('synthesis','understanding'):return expansion_done(s)
+    if kind=='review':return knowledge_done(s) and s['missions'][r['source']]['status']=='complete'
     if kind=='understanding_transfer':return s['missions'][r['source']]['status']=='complete'
     if kind=='research':
         return research_done(s) or (s['research'] is not None and
@@ -224,27 +257,21 @@ def eligible(s):
     return result
 
 
-def choose(s):
+def control_frame(s):
+    """One executive decision input shared by the scheduler and observers."""
     lanes=eligible(s)
-    if not lanes:return None,{}
-    if s['policy']=='fixed':
-        order=LANES[s['cursor']:]+LANES[:s['cursor']]
-        return next(l for l in order if l in lanes),dict(policy='fixed',eligible=lanes)
     demand=Counter()
     for m in pending(s):
         kind=m['request']['kind']
         if ready(s,m):demand['mission']+=1
-        elif kind=='knowledge':demand['knowledge']+=1
+        elif kind in ('knowledge','association') or (kind=='review' and not knowledge_done(s)):demand['knowledge']+=1
         elif kind in ('synthesis','understanding') or (kind=='research' and not expansion_done(s)):demand['expansion']+=1
         elif kind=='research':demand['research']+=1
-    # Mission demand (not answer labels), recent observed progress, and aging.
-    # A lane continuously eligible for six turns overrides ordinary priorities.
-    scores={l:4*min(8,demand[l])+s['reward'][l]+s['age'][l] for l in lanes}
-    aged=[l for l in lanes if s['age'][l]>=FAIR_AGE]
-    choice=max(aged,key=lambda l:(s['age'][l],-LANES.index(l))) if aged else max(
-        lanes,key=lambda l:(scores[l],-LANES.index(l)))
-    return choice,dict(policy='adaptive',eligible=lanes,demand=dict(demand),scores=scores,
-                       aged=aged,fairness_override=bool(aged))
+    return ControlFrame.from_state(s, lanes, demand)
+
+
+def choose(s):
+    return control_frame(s).decision()
 
 
 def prediction_status(values):
@@ -271,24 +298,24 @@ def research_result(s,source,targets):
                 predictions=[dict(input=x,answer=y) for x,y in zip(targets,values,strict=True)])
 
 
-def run_mission(s,m):
+def run_mission(s,m,memo=None):
     request=m['request'];kind=request['kind']
-    if kind=='semantic':
-        from .universal_semantics import Universal,WORLD
-        from .semantic_reasoning import Reasoner,SEED
-        from .conversation import initial,respond
-        from .understanding_dialogue import respond as understand
-        from .dialogue import converse
-        from hashlib import sha256
-        # Deterministic local mission: no network-dependent replay or mutation.
-        # The receipt binds both the local lexical resources and source snapshot.
-        source=fingerprint([fingerprint(s['knowledge']),sha256(WORLD.read_bytes()).hexdigest(),sha256(SEED.read_bytes()).hexdigest()])
-        def native(q,state):
-            learned=knowledge.query(s['knowledge'],q)
-            if learned.get('status') not in ('unknown','withheld','unavailable'):return dict(kind='Acquired knowledge',**learned)
-            return understand(state,q) or converse(state,q,1,respond)
-        result=Universal(Reasoner()).standalone(request['question'],initial(),native)
-        result.setdefault('status','recorded' if result.get('kind') not in ('Unknown','Clarification','Guide') else 'unknown')
+    if kind=='association':
+        from .association import evaluate,empty,request as association_request
+        require(knowledge_done(s),'association requires completed knowledge acquisition')
+        query=association_request(request['cue'],request['target'],request['scope'],request['max_hops'])
+        source,result,memory=evaluate(s['knowledge'],s.get('association_memory',empty()),query,s['actions']+1)
+        # The memory and mission receipt are committed together by UnifiedStore.
+        s['association_memory']=memory
+    elif kind=='semantic':
+        from .metacognition import resolve_semantic
+        source,result=resolve_semantic(s['knowledge'],request['question'])
+    elif kind=='hypothesis':
+        from .hypothesis import evaluate
+        source,result=evaluate(s['knowledge'],request['question'],request['withdrawals'])
+    elif kind=='review':
+        from .metacognition import evaluate
+        source,result=evaluate(s,request['source'])
     elif kind=='knowledge':
         source=fingerprint(s['knowledge'])
         result=knowledge.query(s['knowledge'],request['question'])
@@ -311,6 +338,18 @@ def run_mission(s,m):
         from .understanding import reuse
         prior=s['missions'][request['source']];source=prior['receipt']
         result=reuse(prior['result']['model'],request['targets'])
+    elif kind=='lifelong':
+        from .lifelong import evaluate
+        from .neural_plasticity import Resident
+        resident=getattr(memo,'lifelong_resident',None)
+        if resident is None:
+            resident=Resident()
+            if memo is not None:memo.lifelong_resident=resident
+        source,result,memory=evaluate(s.get('neural_memory'),request,resident)
+        s['neural_memory']=memory
+    elif kind=='population':
+        from .population_mission import evaluate
+        source,result=evaluate(request)
     elif kind=='research':
         source=fingerprint(s['research'])
         result=research_result(s,request['source'],request['targets'])
@@ -327,15 +366,91 @@ def run_mission(s,m):
     return dict(id=request['id'],source_anchor=source,result_status=result['status'],receipt=m['receipt'])
 
 
-def step(s,host,memo):
+def step(s,host,memo,*,regulation_budget=None,planning_budget=None,priorities=(),inquiry=False,challenge=None,investigation=None):
     require(s['identity']==host.identity() and s['actions']<MAX_ACTIONS,'host scope or lifetime budget')
-    lane,why=choose(s)
+    frame=control_frame(s)
+    require(type(inquiry) is bool and sum((regulation_budget is not None,planning_budget is not None,inquiry,challenge is not None,investigation is not None))<=1
+            and (planning_budget is not None or not priorities),'exclusive executive modes')
+    regulated = None
+    planned = None
+    inquiry_plan = None
+    challenge_plan = None
+    investigation_plan = None
+    if investigation is not None:
+        from .adaptive_inquiry import forecast
+        from dataclasses import replace
+        investigation_plan=forecast(s,host,investigation)
+        if investigation_plan['reason']!='dispatch':return False
+        frame=replace(frame,eligible=('knowledge',))
+    elif challenge is not None:
+        from .evidence_challenge import forecast
+        from dataclasses import replace
+        challenge_plan=forecast(s,host,challenge)
+        if challenge_plan['reason']!='dispatch':return False
+        frame=replace(frame,eligible=('knowledge',))
+    elif inquiry:
+        from .targeted_inquiry import forecast
+        from dataclasses import replace
+        inquiry_plan=forecast(s,host)
+        if inquiry_plan['reason']!='dispatch':return False
+        frame=replace(frame,eligible=('knowledge',))
+    elif planning_budget is not None:
+        from .executive import forecast, receipt
+        from dataclasses import replace
+        plan=forecast(s,planning_budget,priorities)
+        if plan['reason']!='dispatch':return False
+        planned=receipt(plan)
+        frame=replace(frame,eligible=(planned['next_lane'],))
+    elif regulation_budget is not None:
+        from .regulation import forecast, receipt
+        plan = forecast(s, regulation_budget)
+        if plan['reason'] != 'dispatch':return False
+        regulated = receipt(plan)
+        # Admission narrows the existing executive frame for this authorized
+        # action only. No independent dispatch path or change to engine audits.
+        from dataclasses import replace
+        frame = replace(frame, eligible=(plan['selected']['next_lane'],))
+    lane,why=frame.decision()
     if lane is None:return False
     before=memo.stats();event=dict(action=s['actions']+1,lane=lane,scheduling=why)
+    if regulated is not None:
+        # Keep the admission marker in the separately replayed scheduler
+        # receipt, so dropping only the forecast receipt cannot silently
+        # turn a regulated action into a legacy action.
+        event['scheduling']['admission']='regulated'
+        event['regulation']=regulated
+    if planned is not None:
+        event['scheduling']['admission']='planned'
+        event['planning']=planned
+    if inquiry_plan is not None:
+        event['scheduling']['admission']='inquiry'
+    if challenge_plan is not None:
+        event['scheduling']['admission']='challenge'
+    if investigation_plan is not None:
+        event['scheduling']['admission']='investigation'
     with memo.scope():
         if lane=='knowledge':
             k=s['knowledge'];prior=len(k['evidence']);event['before']=fingerprint(k)
-            require(knowledge.step(k,host.corpus),'knowledge progress mismatch')
+            if investigation_plan is not None:
+                from .adaptive_inquiry import reason_for,receipt
+                passage=host.corpus.passages[investigation_plan['selected']['passage']]
+                require(knowledge.step(k,host.corpus,selection=(passage,reason_for(investigation_plan))),
+                        'investigation knowledge progress mismatch')
+                event['investigation']=receipt(investigation_plan,k)
+            elif challenge_plan is not None:
+                from .evidence_challenge import reason_for,receipt
+                passage=host.corpus.passages[challenge_plan['selected']['passage']]
+                require(knowledge.step(k,host.corpus,selection=(passage,reason_for(challenge_plan))),
+                        'challenge knowledge progress mismatch')
+                event['challenge']=receipt(challenge_plan,k)
+            elif inquiry_plan is None:
+                require(knowledge.step(k,host.corpus),'knowledge progress mismatch')
+            else:
+                from .targeted_inquiry import reason_for,receipt
+                passage=host.corpus.passages[inquiry_plan['selected']['passage']]
+                require(knowledge.step(k,host.corpus,selection=(passage,reason_for(inquiry_plan))),
+                        'inquiry knowledge progress mismatch')
+                event['inquiry']=receipt(inquiry_plan,k)
             gain=len(k['evidence'])-prior;event['after']=fingerprint(k)
             event['detail']=dict(passage=k['trace'][-1]['passage'],outcome=k['trace'][-1]['outcome'])
         elif lane=='expansion':
@@ -359,9 +474,14 @@ def step(s,host,memo):
             event['detail']=dict(step=r['step'],status=r['status'],
                                  subject=r['trace'][-1]['source'] if changed else None)
         else:
-            m=next(m for m in pending(s) if ready(s,m))
+            if planned is not None:
+                m=s['missions'][planned['next_mission']]
+                require(m['status']=='pending' and ready(s,m),'executive target unavailable')
+            else:
+                m=next(m for m in pending(s) if ready(s,m))
+            if regulated is not None:require(m['request']['id']==regulated['selected'],'regulation target mismatch')
             event['before']=fingerprint(m)
-            event['detail']=run_mission(s,m)
+            event['detail']=run_mission(s,m,memo)
             event['after']=fingerprint(m)
             gain=1 # Completion, NOT a correctness reward.
     after=memo.stats()
@@ -369,10 +489,7 @@ def step(s,host,memo):
     for k,v in delta.items():s['compute'][k]+=v
     event['compute']=delta
     event['progress']=gain
-    s['reward'][lane]=(3*s['reward'][lane]+min(4,gain)*4)//4
-    for l in LANES:
-        s['age'][l]=s['age'][l]+1 if l in why['eligible'] and l!=lane else 0
-    s['cursor']=(LANES.index(lane)+1)%len(LANES)
+    s.update(frame.advance(lane,gain))
     s['actions']+=1;s['trace'].append(event)
     return True
 

@@ -214,10 +214,15 @@ def choose(state, corpus):
     return p,dict(goal,priority=round(score,6))
 
 
-def step(state, corpus):
-    p,reason=choose(state,corpus)
+def step(state, corpus, *, selection=None):
+    # The optional selection is an internal, authorized executive decision.
+    # Every acquisition still passes through the same extraction and ledger.
+    p,reason=choose(state,corpus) if selection is None else selection
     if p is None:
         return False
+    require(p.key in corpus.passages and corpus.passages[p.key]==p and
+            p.key not in state['seen'] and p.source not in state['revoked'],
+            'knowledge selection outside unread authorized corpus')
     c,note=extract(p)
     state['seen'].append(p.key)
     event=dict(step=len(state['seen']),passage=p.key,reason=reason,outcome=note)
@@ -269,7 +274,7 @@ def infer(entries, subject, obj, scope):
     return None
 
 
-def query(state, question):
+def query_spec(question):
     require(type(question) is str and 0<len(question.strip())<=600,'query length')
     q=normalize(question.strip()).rstrip('?. ')
     scope='general'
@@ -277,7 +282,6 @@ def query(state, question):
         q,scope=q.rsplit(' | scope=',1)
         q=q.rstrip('?. ')
         scope=field(scope,80)
-    entries=catalog(state)
     rel=obj=None
     if q.startswith('define '):
         subject=q[7:]
@@ -291,7 +295,16 @@ def query(state, question):
         attr,subject=m.groups()
         rel='attribute:'+attr
     else:
+        return None
+    return dict(subject=subject,relation=rel,object=obj,scope=scope)
+
+
+def query(state, question, *, entries=None):
+    spec=query_spec(question)
+    if spec is None:
         return dict(status='unknown',text='Use Define X, Lookup X, Is X a Y?, or What is the ATTRIBUTE of X?',entries=[])
+    subject,rel,obj,scope=(spec[k] for k in ('subject','relation','object','scope'))
+    entries=catalog(state) if entries is None else entries
     matches=[e for e in entries.values() if e['claim']['subject']==subject and
              e['claim']['scope']==scope and (rel is None or e['claim']['relation']==rel) and
              (obj is None or e['claim']['object']==obj)]

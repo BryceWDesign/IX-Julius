@@ -1,4 +1,4 @@
-# Cognitive independence (Session 3)
+# Cognitive independence
 
 A separate finite Boolean representation experiment, not a general scientific or language learner. No Zero implementation or weights are used. All input channels, possible binary values, and operator grammar are designer-specified. Vincent constructs expressions, not new sensor channels or fundamental operators.
 

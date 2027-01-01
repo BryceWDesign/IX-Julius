@@ -320,6 +320,9 @@ class Universal:
     def local(self,raw,state,frame):
         if frame['intent']!='question':return None
         if raw.strip().casefold().startswith(('web research:','web read:')):return None
+        from .scenario import solve as scenario_solve
+        scenario=scenario_solve(raw)
+        if scenario is not None:return scenario
         physical=world_answer(raw,frame)
         if physical:return physical
         local=copy(self.reasoner);local.web=False

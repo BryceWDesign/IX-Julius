@@ -1,4 +1,4 @@
-# Session 7: unfamiliar-world learning and hidden history
+# unfamiliar-world learning and hidden history
 
 Vincent has two native, deliberately bounded models of unknown dynamics. The environment owns the laws and the observed responses. Neither model accesses a hidden simulator, a language model, or external inference. A user or independent evaluator supplies observations, not the law. The mechanisms are original bounded implementations, not evidence of general intelligence.
 
@@ -60,4 +60,4 @@ A candidate inquiry trace is ranked by the fraction of partial models with unkno
 
 ## Evidence
 
-See research/SESSION_7_REPORT.md. The historical replay uses neutral input, pool and output records from Zero's supplied v7 world test (including archived predictions), not any Zero implementation. The history campaign is a separate authored control, not a new official AGI test or a direct matched comparison against all Zero v10 cognition. The separate previous spatial, numerical, dialogue and planning campaigns remain intact.
+See research/WORLD_LEARNING_REPORT.md. The historical replay uses neutral input, pool and output records from Zero's supplied v7 world test (including archived predictions), not any Zero implementation. The history campaign is a separate authored control, not a new official AGI test or a direct matched comparison against all Zero v10 cognition. The separate previous spatial, numerical, dialogue and planning campaigns remain intact.

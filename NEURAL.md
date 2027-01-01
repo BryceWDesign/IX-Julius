@@ -13,6 +13,10 @@ python -B compare_neural.py
 
 The second command refuses to overwrite an existing file. Replay requires the same starting size, source revision and every previously learned row in train, with unchanged labels. Supply a cumulative request to learn additional rows and save to a fresh path. Keep the earlier file to roll back. Checkpoints contain plaintext observations and adaptation decisions as replay instructions. Use trusted local files with the same code and interpreter. The digest checks accidental changes only. No already learned input can move into audit, pool or targets. A hidden change in the underlying rule can invalidate learning. Start fresh when the source changes.
 
+## Larger selective population
+
+The separate [population path](POPULATION.md) supports an explicitly allocated 22,000-unit bank, bounded group recruitment and sparse readout fitting. It preserves this original learner, including its cap and checkpoint semantics. The larger path is task-local and does not modify the legacy local-plasticity process.
+
 ## Computation and limits
 
 Each of 999 units belongs to one of 27 groups of 37. Each receives eight distinct intra-group signals. The two-tick leaky integrate-and-fire encoder starts at zero per sample, leaks by 0.65 and resets by subtracting 0.8 on a spike. A fixed random projection supplies the scalar query and key. A softmax over twice the query-key product weights five-knot piecewise linear splines plus an event term. The SiLU query gates this sum. A residual path includes the original projection, voltage and spike count. A tanh output goes to a common linear readout. The resulting score is clipped to [0,1]. Distance from 0.5 is an uncalibrated margin.

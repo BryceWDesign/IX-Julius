@@ -1,0 +1,457 @@
+{
+  "distribution_source_manifest_sha256": "b938f5f95e99226c0765227e428722ac5cab29ae2e4650f9359a1f57f2c9b431",
+  "original_source_manifest_sha256": "d7caa8f3cae30cfe77a64682c7ebed99d83c7e63177e6d93159200d90abd5e62",
+  "scope": "Vincent documentation, research-script docstring, evidence log filenames, local environment path normalization, and manifest. Original protocol identifiers, parent-archive names, historical results and licenses are preserved. Zero remains byte-identical.",
+  "vincent_changes": [
+    {
+      "distribution_path": "CAPABILITY.md",
+      "distribution_sha256": "47e6013f0bc672160b0538d82d2734806a98062d67a5d4e619cacf479b54ccc8",
+      "upstream_path": "CAPABILITY.md",
+      "upstream_sha256": "3c1ab15f4748f9c1f5e2108ff356fde7a9c795cf999ad36288e05fa244995b4c"
+    },
+    {
+      "distribution_path": "CONVERSATION.md",
+      "distribution_sha256": "f2bd5b8bf875a614acd6459a95af1b035d68b372ecfebe973b09f97baff23452",
+      "upstream_path": "CONVERSATION.md",
+      "upstream_sha256": "87260b847bfca3b2f2afcc9d27b00852788e2dd44773b61e14c2769c3f2aaa88"
+    },
+    {
+      "distribution_path": "FACTORIZATION.md",
+      "distribution_sha256": "de913b32b150b3b3e688c3161c306d084648b3439019fe36cd8396e9df24340b",
+      "upstream_path": "FACTORIZATION.md",
+      "upstream_sha256": "9c8e84b03ba3e882c8e79d9749764b8997b28370803d7dd7648dc59ccf117fe0"
+    },
+    {
+      "distribution_path": "FOUNDATIONS.md",
+      "distribution_sha256": "c0ec122b2591bcd10485ff66745635b6a6ba01063cff0c06be434144d15f0ee6",
+      "upstream_path": "FOUNDATIONS.md",
+      "upstream_sha256": "3b75989e39ceccb27a4428c45f611f6c6b5e517d28b79f2cc2ab980054e551c3"
+    },
+    {
+      "distribution_path": "INDEPENDENCE.md",
+      "distribution_sha256": "49116ffcd3f8d8f06dd62dec8b701628c6201ae13d4585ed1e479c0ca9fff932",
+      "upstream_path": "INDEPENDENCE.md",
+      "upstream_sha256": "c1cf9d2c3db6172ac2f810a057e0ae3ac24cb6351933b3b952a644f79fc0e783"
+    },
+    {
+      "distribution_path": "INVENTION.md",
+      "distribution_sha256": "f9b57d06ae0893e33a7eaf077691bf93da6d7ac9b5c5024ece7e312bfcd2c22c",
+      "upstream_path": "INVENTION.md",
+      "upstream_sha256": "7f24e6dd8733342733df9ae9cc040f83e74763cfb3389e05de80aa24fc8e32df"
+    },
+    {
+      "distribution_path": "KNOWLEDGE_TRANSFER.md",
+      "distribution_sha256": "ee54474e4dabc06deb49113bb6f9b6cfaef252721938ea2dfc5542cb7fa4f0d1",
+      "upstream_path": "KNOWLEDGE_TRANSFER.md",
+      "upstream_sha256": "3aff6914f8c2e7bb2678cd406cb64f3e060979052f6410e6d09305b302bb7f8d"
+    },
+    {
+      "distribution_path": "NUMERIC.md",
+      "distribution_sha256": "f2e6c25fc899baf62e54bc05f1d09be504b52081215f47bba31e0b106b356e42",
+      "upstream_path": "NUMERIC.md",
+      "upstream_sha256": "8fe3bbb18eea85ae55c55499ce933882e71f03cff1b6eca6defbb1542e792186"
+    },
+    {
+      "distribution_path": "README.md",
+      "distribution_sha256": "118cf30c2e90be8870758c01bec22320a7eedc188c9f3e8bddaeb9013eb769c4",
+      "upstream_path": "README.md",
+      "upstream_sha256": "2fbae62aad53da0305e85781507e95d49bfb2eb493dea48e33847fff4d0bb024"
+    },
+    {
+      "distribution_path": "SHA256SUMS",
+      "distribution_sha256": "efaa1a347d9faf62604756d64f500f1aa579638d5767bf7429bd119d5781d8cd",
+      "upstream_path": "SHA256SUMS",
+      "upstream_sha256": "569ab0f89f02bd60441cb5ad9945e717344a02385ded5d7d3e691cede25595a1"
+    },
+    {
+      "distribution_path": "SPATIAL.md",
+      "distribution_sha256": "67bed81ef2c6a9b90ff612c033eb363fda6d3eb4033d919647c216155d4a6639",
+      "upstream_path": "SPATIAL.md",
+      "upstream_sha256": "30110f1c61061150b45e7d3d4eb5f6ed8c6d0e32b4021ba87a3b23f111b6f91e"
+    },
+    {
+      "distribution_path": "WORLD.md",
+      "distribution_sha256": "34b6cd9206515cac455a81a95dddf3ad5b62ddc2bb2e85d6937fc0aca0e8de50",
+      "upstream_path": "WORLD.md",
+      "upstream_sha256": "afc3e0546fe136bd97d64286870cd677a8b1d2df427722acb9d9d401a0e1c103"
+    },
+    {
+      "distribution_path": "research/FOUNDATION_REPORT.md",
+      "distribution_sha256": "302ee117382a99121a8e20f2dfe922f30a3aa4431793a94c727e57ff7e35e6e1",
+      "upstream_path": "research/FOUNDATION_REPORT.md",
+      "upstream_sha256": "1c0ba267129fc0ce3a4e2038e6714b700e35b0fb1d7e7a4153cfacf51294d869"
+    },
+    {
+      "distribution_path": "research/INDEPENDENCE_REPORT.md",
+      "distribution_sha256": "923e302bed366c245bd8fc363cb0e29976605ee28bf6573ba4f19828363b4262",
+      "upstream_path": "research/INDEPENDENCE_REPORT.md",
+      "upstream_sha256": "c7e76e1ff36db690d13e3642ca93d9f37ab4a2c48bfa4b36bc287a815eb10eb4"
+    },
+    {
+      "distribution_path": "research/INVENTION_REPORT.md",
+      "distribution_sha256": "860b01bb79ac688f588c2e1dc6abc107a7205310108f33131d32a436444e4189",
+      "upstream_path": "research/INVENTION_REPORT.md",
+      "upstream_sha256": "82bc0afc39220da5e010525cae6a19ae701e94871e7e5aec10a2775d85f42ae5"
+    },
+    {
+      "distribution_path": "research/COMPARATIVE_EVALUATION_REPORT.md",
+      "distribution_sha256": "9805622d68975523c6b4f5adbd0e1d59ad0ce3260c80cffc9d40d4cb6f12b4b4",
+      "upstream_path": "research/SESSION_10_REPORT.md",
+      "upstream_sha256": "13ebab517c153ec94b876fe1c5863a050b35f9d51d75f72e046d8f2d810db9b8"
+    },
+    {
+      "distribution_path": "research/NATIVE_DIALOGUE_REPORT.md",
+      "distribution_sha256": "e026fdbd63d6c8c6af94fe0b00ba381c9ff0b2641323713424a6dae647d51158",
+      "upstream_path": "research/SESSION_4_REPORT.md",
+      "upstream_sha256": "38ec4ff38bd38d93a8886716546971ecaaf500036bb326cc62c5b8e36f81cb7e"
+    },
+    {
+      "distribution_path": "research/NUMERICAL_ABSTRACTION_REPORT.md",
+      "distribution_sha256": "fb959bb2f963d84501d081942eb208c44bfd80c4179696e0e933821b761fa14d",
+      "upstream_path": "research/SESSION_5_REPORT.md",
+      "upstream_sha256": "bb359a34c0f51ef848927d8b1b017bb76d93a49dbcac652982e1e68269aea753"
+    },
+    {
+      "distribution_path": "research/SPATIAL_ABSTRACTION_REPORT.md",
+      "distribution_sha256": "3df52fbfd9649cc5664976dd5fa4353051168fed64d9777ecb6c03efd6f1cd60",
+      "upstream_path": "research/SESSION_6_REPORT.md",
+      "upstream_sha256": "8e2efee1ff5ccab26a1ed3564f5c000aadcd9602450cbb61f8d6af7bd64af49b"
+    },
+    {
+      "distribution_path": "research/WORLD_LEARNING_REPORT.md",
+      "distribution_sha256": "c17e4c1fb886cc243d8704fccde05c85343c4257e56af381be996fb855e88cf3",
+      "upstream_path": "research/SESSION_7_REPORT.md",
+      "upstream_sha256": "bdd2f5ec23fd0a5eb17140e308afb86f45de29b450a381dc1ed811fc62d3c0e9"
+    },
+    {
+      "distribution_path": "research/KNOWLEDGE_TRANSFER_REPORT.md",
+      "distribution_sha256": "cd3b997bff6769554c62b55eb8adb07e8db884bf5252bc0f23dfc09f3a3e0baa",
+      "upstream_path": "research/SESSION_8_REPORT.md",
+      "upstream_sha256": "5a6ff0ca641ceb7d436eaefb6d6ce61c276d904472b1ad87b5e2e9f754282336"
+    },
+    {
+      "distribution_path": "research/CAPABILITY_FORMATION_REPORT.md",
+      "distribution_sha256": "2a6f60fced5789a7aab9c5a9491914f283657dc349c55462117d045eeb15b199",
+      "upstream_path": "research/SESSION_9_REPORT.md",
+      "upstream_sha256": "843e8b8b1f24e1d9fa4fa20a2b88afa69d33fc687c6808afa985db661ea9f9d7"
+    },
+    {
+      "distribution_path": "research/browser-log-native-dialogue.txt",
+      "distribution_sha256": "dbd64fe8d89ae234beada04a4a6ea1d0227253d655dc209ff1fd70c83cd221aa",
+      "upstream_path": "research/browser-log-session4.txt",
+      "upstream_sha256": "269e98404ff42ecb95bd14e8f4b2ba08f276e5a14a8976fdd4cf0a97ecb86348"
+    },
+    {
+      "distribution_path": "research/browser-comparative-evaluation.log",
+      "distribution_sha256": "d368c585732118c88234307f4ea16cd01d1d872d0023e2ae37c8f9d037de5a03",
+      "upstream_path": "research/browser-session10.log",
+      "upstream_sha256": "381ba94fa93e960dbec4621217c79e67540cb8621b7725c03069f1b68f14bb5d"
+    },
+    {
+      "distribution_path": "research/build-log-foundations.txt",
+      "distribution_sha256": "392a2ddee7b29513e49c1c3a55b3760648b1d338d64c01258f3b90b9887649e4",
+      "upstream_path": "research/build-log-session1.txt",
+      "upstream_sha256": "5a5ea17a7b567233511327e09745b386bff587a35c0c9db3664a5dd1e3af6e03"
+    },
+    {
+      "distribution_path": "research/build-log-inventive-reasoning.txt",
+      "distribution_sha256": "6916768c4b7078c2c1b25275e512ed021e605cbe7b3b099efd114638ca3e6b31",
+      "upstream_path": "research/build-log-session2.txt",
+      "upstream_sha256": "6aa18a522010d876089c66c0d046fd416bf7be5d33faed80b2688c578f791c2f"
+    },
+    {
+      "distribution_path": "research/build-log-cognitive-independence.txt",
+      "distribution_sha256": "754b6671995d412032f412f21641178ab152f8abb8591eef5407b7d26204ad9e",
+      "upstream_path": "research/build-log-session3.txt",
+      "upstream_sha256": "5c095b2d9d1eef8f4b6d46ae7d548287c70f08efdadd560c99cf7deae4eeb482"
+    },
+    {
+      "distribution_path": "research/build-log-native-dialogue.txt",
+      "distribution_sha256": "010c86c411f47fbea7b5df8bf2c92a4e7c16b343abf586a80cd6e6a796e641e6",
+      "upstream_path": "research/build-log-session4.txt",
+      "upstream_sha256": "a6bf49047b6cdb5c7565d8841cb3d081af53a1edee960bc06d6319a7e49f69fa"
+    },
+    {
+      "distribution_path": "research/build-log-numerical-abstraction.txt",
+      "distribution_sha256": "d853f60ce351ca91bc66a959744bf37e19a770ff6e6f0b9ad899dbf25942a8b6",
+      "upstream_path": "research/build-log-session5.txt",
+      "upstream_sha256": "f58ba97b27abc3235f40bc84d777afc8ed1562022af39e20714c848cb5804c16"
+    },
+    {
+      "distribution_path": "research/build-log-spatial-abstraction.txt",
+      "distribution_sha256": "2b2bfe9e8390be2c2259ac5fff7fd09e95fcde87cfc59ede4999e3658f4558e6",
+      "upstream_path": "research/build-log-session6.txt",
+      "upstream_sha256": "08fd6dcfed99279695f6e3597a50396d02c64e9c07e49394d2c224217bb01945"
+    },
+    {
+      "distribution_path": "research/build-log-world-learning.txt",
+      "distribution_sha256": "931c7f11796e06303d3ede2ddbebf072b442bea66b77714e69256b61e2678e13",
+      "upstream_path": "research/build-log-session7.txt",
+      "upstream_sha256": "d297b36562fc1771dc32dd9569a5eb52dd45ae8c73262b5c3c9d9274a3f5e5f5"
+    },
+    {
+      "distribution_path": "research/build-log-knowledge-transfer.txt",
+      "distribution_sha256": "317678babc6e45a2a0abfbe2792ada35cc9865e05000c2cce1d186a67e78cd15",
+      "upstream_path": "research/build-log-session8.txt",
+      "upstream_sha256": "37699152931a4ed7b5f64456dc68703208af0433d0872a551a46b91ff0fb39c6"
+    },
+    {
+      "distribution_path": "research/build-log-capability-formation.txt",
+      "distribution_sha256": "a266c98ecd17df41719d0f1dae4d331a4bb9331e92b170b0198601362bf2199e",
+      "upstream_path": "research/build-log-session9.txt",
+      "upstream_sha256": "bb20e9b8bbb5a24658a9cb6f6d3de069439eb896060fc00777eeaf84614fee1e"
+    },
+    {
+      "distribution_path": "research/external-reproduction-comparative-evaluation.log",
+      "distribution_sha256": "6b4558b6e65ee1842b6390567927271bb69ddab1e5cb57845d561acd5a92027c",
+      "upstream_path": "research/external-reproduction-session10.log",
+      "upstream_sha256": "6b4558b6e65ee1842b6390567927271bb69ddab1e5cb57845d561acd5a92027c"
+    },
+    {
+      "distribution_path": "research/http-log-foundations.txt",
+      "distribution_sha256": "f5c04750419013131a7b647a05581b9cbc85a27fd96a2996e9a3882543a8c6aa",
+      "upstream_path": "research/http-log-session1.txt",
+      "upstream_sha256": "f5c04750419013131a7b647a05581b9cbc85a27fd96a2996e9a3882543a8c6aa"
+    },
+    {
+      "distribution_path": "research/http-log-inventive-reasoning.txt",
+      "distribution_sha256": "629f3d608c251177ad4d41d8a18a816b3ee97349ad00025be0209a6bc0f76585",
+      "upstream_path": "research/http-log-session2.txt",
+      "upstream_sha256": "629f3d608c251177ad4d41d8a18a816b3ee97349ad00025be0209a6bc0f76585"
+    },
+    {
+      "distribution_path": "research/http-log-cognitive-independence.txt",
+      "distribution_sha256": "99216b47011a3721c4395eb892d99689b76083611ecf4922bbaf3e462cea3edd",
+      "upstream_path": "research/http-log-session3.txt",
+      "upstream_sha256": "99216b47011a3721c4395eb892d99689b76083611ecf4922bbaf3e462cea3edd"
+    },
+    {
+      "distribution_path": "research/numeric-regression-spatial-abstraction.log",
+      "distribution_sha256": "83d0790440bcc74d67241d62d39ea2464a9fddeea573ace5a481c8aab47beb2a",
+      "upstream_path": "research/numeric-regression-session6.log",
+      "upstream_sha256": "83d0790440bcc74d67241d62d39ea2464a9fddeea573ace5a481c8aab47beb2a"
+    },
+    {
+      "distribution_path": "research/numeric-regression-world-learning.log",
+      "distribution_sha256": "83d0790440bcc74d67241d62d39ea2464a9fddeea573ace5a481c8aab47beb2a",
+      "upstream_path": "research/numeric-regression-session7.log",
+      "upstream_sha256": "83d0790440bcc74d67241d62d39ea2464a9fddeea573ace5a481c8aab47beb2a"
+    },
+    {
+      "distribution_path": "research/numeric-regression-knowledge-transfer.log",
+      "distribution_sha256": "83d0790440bcc74d67241d62d39ea2464a9fddeea573ace5a481c8aab47beb2a",
+      "upstream_path": "research/numeric-regression-session8.log",
+      "upstream_sha256": "83d0790440bcc74d67241d62d39ea2464a9fddeea573ace5a481c8aab47beb2a"
+    },
+    {
+      "distribution_path": "research/numeric_benchmark.py",
+      "distribution_sha256": "57cfe8e0ab9ca3de146e9ffe5a5793e94e47dfa50ab070cbf21dec7de935a474",
+      "upstream_path": "research/numeric_benchmark.py",
+      "upstream_sha256": "3759db788eeb41ee4126224835bfa3c9e9ebabb19ddf50cca27d58afee728378"
+    },
+    {
+      "distribution_path": "research/regression-reproduction-numerical-abstraction.log",
+      "distribution_sha256": "bdd05778b24e65b59744999f2e5daa2ac2179eb914907664c4923b6ba06ae5b4",
+      "upstream_path": "research/regression-reproduction-session5.log",
+      "upstream_sha256": "bdd05778b24e65b59744999f2e5daa2ac2179eb914907664c4923b6ba06ae5b4"
+    },
+    {
+      "distribution_path": "research/regression-reproduction-spatial-abstraction.log",
+      "distribution_sha256": "d9dd54ecb3baf310d48f4c009207022a6aec2804b891d83102d4e84ad08c03da",
+      "upstream_path": "research/regression-reproduction-session6.log",
+      "upstream_sha256": "d9dd54ecb3baf310d48f4c009207022a6aec2804b891d83102d4e84ad08c03da"
+    },
+    {
+      "distribution_path": "research/regression-reproduction-world-learning.log",
+      "distribution_sha256": "d9dd54ecb3baf310d48f4c009207022a6aec2804b891d83102d4e84ad08c03da",
+      "upstream_path": "research/regression-reproduction-session7.log",
+      "upstream_sha256": "d9dd54ecb3baf310d48f4c009207022a6aec2804b891d83102d4e84ad08c03da"
+    },
+    {
+      "distribution_path": "research/regression-reproduction-knowledge-transfer.log",
+      "distribution_sha256": "d9dd54ecb3baf310d48f4c009207022a6aec2804b891d83102d4e84ad08c03da",
+      "upstream_path": "research/regression-reproduction-session8.log",
+      "upstream_sha256": "d9dd54ecb3baf310d48f4c009207022a6aec2804b891d83102d4e84ad08c03da"
+    },
+    {
+      "distribution_path": "research/reproduction-comparative-evaluation-final.log",
+      "distribution_sha256": "29920023420a8a160827e8fa61e8d2308174e11be9e3ea73265dfb812bf14831",
+      "upstream_path": "research/reproduction-session10-final.log",
+      "upstream_sha256": "29920023420a8a160827e8fa61e8d2308174e11be9e3ea73265dfb812bf14831"
+    },
+    {
+      "distribution_path": "research/reproduction-comparative-evaluation.log",
+      "distribution_sha256": "7f545c79989fc8921ea6250f503bfc7f109305a5a8415f70a65de87fed0198a0",
+      "upstream_path": "research/reproduction-session10.log",
+      "upstream_sha256": "7f545c79989fc8921ea6250f503bfc7f109305a5a8415f70a65de87fed0198a0"
+    },
+    {
+      "distribution_path": "research/reproduction-capability-formation.log",
+      "distribution_sha256": "7f545c79989fc8921ea6250f503bfc7f109305a5a8415f70a65de87fed0198a0",
+      "upstream_path": "research/reproduction-session9.log",
+      "upstream_sha256": "7f545c79989fc8921ea6250f503bfc7f109305a5a8415f70a65de87fed0198a0"
+    },
+    {
+      "distribution_path": "research/comparative-evaluation-parent-check.json",
+      "distribution_sha256": "9a5979b688019906eb85ca09c6a993349bda01da057848e2aa9b1eec4496d1a7",
+      "upstream_path": "research/session10-parent-check.json",
+      "upstream_sha256": "9a5979b688019906eb85ca09c6a993349bda01da057848e2aa9b1eec4496d1a7"
+    },
+    {
+      "distribution_path": "research/numerical-abstraction-parent-check.json",
+      "distribution_sha256": "04a3f6980c7c5fa5231d279ad412035f07634e7bb9bf4aa689d82b0121f42f93",
+      "upstream_path": "research/session5-parent-check.json",
+      "upstream_sha256": "04a3f6980c7c5fa5231d279ad412035f07634e7bb9bf4aa689d82b0121f42f93"
+    },
+    {
+      "distribution_path": "research/spatial-abstraction-parent-check.json",
+      "distribution_sha256": "bba8114a0c929a3c28fd0ce21d9d55e16bc7cf0ea64e84ba7af0cbaf96e87b38",
+      "upstream_path": "research/session6-parent-check.json",
+      "upstream_sha256": "bba8114a0c929a3c28fd0ce21d9d55e16bc7cf0ea64e84ba7af0cbaf96e87b38"
+    },
+    {
+      "distribution_path": "research/world-learning-parent-check.json",
+      "distribution_sha256": "5e59c2c6898dc7722dad7f6c86433988896fdc7f238a1a39273ae99b97b48de3",
+      "upstream_path": "research/session7-parent-check.json",
+      "upstream_sha256": "5e59c2c6898dc7722dad7f6c86433988896fdc7f238a1a39273ae99b97b48de3"
+    },
+    {
+      "distribution_path": "research/knowledge-transfer-parent-check.json",
+      "distribution_sha256": "103f2a0c0d99e5cca09c7e94151801892e8a01962e1a5868d51c9d68f00bfdcd",
+      "upstream_path": "research/session8-parent-check.json",
+      "upstream_sha256": "103f2a0c0d99e5cca09c7e94151801892e8a01962e1a5868d51c9d68f00bfdcd"
+    },
+    {
+      "distribution_path": "research/capability-formation-parent-check.json",
+      "distribution_sha256": "e2b5713b0b9bfbea835a217b45183f5aae5eef61086a1f00584a0b5af287dc99",
+      "upstream_path": "research/session9-parent-check.json",
+      "upstream_sha256": "e2b5713b0b9bfbea835a217b45183f5aae5eef61086a1f00584a0b5af287dc99"
+    },
+    {
+      "distribution_path": "research/spatial-arc-regression-world-learning.log",
+      "distribution_sha256": "cc7686a4bce811c2293b94ea071a37f5ef4134e65b185dd7d325be3785d9fe21",
+      "upstream_path": "research/spatial-arc-regression-session7.log",
+      "upstream_sha256": "cc7686a4bce811c2293b94ea071a37f5ef4134e65b185dd7d325be3785d9fe21"
+    },
+    {
+      "distribution_path": "research/spatial-arc-regression-knowledge-transfer.log",
+      "distribution_sha256": "cc7686a4bce811c2293b94ea071a37f5ef4134e65b185dd7d325be3785d9fe21",
+      "upstream_path": "research/spatial-arc-regression-session8.log",
+      "upstream_sha256": "cc7686a4bce811c2293b94ea071a37f5ef4134e65b185dd7d325be3785d9fe21"
+    },
+    {
+      "distribution_path": "research/spatial-regression-world-learning.log",
+      "distribution_sha256": "44b733586ea47bee2d6ecf05bd607dc63de873c05c195466b2755b67f2b9ebde",
+      "upstream_path": "research/spatial-regression-session7.log",
+      "upstream_sha256": "44b733586ea47bee2d6ecf05bd607dc63de873c05c195466b2755b67f2b9ebde"
+    },
+    {
+      "distribution_path": "research/spatial-world-regression-knowledge-transfer.log",
+      "distribution_sha256": "2ae102c4d753b5f3546c7f3ad5d092fc2e2013038b2ab64caff1c31fba0d9d30",
+      "upstream_path": "research/spatial-world-regression-session8.log",
+      "upstream_sha256": "2ae102c4d753b5f3546c7f3ad5d092fc2e2013038b2ab64caff1c31fba0d9d30"
+    },
+    {
+      "distribution_path": "research/test-log-foundations.txt",
+      "distribution_sha256": "d336f934f77b1168554b9ca313a2b053363d99c462b6e21cd8786a6d87ebc314",
+      "upstream_path": "research/test-log-session1.txt",
+      "upstream_sha256": "b8036ce0c74f74bf19100298298451d654df9060f7af0bdff59501e169e07ae0"
+    },
+    {
+      "distribution_path": "research/test-log-comparative-evaluation.txt",
+      "distribution_sha256": "68441494343b49955313342712d1e0949c2a683f1336fb51dc27a5a7383123a9",
+      "upstream_path": "research/test-log-session10.txt",
+      "upstream_sha256": "68441494343b49955313342712d1e0949c2a683f1336fb51dc27a5a7383123a9"
+    },
+    {
+      "distribution_path": "research/test-log-inventive-reasoning.txt",
+      "distribution_sha256": "c237efffc29d3198c60becf882189ad43a0ff17a658a9e85e195aaad4e12ca15",
+      "upstream_path": "research/test-log-session2.txt",
+      "upstream_sha256": "d54707ece93b1e679992d2e788549c48885438ce88ababf8bbc196e45ad5c381"
+    },
+    {
+      "distribution_path": "research/test-log-cognitive-independence.txt",
+      "distribution_sha256": "d9968c5c007f2cea43e486de23db0cfbe48a6e090f81fd5a77a033e42deeee0d",
+      "upstream_path": "research/test-log-session3.txt",
+      "upstream_sha256": "d9968c5c007f2cea43e486de23db0cfbe48a6e090f81fd5a77a033e42deeee0d"
+    },
+    {
+      "distribution_path": "research/test-log-native-dialogue.txt",
+      "distribution_sha256": "2bf4801c95b7bf975ad5b456f32a62578c5a325b5afa9746a99316e9ecf56296",
+      "upstream_path": "research/test-log-session4.txt",
+      "upstream_sha256": "2bf4801c95b7bf975ad5b456f32a62578c5a325b5afa9746a99316e9ecf56296"
+    },
+    {
+      "distribution_path": "research/test-log-numerical-abstraction.txt",
+      "distribution_sha256": "1c6617b13ed31b5a5c297df95e6a8adc09f6353b4ec4aa7b03872e7e075168ac",
+      "upstream_path": "research/test-log-session5.txt",
+      "upstream_sha256": "1c6617b13ed31b5a5c297df95e6a8adc09f6353b4ec4aa7b03872e7e075168ac"
+    },
+    {
+      "distribution_path": "research/test-log-spatial-abstraction.txt",
+      "distribution_sha256": "4224ebb83fa0b9debf4b6331cc7c46cb0b7263f501565c562bfb5d3a9d102f26",
+      "upstream_path": "research/test-log-session6.txt",
+      "upstream_sha256": "4224ebb83fa0b9debf4b6331cc7c46cb0b7263f501565c562bfb5d3a9d102f26"
+    },
+    {
+      "distribution_path": "research/test-log-world-learning.txt",
+      "distribution_sha256": "b6b6652366949a5f7c6a4cf945d9bf0ec14df873c8e934ecf5842681e30ea1f1",
+      "upstream_path": "research/test-log-session7.txt",
+      "upstream_sha256": "b6b6652366949a5f7c6a4cf945d9bf0ec14df873c8e934ecf5842681e30ea1f1"
+    },
+    {
+      "distribution_path": "research/test-log-knowledge-transfer.txt",
+      "distribution_sha256": "ffa2529901785136a93ecc0119ad17ca9c231f24e373c8177a6d8b3de2638766",
+      "upstream_path": "research/test-log-session8.txt",
+      "upstream_sha256": "ffa2529901785136a93ecc0119ad17ca9c231f24e373c8177a6d8b3de2638766"
+    },
+    {
+      "distribution_path": "research/test-log-capability-formation.txt",
+      "distribution_sha256": "a53889be534470923b36e0e8650e025f4b88d2f4d5953717a66ac4162c02bbe9",
+      "upstream_path": "research/test-log-session9.txt",
+      "upstream_sha256": "a53889be534470923b36e0e8650e025f4b88d2f4d5953717a66ac4162c02bbe9"
+    },
+    {
+      "distribution_path": "research/transfer-reproduction-knowledge-transfer.log",
+      "distribution_sha256": "b1fa266170ddcc45a476f08f60ea7eeb258b53f2b2794ea9165b2168b7ee9f92",
+      "upstream_path": "research/transfer-reproduction-session8.log",
+      "upstream_sha256": "b1fa266170ddcc45a476f08f60ea7eeb258b53f2b2794ea9165b2168b7ee9f92"
+    },
+    {
+      "distribution_path": "research/wheel-comparative-evaluation.log",
+      "distribution_sha256": "24765c203efc8b537af05476aed647ca9804622e3cbb18a1e391791c810016eb",
+      "upstream_path": "research/wheel-session10.log",
+      "upstream_sha256": "6860c03dc206ac032518e60ec7a5f9c30638054bc22753c42a51d4cb1cb5ef1c"
+    },
+    {
+      "distribution_path": "research/world-reproduction-world-learning.log",
+      "distribution_sha256": "60efda27e0cf530026b2c24726f5dd3ad51b5f4683f674e26ffbed4a792e1123",
+      "upstream_path": "research/world-reproduction-session7.log",
+      "upstream_sha256": "60efda27e0cf530026b2c24726f5dd3ad51b5f4683f674e26ffbed4a792e1123"
+    },
+    {
+      "distribution_path": "research/zero-live-arc-comparative-evaluation.log",
+      "distribution_sha256": "6580c4d6b5d7932d75b2096285d31f9b22b778392b796a78dfd83427d843d415",
+      "upstream_path": "research/zero-live-arc-session10.log",
+      "upstream_sha256": "6580c4d6b5d7932d75b2096285d31f9b22b778392b796a78dfd83427d843d415"
+    },
+    {
+      "distribution_path": "research/zero-live-world-comparative-evaluation.log",
+      "distribution_sha256": "d60b08bd33605ab28e9eeab9fd140d615da863e32fe898e34f5b1004ee1551a5",
+      "upstream_path": "research/zero-live-world-session10.log",
+      "upstream_sha256": "d60b08bd33605ab28e9eeab9fd140d615da863e32fe898e34f5b1004ee1551a5"
+    },
+    {
+      "distribution_path": "research/zero-release-integrity-comparative-evaluation.log",
+      "distribution_sha256": "5d6c658be02017c1fccbf13add09d41c888dc5de6fa3f21838e597cdee33658a",
+      "upstream_path": "research/zero-release-integrity-session10.log",
+      "upstream_sha256": "5d6c658be02017c1fccbf13add09d41c888dc5de6fa3f21838e597cdee33658a"
+    },
+    {
+      "distribution_path": "research/zero-test-log-comparative-evaluation.txt",
+      "distribution_sha256": "b0ab7505320622864a2e9b550f3f8b5a4699b4da22d77e5f133877c50f544a85",
+      "upstream_path": "research/zero-test-log-session10.txt",
+      "upstream_sha256": "b0ab7505320622864a2e9b550f3f8b5a4699b4da22d77e5f133877c50f544a85"
+    }
+  ]
+}

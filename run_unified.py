@@ -42,10 +42,37 @@ def main(argv=None):
     q=sub.add_parser('run');q.add_argument('checkpoint',type=Path);sources(q)
     q.add_argument('--steps',type=int,default=32);q.add_argument('--seconds',type=int,default=120)
     q.add_argument('--no-cache',action='store_true');q.add_argument('--until-missions',action='store_true')
+    modes=q.add_mutually_exclusive_group()
+    modes.add_argument('--regulated',action='store_true',help='budget-aware mission-only dispatch; pause if no feasible route')
+    modes.add_argument('--planned',action='store_true',help='optimize shared mission prerequisites and explicitly ordered IDs')
+    q.add_argument('--priority',action='append',default=[],metavar='ID',help='repeat in descending priority order; requires --planned')
+    q=sub.add_parser('inquire');q.add_argument('checkpoint',type=Path);sources(q)
+    q.add_argument('--steps',type=int,default=16);q.add_argument('--seconds',type=int,default=120)
+    q=sub.add_parser('challenge');q.add_argument('checkpoint',type=Path);q.add_argument('hypothesis');sources(q)
+    q.add_argument('--steps',type=int,default=4);q.add_argument('--seconds',type=int,default=120)
+    q=sub.add_parser('challenge-plan');q.add_argument('checkpoint',type=Path);q.add_argument('hypothesis');sources(q)
+    q=sub.add_parser('investigate');q.add_argument('checkpoint',type=Path);q.add_argument('hypothesis');sources(q)
+    q.add_argument('--steps',type=int,default=4);q.add_argument('--seconds',type=int,default=120)
+    q=sub.add_parser('investigation-plan');q.add_argument('checkpoint',type=Path);q.add_argument('hypothesis');sources(q)
     q=sub.add_parser('submit');q.add_argument('checkpoint',type=Path);q.add_argument('missions',type=Path)
-    for op in ('status','trace','results','evaluate'):
+    q=sub.add_parser('population-audit');q.add_argument('checkpoint',type=Path);q.add_argument('mission')
+    q=sub.add_parser('lifelong-recall');q.add_argument('checkpoint',type=Path);q.add_argument('skill');q.add_argument('inputs',type=Path)
+    q=sub.add_parser('lifelong-history');q.add_argument('checkpoint',type=Path)
+    q=sub.add_parser('lifelong-audit');q.add_argument('checkpoint',type=Path)
+    q=sub.add_parser('population-history');q.add_argument('checkpoint',type=Path)
+    q=sub.add_parser('hypothesis-plan');q.add_argument('checkpoint',type=Path);q.add_argument('--limit',type=int,default=2)
+    q=sub.add_parser('queue-hypotheses');q.add_argument('checkpoint',type=Path);q.add_argument('--limit',type=int,default=2)
+    q=sub.add_parser('queue-reviews');q.add_argument('checkpoint',type=Path)
+    q.add_argument('--limit',type=int,default=4)
+    q=sub.add_parser('associate');q.add_argument('checkpoint',type=Path)
+    q.add_argument('cue');q.add_argument('target');q.add_argument('--scope',default='general')
+    q.add_argument('--max-hops',type=int,default=4)
+    q=sub.add_parser('regulation');q.add_argument('checkpoint',type=Path);q.add_argument('--steps',type=int,default=32)
+    q=sub.add_parser('plan');q.add_argument('checkpoint',type=Path);q.add_argument('--steps',type=int,default=32)
+    q.add_argument('--priority',action='append',default=[],metavar='ID')
+    for op in ('status','workspace','trace','results','evaluate','association-memory','reflection','inquiry-plan','inquiry-history','inquiry-audit','hypothesis-history','challenge-history','challenge-audit','investigation-history','investigation-audit'):
         q=sub.add_parser(op);q.add_argument('checkpoint',type=Path)
-        if op=='evaluate':sources(q)
+        if op in ('evaluate','inquiry-plan','inquiry-audit','challenge-audit','investigation-audit'):sources(q)
     a=p.parse_args(argv)
     if a.op=='init':
         h=host(a)
@@ -64,7 +91,22 @@ def main(argv=None):
     elif a.op=='run':
         h=host(a);require(a.checkpoint.is_file(),'initialize unified checkpoint first')
         with UnifiedStore(a.checkpoint,cache=not a.no_cache) as db:
-            out=db.run(h,steps=a.steps,seconds=a.seconds,stop_on_missions=a.until_missions)
+            out=db.run(h,steps=a.steps,seconds=a.seconds,stop_on_missions=a.until_missions,regulated=a.regulated,planned=a.planned,priorities=a.priority)
+    elif a.op=='inquire':
+        h=host(a);require(a.checkpoint.is_file(),'initialize unified checkpoint first')
+        with UnifiedStore(a.checkpoint) as db:out=db.inquire(h,steps=a.steps,seconds=a.seconds)
+    elif a.op=='challenge':
+        h=host(a);require(a.checkpoint.is_file(),'initialize unified checkpoint first')
+        with UnifiedStore(a.checkpoint) as db:out=db.challenge(h,a.hypothesis,steps=a.steps,seconds=a.seconds)
+    elif a.op=='investigate':
+        h=host(a);require(a.checkpoint.is_file(),'initialize unified checkpoint first')
+        with UnifiedStore(a.checkpoint) as db:out=db.investigate(h,a.hypothesis,steps=a.steps,seconds=a.seconds)
+    elif a.op=='queue-hypotheses':
+        require(a.checkpoint.is_file(),'initialize unified checkpoint first')
+        with UnifiedStore(a.checkpoint) as db:out=db.queue_hypotheses(a.limit)
+    elif a.op=='queue-reviews':
+        require(a.checkpoint.is_file(),'initialize unified checkpoint first')
+        with UnifiedStore(a.checkpoint) as db:out=db.queue_reviews(a.limit)
     elif a.op=='submit':
         require(a.checkpoint.is_file() and a.missions.is_file() and a.missions.stat().st_size<=1_000_000 and
                 a.checkpoint.resolve()!=a.missions.resolve(),'mission file/checkpoint identity or size')
@@ -73,6 +115,73 @@ def main(argv=None):
     else:
         s=read_state(a.checkpoint)
         if a.op=='status':out=summary(s)
+        elif a.op=='workspace':
+            from julius.cognitive_workspace import project
+            out=project(s)
+        elif a.op=='regulation':
+            from julius.regulation import project
+            out=project(s,a.steps)
+        elif a.op=='plan':
+            from julius.executive import project
+            out=project(s,a.steps,a.priority)
+        elif a.op=='inquiry-plan':
+            from julius.targeted_inquiry import project
+            out=project(s,host(a))
+        elif a.op=='inquiry-audit':
+            from julius.targeted_inquiry import audit
+            out=audit(s,host(a))
+        elif a.op=='inquiry-history':
+            from julius.targeted_inquiry import history
+            out=history(s)
+        elif a.op=='challenge-plan':
+            from julius.evidence_challenge import project
+            out=project(s,host(a),a.hypothesis)
+        elif a.op=='challenge-history':
+            from julius.evidence_challenge import history
+            out=history(s)
+        elif a.op=='challenge-audit':
+            from julius.evidence_challenge import audit
+            out=audit(s,host(a))
+        elif a.op=='investigation-plan':
+            from julius.adaptive_inquiry import project
+            out=project(s,host(a),a.hypothesis)
+        elif a.op=='investigation-history':
+            from julius.adaptive_inquiry import history
+            out=history(s)
+        elif a.op=='investigation-audit':
+            from julius.adaptive_inquiry import audit
+            out=audit(s,host(a))
+        elif a.op=='lifelong-recall':
+            from julius.lifelong import recall
+            require(a.inputs.is_file() and a.inputs.stat().st_size<=100_000 and a.inputs.resolve()!=a.checkpoint.resolve(),'lifelong recall file')
+            out=recall(s,a.skill,json.loads(a.inputs.read_bytes()))
+        elif a.op=='lifelong-history':
+            from julius.lifelong import history
+            out=history(s)
+        elif a.op=='lifelong-audit':
+            from julius.lifelong import audit
+            out=audit(s)
+        elif a.op=='population-history':
+            from julius.population_mission import history
+            out=history(s)
+        elif a.op=='population-audit':
+            from julius.population_mission import audit
+            out=audit(s,a.mission)
+        elif a.op=='hypothesis-plan':
+            from julius.hypothesis import portfolio
+            out=portfolio(s,a.limit)
+        elif a.op=='hypothesis-history':
+            from julius.hypothesis import history
+            out=history(s)
+        elif a.op=='reflection':
+            from julius.metacognition import project
+            out=project(s)
+        elif a.op=='associate':
+            from julius.association import request,peek
+            out=peek(s,request(a.cue,a.target,a.scope,a.max_hops))
+        elif a.op=='association-memory':
+            from julius.association import view
+            out=view(s)
         elif a.op=='trace':out=s['trace']
         elif a.op=='results':out=s['missions']
         else:

@@ -1,4 +1,4 @@
-# Session 2: Inventive intelligence — controlled evaluation
+# Inventive intelligence — controlled evaluation
 
 ## Research question
 
@@ -27,7 +27,7 @@ Can Vincent derive a previously absent concrete action from a source episode, us
 
 ## Verification
 
-77 automated tests passed (62 inherited, 15 added); all four benchmark JSONs reproduced byte-for-byte. See local test/build/HTTP logs. Version 1.0.0 and the existing license remain unchanged. No Zero source code was accessed or merged for this session. Zero was not rerun; the saved common benchmark is inherited. The full browser, Windows and remote CI are not independently validated in this environment.
+77 automated tests passed (62 inherited, 15 added); all four benchmark JSONs reproduced byte-for-byte. See local test/build/HTTP logs. Version 1.0.0 and the existing license remain unchanged. No Zero source code was accessed or merged for this study. Zero was not rerun; the saved common benchmark is inherited. The full browser, Windows and remote CI are not independently validated in this environment.
 
 ## Limits and next research question
 
